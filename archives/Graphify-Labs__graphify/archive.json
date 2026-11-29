@@ -5,14 +5,14 @@
   "url": "https://github.com/Graphify-Labs/graphify",
   "notes": "Added from https://github.com/Graphify-Labs/graphify at the user's request after a usefulness assessment. The skill ships as graphify/skill.md plus per-host graphify/skill-<host>.md variants; the installer copies each host's references from graphify/skills/<host>/, so that directory is registered as a companion.",
   "default_branch": "v8",
-  "commit": "3671f31124fdb1de4ec4e485b1bcd7059726a5f3",
-  "commit_date": "2026-11-21T18:40:56Z",
-  "archived_at": "2026-11-22T20:02:06.006005+00:00",
+  "commit": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff",
+  "commit_date": "2026-11-28T20:24:58Z",
+  "archived_at": "2026-11-29T19:58:52.828272+00:00",
   "archive_path": "archives/Graphify-Labs__graphify",
   "snapshot_path": "archives/Graphify-Labs__graphify/snapshot",
-  "file_count": 128,
-  "directory_count": 15,
-  "skill_count": 16,
+  "file_count": 137,
+  "directory_count": 17,
+  "skill_count": 17,
   "snapshot_mode": "skills-and-related-files-only",
   "skill_paths": [
     "graphify/skill-agents.md",
@@ -30,7 +30,8 @@
     "graphify/skill-trae.md",
     "graphify/skill-vscode.md",
     "graphify/skill-windows.md",
-    "graphify/skill.md"
+    "graphify/skill.md",
+    "skills/graphify/SKILL.md"
   ],
   "all_text_file_hashes": {
     "graphify/skill-windows.md": "47451608eccfaa233149f22cbf1de3e882091ca41f515622bdaf29b4ae954465",
@@ -160,7 +161,16 @@
     "graphify/skills/kilo/references/extraction-spec.md": "c21c9fbffec8a65f3fc8ad93c34ec698633846c3ba3a0e3543c71b1a32a6cad5",
     "graphify/skills/kilo/references/update.md": "66a13120e96344c0c5c39c54d899b94244c1f50dad6b093af3d633f0a44a3654",
     "graphify/skills/kilo/references/hooks.md": "c3141e7124be8d1f0e96ff3895220a1b6318a644c4c6a60120e4aa6b1cd92d4a",
-    "graphify/skills/kilo/references/add-watch.md": "1e77351815547334c7e030f018dba513b303d397bf73d11fac47df03ace3b3f4"
+    "graphify/skills/kilo/references/add-watch.md": "1e77351815547334c7e030f018dba513b303d397bf73d11fac47df03ace3b3f4",
+    "skills/graphify/SKILL.md": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "skills/graphify/references/transcribe.md": "676a1e39aa6d43cdfcc416ec56616e36f7bad74066a82bd33a9485515b9a865c",
+    "skills/graphify/references/github-and-merge.md": "e5ebd90c7686f50363ff7a535556bc2f596d4c47ec1e6c8b95e11e36a0dfea2b",
+    "skills/graphify/references/query.md": "314e98daa21478e697643ec5b7cef5a35d04c4eb410037b37e22ac457610a147",
+    "skills/graphify/references/exports.md": "13ecd58be3826dc0172222579cf66ae64c5c1b780c468d40f4f7ca3e2b0f35b4",
+    "skills/graphify/references/extraction-spec.md": "c21c9fbffec8a65f3fc8ad93c34ec698633846c3ba3a0e3543c71b1a32a6cad5",
+    "skills/graphify/references/update.md": "66a13120e96344c0c5c39c54d899b94244c1f50dad6b093af3d633f0a44a3654",
+    "skills/graphify/references/hooks.md": "c3141e7124be8d1f0e96ff3895220a1b6318a644c4c6a60120e4aa6b1cd92d4a",
+    "skills/graphify/references/add-watch.md": "1e77351815547334c7e030f018dba513b303d397bf73d11fac47df03ace3b3f4"
   },
   "license_files": {
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",

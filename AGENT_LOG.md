@@ -1356,3 +1356,58 @@ Source commit matrix:
 | `DietrichGebert__ponytail` | `96608e078b2d` | `ebd8654c2c62` | 12 -> 12 | 12 -> 12 |
 | `nextlevelbuilder__ui-ux-pro-max-skill` | `ed766d3bf62f` | `6ec2bb58334c` | 13 -> 13 | 380 -> 381 |
 | `Graphify-Labs__graphify` | `340268a70a83` | `3671f31124fd` | 16 -> 16 | 128 -> 128 |
+
+## 2026-11-29 19:58:53Z
+
+- Action: Weekly automation refresh
+- Sources synced: 22
+- Skills indexed: 1459
+- Exact duplicate groups: 190
+- Repeated skill names: 355
+- Synced `addyosmani__agent-skills` at commit `e997ac5b9a74` with 26 skills and 58 files.
+- Synced `multica-ai__andrej-karpathy-skills` at commit `2c606141936f` with 1 skills and 1 files.
+- Synced `Imbad0202__academic-research-skills` at commit `2ca37dc0fece` with 5 skills and 1132 files.
+- Synced `mattpocock__skills` at commit `255351f0a1d3` with 39 skills and 69 files.
+- Synced `juliusbrussee__caveman` at commit `a8c62ab16611` with 28 skills and 42 files.
+- Synced `obra__Superpowers` at commit `22f0b463e7a5` with 15 skills and 80 files.
+- Synced `cursor__plugins` at commit `4d5593ed7f5d` with 175 skills and 461 files.
+- Synced `affaan-m__ECC` at commit `4adeee6732a1` with 1089 skills and 1440 files.
+- Synced `mvanhorn__last30days-skill` at commit `2107c767942a` with 1 skills and 200 files.
+- Synced `DietrichGebert__ponytail` at commit `ebd8654c2c62` with 12 skills and 12 files.
+- Synced `petergyang__no-ai-slop` at commit `000650b15698` with 1 skills and 2 files.
+- Synced `ayghri__i-have-adhd` at commit `bc3cc3caab7f` with 2 skills and 2 files.
+- Synced `Leonxlnx__taste-skill` at commit `952435f63ace` with 1 skills and 1631 files.
+- Synced `ChewingGlass__9a380da5d5a69a540b56d6449556ac5b` at commit `daad13e34461` with 1 skills and 1 files.
+- Synced `emilkowalski__skills` at commit `cdc447ac47ad` with 20 skills and 29 files.
+- Synced `humanlayer__skills` at commit `4d69d20f6e9b` with 7 skills and 83 files.
+- Synced `janestreet__agent_skills` at commit `469868f4489c` with 1 skills and 1 files.
+- Synced `googlechrome__modern-web-guidance` at commit `2b4aa13a72dd` with 2 skills and 236 files.
+- Synced `cloudflare__security-audit-skill` at commit `c1c8a8c14710` with 1 skills and 18 files.
+- Synced `nextlevelbuilder__ui-ux-pro-max-skill` at commit `968fb3156775` with 13 skills and 387 files.
+- Synced `Graphify-Labs__graphify` at commit `5d962d2da8a9` with 17 skills and 137 files.
+- Synced `shadcn__improve` at commit `cac56e1ebd3c` with 1 skills and 4 files.
+
+## 2026-11-29 — weekly refresh validation
+
+- Refreshed all 22 registered sources in an isolated checkout based on verified `origin/main` `781756cd7f02c0a9f07d98d86684146e4ed44aaf`. All source fetches succeeded; no archived code was executed.
+- 12 upstream commits advanced. Added Graphify `skills/graphify/SKILL.md` and the two Cursor `reframe` paths; no skills were removed. 32 existing skill hashes changed; the index grew 1456 -> 1459.
+- Exact duplicate groups increased 189 -> 190: the new Cursor `reframe` pair forms one group, while the existing Graphify group gained a fifth member. Three other existing groups changed hashes. Repeated-name groups increased 354 -> 355 with `reframe`.
+- The six removed Addy Osmani root checklist files remain upstream but are no longer referenced by retained skills; the updated skills instead reference retained per-skill `references/shared/` copies. One removed Google Chrome guidance file is absent from its current upstream Git tree.
+- All 55 pre-refresh regression tests passed. Verified 6,026 snapshot files against upstream Git blobs and executable modes, 5,700 retained text hashes, 9,569 linked references, 11 licenses, registered companion directories, catalogs, README and 1,501 local README links, independently recomputed duplicates, path containment and append-only logging. A static audit found 2,077 local Python import edges, with no missing modules or syntax skips.
+- All 53 HumanLayer `plugins/rpi/skills/rpi/` files match upstream Git objects. Caveman, Cursor statechart, Taste, ECC repository rules and academic reviewer package checks passed.
+- The initial optional memory lookup used an unset `CODEX_HOME`; reading the configured absolute automation memory path recovered the prior notes.
+
+| Source | Previous commit | Current commit | Skills | Snapshot files |
+| --- | --- | --- | --- | --- |
+| `addyosmani__agent-skills` | `8c99fa36d900` | `e997ac5b9a74` | 26 -> 26 | 48 -> 58 |
+| `Imbad0202__academic-research-skills` | `ae243ac2ad6e` | `2ca37dc0fece` | 5 -> 5 | 1130 -> 1132 |
+| `mattpocock__skills` | `abeeaf95660b` | `255351f0a1d3` | 39 -> 39 | 69 -> 69 |
+| `juliusbrussee__caveman` | `70f4f34e8348` | `a8c62ab16611` | 28 -> 28 | 42 -> 42 |
+| `cursor__plugins` | `7a583913eb1b` | `4d5593ed7f5d` | 173 -> 175 | 415 -> 461 |
+| `mvanhorn__last30days-skill` | `64b1f006f800` | `2107c767942a` | 1 -> 1 | 196 -> 200 |
+| `ayghri__i-have-adhd` | `1ecea1993b7f` | `bc3cc3caab7f` | 2 -> 2 | 2 -> 2 |
+| `Leonxlnx__taste-skill` | `f6b76575f949` | `952435f63ace` | 1 -> 1 | 1631 -> 1631 |
+| `emilkowalski__skills` | `64eb3deb9a5f` | `cdc447ac47ad` | 20 -> 20 | 29 -> 29 |
+| `googlechrome__modern-web-guidance` | `64a6d708f5a4` | `2b4aa13a72dd` | 2 -> 2 | 235 -> 236 |
+| `nextlevelbuilder__ui-ux-pro-max-skill` | `6ec2bb58334c` | `968fb3156775` | 13 -> 13 | 381 -> 387 |
+| `Graphify-Labs__graphify` | `3671f31124fd` | `5d962d2da8a9` | 16 -> 17 | 128 -> 137 |

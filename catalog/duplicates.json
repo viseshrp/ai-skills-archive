@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T20:02:06.393293+00:00",
+  "generated_at": "2026-11-29T19:58:53.198823+00:00",
   "exact_skill_duplicates": [
     {
       "sha256": "00a0d01e234f213d343f0040bbebd56e042978768ce5bb7117776a75bd9547e8",
@@ -334,6 +334,20 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/swift-protocol-di-testing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "cursor/plugins",
+          "path": "harness/pstack/claude-code/skills/reframe/SKILL.md"
+        },
+        {
+          "source_repo": "cursor/plugins",
+          "path": "pstack/skills/reframe/SKILL.md"
         }
       ]
     },
@@ -1372,20 +1386,6 @@
       ]
     },
     {
-      "sha256": "788d6fd86a35007845fd709fbcb788c7eda3c7dc51e63c67e276b0964d77faec",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "juliusbrussee/caveman",
-          "path": "plugins/caveman/skills/caveman-compress/SKILL.md"
-        },
-        {
-          "source_repo": "juliusbrussee/caveman",
-          "path": "skills/caveman-compress/SKILL.md"
-        }
-      ]
-    },
-    {
       "sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
       "count": 2,
       "locations": [
@@ -1410,20 +1410,6 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/swiftui-patterns/SKILL.md"
-        }
-      ]
-    },
-    {
-      "sha256": "7a5acd01a87896d82bc9cb0bfcf1bc1eb7008fb437f0bc60d692b30fd81ac084",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "juliusbrussee/caveman",
-          "path": "plugins/caveman/skills/cavecrew/SKILL.md"
-        },
-        {
-          "source_repo": "juliusbrussee/caveman",
-          "path": "skills/cavecrew/SKILL.md"
         }
       ]
     },
@@ -1508,6 +1494,20 @@
         {
           "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "path": "cli/assets/skills/slides/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "juliusbrussee/caveman",
+          "path": "plugins/caveman/skills/caveman-compress/SKILL.md"
+        },
+        {
+          "source_repo": "juliusbrussee/caveman",
+          "path": "skills/caveman-compress/SKILL.md"
         }
       ]
     },
@@ -1950,6 +1950,20 @@
       ]
     },
     {
+      "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "cursor/plugins",
+          "path": "harness/pstack/claude-code/skills/statechart/SKILL.md"
+        },
+        {
+          "source_repo": "cursor/plugins",
+          "path": "pstack/skills/statechart/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "b48edce72b47828fed94d7836237566e1b46f464050a799728b0cb7e41f11267",
       "count": 3,
       "locations": [
@@ -2061,7 +2075,7 @@
     },
     {
       "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "Graphify-Labs/graphify",
@@ -2078,6 +2092,10 @@
         {
           "source_repo": "Graphify-Labs/graphify",
           "path": "graphify/skill.md"
+        },
+        {
+          "source_repo": "Graphify-Labs/graphify",
+          "path": "skills/graphify/SKILL.md"
         }
       ]
     },
@@ -2204,20 +2222,6 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/springboot-verification/SKILL.md"
-        }
-      ]
-    },
-    {
-      "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "cursor/plugins",
-          "path": "harness/pstack/claude-code/skills/statechart/SKILL.md"
-        },
-        {
-          "source_repo": "cursor/plugins",
-          "path": "pstack/skills/statechart/SKILL.md"
         }
       ]
     },
@@ -2400,6 +2404,20 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/latency-critical-systems/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "juliusbrussee/caveman",
+          "path": "plugins/caveman/skills/cavecrew/SKILL.md"
+        },
+        {
+          "source_repo": "juliusbrussee/caveman",
+          "path": "skills/cavecrew/SKILL.md"
         }
       ]
     },
@@ -3664,12 +3682,12 @@
         {
           "source_repo": "juliusbrussee/caveman",
           "path": "plugins/caveman/skills/cavecrew/SKILL.md",
-          "sha256": "7a5acd01a87896d82bc9cb0bfcf1bc1eb7008fb437f0bc60d692b30fd81ac084"
+          "sha256": "e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674"
         },
         {
           "source_repo": "juliusbrussee/caveman",
           "path": "skills/cavecrew/SKILL.md",
-          "sha256": "7a5acd01a87896d82bc9cb0bfcf1bc1eb7008fb437f0bc60d692b30fd81ac084"
+          "sha256": "e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674"
         }
       ]
     },
@@ -3696,12 +3714,12 @@
         {
           "source_repo": "juliusbrussee/caveman",
           "path": "plugins/caveman/skills/caveman-compress/SKILL.md",
-          "sha256": "788d6fd86a35007845fd709fbcb788c7eda3c7dc51e63c67e276b0964d77faec"
+          "sha256": "86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9"
         },
         {
           "source_repo": "juliusbrussee/caveman",
           "path": "skills/caveman-compress/SKILL.md",
-          "sha256": "788d6fd86a35007845fd709fbcb788c7eda3c7dc51e63c67e276b0964d77faec"
+          "sha256": "86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9"
         }
       ]
     },
@@ -3717,7 +3735,7 @@
         {
           "source_repo": "juliusbrussee/caveman",
           "path": "skills/caveman-stats/SKILL.md",
-          "sha256": "4632f1611a56483df7851a0dabcc1e0c1952393cd8f5d08ddeda17f81a4e1e50"
+          "sha256": "245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4"
         }
       ]
     },
@@ -5991,7 +6009,7 @@
     },
     {
       "skill_name": "graphify",
-      "count": 16,
+      "count": 17,
       "locations": [
         {
           "source_repo": "Graphify-Labs/graphify",
@@ -6071,6 +6089,11 @@
         {
           "source_repo": "Graphify-Labs/graphify",
           "path": "graphify/skill.md",
+          "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d"
+        },
+        {
+          "source_repo": "Graphify-Labs/graphify",
+          "path": "skills/graphify/SKILL.md",
           "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d"
         }
       ]
@@ -8160,12 +8183,12 @@
         {
           "source_repo": "cursor/plugins",
           "path": "harness/pstack/claude-code/skills/poteto-help/SKILL.md",
-          "sha256": "929c228757b2c11836a86525898be3d6fcf1803e2da4240615a0c1f67c028fe2"
+          "sha256": "3583408ebe8d69140fd96fc0b088a1d9300319fdb44c6623a9184c9281978a0e"
         },
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/poteto-help/SKILL.md",
-          "sha256": "d6d72057e5cdfa5cebeec88ee50d1ebf8f46f2e64788f5580968a73a16aba08d"
+          "sha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b"
         }
       ]
     },
@@ -9213,6 +9236,22 @@
       ]
     },
     {
+      "skill_name": "reframe",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "cursor/plugins",
+          "path": "harness/pstack/claude-code/skills/reframe/SKILL.md",
+          "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3"
+        },
+        {
+          "source_repo": "cursor/plugins",
+          "path": "pstack/skills/reframe/SKILL.md",
+          "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3"
+        }
+      ]
+    },
+    {
       "skill_name": "regex-vs-llm-structured-text",
       "count": 4,
       "locations": [
@@ -10012,12 +10051,12 @@
         {
           "source_repo": "cursor/plugins",
           "path": "harness/pstack/claude-code/skills/statechart/SKILL.md",
-          "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e"
+          "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f"
         },
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/statechart/SKILL.md",
-          "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e"
+          "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f"
         }
       ]
     },
@@ -10376,7 +10415,7 @@
         {
           "source_repo": "addyosmani/agent-skills",
           "path": "skills/test-driven-development/SKILL.md",
-          "sha256": "24ff76db6227bd74075381f16a5830add333439968f23c3f73987fac2290fe2a"
+          "sha256": "e091e4569a448c03bce50e2eef565f10c04a24d58392b454ae625804132f2ac0"
         },
         {
           "source_repo": "obra/Superpowers",

@@ -6,7 +6,7 @@
     "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
     "path": "skills/accessibility-engineering/SKILL.md",
     "relative_directory": "skills/accessibility-engineering",
-    "sha256": "db13af2af8be2a3342adf4c4c930cf205241ae6a17dcc566a9cffbee01319557",
+    "sha256": "75890ff5b6ec110606d023905a2905294b5fd87de60ae7b5f675099ee24dcebe",
     "linked_local_files": [
       "agents/accessibility-auditor.md",
       "agents/code-reviewer.md",
@@ -14,13 +14,14 @@
       "agents/test-engineer.md",
       "agents/web-performance-auditor.md",
       "docs/agents.md",
-      "references/accessibility-checklist.md",
       "references/orchestration-patterns.md",
-      "references/performance-checklist.md",
+      "skills/accessibility-engineering/references/shared/accessibility-checklist.md",
       "skills/accessibility-engineering/scripts/audit-a11y.sh",
       "skills/frontend-ui-engineering/SKILL.md",
+      "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
       "skills/performance-optimization/SKILL.md",
-      "skills/performance-optimization/references/optimization-patterns.md"
+      "skills/performance-optimization/references/optimization-patterns.md",
+      "skills/performance-optimization/references/shared/performance-checklist.md"
     ]
   },
   {
@@ -50,7 +51,7 @@
     "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
     "path": "skills/ci-cd-and-automation/SKILL.md",
     "relative_directory": "skills/ci-cd-and-automation",
-    "sha256": "1710bed2509331cd2d570ee6effba1a1479f65e6b761b3b765ce343356d9dcf5",
+    "sha256": "db0d56d0c442442cc63bf7bc746ec71229535537e1c836309dfe5ece7c273b36",
     "linked_local_files": []
   },
   {
@@ -60,10 +61,10 @@
     "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.",
     "path": "skills/code-review-and-quality/SKILL.md",
     "relative_directory": "skills/code-review-and-quality",
-    "sha256": "4699e7a1b4ad2f325a77cad28d9f78ea11fd9f7f0e1e813e0cbbbab4e7964607",
+    "sha256": "bf8aed920c98c5636a6d3417a09ab23cc33b0e5fc05853fc9744e12f36183366",
     "linked_local_files": [
-      "references/performance-checklist.md",
-      "references/security-checklist.md"
+      "skills/code-review-and-quality/references/shared/performance-checklist.md",
+      "skills/code-review-and-quality/references/shared/security-checklist.md"
     ]
   },
   {
@@ -136,9 +137,9 @@
     "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later.",
     "path": "skills/doubt-driven-development/SKILL.md",
     "relative_directory": "skills/doubt-driven-development",
-    "sha256": "7a7d53d9d2b93ca7af8d882718753dc7887716f143e7937ecbc381f26416bda7",
+    "sha256": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8",
     "linked_local_files": [
-      "references/orchestration-patterns.md"
+      "skills/doubt-driven-development/references/shared/orchestration-patterns.md"
     ]
   },
   {
@@ -148,9 +149,9 @@
     "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
     "path": "skills/frontend-ui-engineering/SKILL.md",
     "relative_directory": "skills/frontend-ui-engineering",
-    "sha256": "5c322ec445ed5a2094617c8c01b4b5b138aaf73fccf5c89ec95081fe4e50923a",
+    "sha256": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
     "linked_local_files": [
-      "references/accessibility-checklist.md"
+      "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md"
     ]
   },
   {
@@ -185,9 +186,9 @@
     "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a feature flag, when you're about to write a large amount of code at once, or when a task feels too big to land in one step.",
     "path": "skills/incremental-implementation/SKILL.md",
     "relative_directory": "skills/incremental-implementation",
-    "sha256": "df66536610071727feae1ca95f3c391c248ad828041750ccd3699cce763aa00b",
+    "sha256": "91364c5768309c0787a17f017de877cab40d199f1c2f320b007fc1f05188da72",
     "linked_local_files": [
-      "references/definition-of-done.md"
+      "skills/incremental-implementation/references/shared/definition-of-done.md"
     ]
   },
   {
@@ -207,9 +208,9 @@
     "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when production issues are reported but you can't tell what happened from the available data.",
     "path": "skills/observability-and-instrumentation/SKILL.md",
     "relative_directory": "skills/observability-and-instrumentation",
-    "sha256": "e7fcb0820306d46268de9594d676ad98e35040858926c412b7000faa52a61f87",
+    "sha256": "34a1c3889dfd2558692fcbf1ada020e71f41116722e30c1a7dbeb6268953d4cc",
     "linked_local_files": [
-      "references/observability-checklist.md"
+      "skills/observability-and-instrumentation/references/shared/observability-checklist.md"
     ]
   },
   {
@@ -219,10 +220,10 @@
     "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
     "path": "skills/performance-optimization/SKILL.md",
     "relative_directory": "skills/performance-optimization",
-    "sha256": "82af71540457cf853893685211f64509cd1e781c0de09d0186f16960f2d6eeba",
+    "sha256": "5f1e070d962230de8bab53768da2a72300a4ea2f11a7a81bbdf5b0e3c297d0e0",
     "linked_local_files": [
-      "references/performance-checklist.md",
-      "skills/performance-optimization/references/optimization-patterns.md"
+      "skills/performance-optimization/references/optimization-patterns.md",
+      "skills/performance-optimization/references/shared/performance-checklist.md"
     ]
   },
   {
@@ -232,9 +233,9 @@
     "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.",
     "path": "skills/planning-and-task-breakdown/SKILL.md",
     "relative_directory": "skills/planning-and-task-breakdown",
-    "sha256": "b38e35d4f6030a11423082679b1c4d0988c91a3569a3434ff0f8b9799657d630",
+    "sha256": "79a81f25f4e32ad94fb654e6fa85f63cc69455f1ff2edc8704647d4e0d6c23e1",
     "linked_local_files": [
-      "references/definition-of-done.md"
+      "skills/planning-and-task-breakdown/references/shared/definition-of-done.md"
     ]
   },
   {
@@ -244,10 +245,10 @@
     "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
     "path": "skills/security-and-hardening/SKILL.md",
     "relative_directory": "skills/security-and-hardening",
-    "sha256": "f78655c64329b53ee216c9bc1b8c01f6cd40d2e9caad35944f4b0dbed8fd16b7",
+    "sha256": "61eb8050566ffab5ab0f891c247cacae615f685b83f0d9e02283561761ea692b",
     "linked_local_files": [
-      "references/security-checklist.md",
-      "skills/security-and-hardening/references/hardening-patterns.md"
+      "skills/security-and-hardening/references/hardening-patterns.md",
+      "skills/security-and-hardening/references/shared/security-checklist.md"
     ]
   },
   {
@@ -257,12 +258,12 @@
     "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
     "path": "skills/shipping-and-launch/SKILL.md",
     "relative_directory": "skills/shipping-and-launch",
-    "sha256": "92fec446ec4e947a7b8aac88b851aa5743ff8cb39d5987fb53df08ba8a160d64",
+    "sha256": "1d16f1baf1a43401f65c8b97525770478d347fd66f4504e043b90d966eebfb1f",
     "linked_local_files": [
-      "references/accessibility-checklist.md",
-      "references/definition-of-done.md",
-      "references/performance-checklist.md",
-      "references/security-checklist.md"
+      "skills/shipping-and-launch/references/shared/accessibility-checklist.md",
+      "skills/shipping-and-launch/references/shared/definition-of-done.md",
+      "skills/shipping-and-launch/references/shared/performance-checklist.md",
+      "skills/shipping-and-launch/references/shared/security-checklist.md"
     ]
   },
   {
@@ -284,11 +285,11 @@
     "relative_directory": "skills/spec-driven-development",
     "sha256": "516eaa5fbe8b1dd2e3a675f0a4361443d3828c41aec04750ae4b3143bb4f82ed",
     "linked_local_files": [
-      "references/definition-of-done.md",
-      "references/testing-patterns.md",
       "skills/context-engineering/SKILL.md",
       "skills/incremental-implementation/SKILL.md",
-      "skills/test-driven-development/SKILL.md"
+      "skills/incremental-implementation/references/shared/definition-of-done.md",
+      "skills/test-driven-development/SKILL.md",
+      "skills/test-driven-development/references/shared/testing-patterns.md"
     ]
   },
   {
@@ -298,9 +299,9 @@
     "description": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality. Use when asked to add tests to a function, fix a bug in it or change its behavior, even when the code is pasted inline, the request does not mention tests and the answer looks obvious from reading it. The skill writes the failing test first and changes the function second, never the change alone.",
     "path": "skills/test-driven-development/SKILL.md",
     "relative_directory": "skills/test-driven-development",
-    "sha256": "24ff76db6227bd74075381f16a5830add333439968f23c3f73987fac2290fe2a",
+    "sha256": "e091e4569a448c03bce50e2eef565f10c04a24d58392b454ae625804132f2ac0",
     "linked_local_files": [
-      "references/testing-patterns.md"
+      "skills/test-driven-development/references/shared/testing-patterns.md"
     ]
   },
   {
@@ -310,9 +311,9 @@
     "description": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This is the meta-skill that governs how all other skills are discovered and invoked.",
     "path": "skills/using-agent-skills/SKILL.md",
     "relative_directory": "skills/using-agent-skills",
-    "sha256": "4a0eba3e2886b427d8a48fd2ba01a95ef0704e5f69d69df1f19060d26e702aef",
+    "sha256": "64480af1093a735cc8844ffe6157295a7920c4d5e4160b7c1967098a4545c5f3",
     "linked_local_files": [
-      "references/definition-of-done.md"
+      "skills/using-agent-skills/references/shared/definition-of-done.md"
     ]
   },
   {
@@ -1229,6 +1230,7 @@
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
+      "scripts/test_tier0_title_gate_prompt_sync.py",
       "scripts/test_title_fuzzy_false_positive.py",
       "scripts/test_tortured_phrase_screening.py",
       "scripts/test_transport_fixture_citation_gate.py",
@@ -1457,6 +1459,7 @@
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/paper_configuration_record.md",
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/stage3_reviewer_excerpt.md",
       "tests/fixtures/v3.6.6-ab/manifest.yaml",
+      "tests/test_formatter_1162.py",
       "tests/test_helpers.py",
       "tests/test_mark_read_args.py",
       "tools/release-discipline/scripts/check_command_invariants.py"
@@ -2367,6 +2370,7 @@
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
+      "scripts/test_tier0_title_gate_prompt_sync.py",
       "scripts/test_title_fuzzy_false_positive.py",
       "scripts/test_tortured_phrase_screening.py",
       "scripts/test_transport_fixture_citation_gate.py",
@@ -2595,6 +2599,7 @@
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/paper_configuration_record.md",
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/stage3_reviewer_excerpt.md",
       "tests/fixtures/v3.6.6-ab/manifest.yaml",
+      "tests/test_formatter_1162.py",
       "tests/test_helpers.py",
       "tests/test_mark_read_args.py",
       "tools/release-discipline/scripts/check_command_invariants.py"
@@ -2607,7 +2612,7 @@
     "description": "Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check -> finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory, coverage-bounded integrity checks, two-stage peer review, and auditable quality-assurance artifacts. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow, \uc5f0\uad6c\ubd80\ud130 \ub17c\ubb38\uae4c\uc9c0, \uc5f0\uad6c \uc8fc\uc81c \uc124\uc815\ubd80\ud130 \ub17c\ubb38 \uc644\uc131\uae4c\uc9c0, \ub17c\ubb38 \uc804\uccb4 \uc6cc\ud06c\ud50c\ub85c, flujo de trabajo acad\u00e9mico, investigaci\u00f3n a art\u00edculo, flujo completo de art\u00edculo, pipeline de investigaci\u00f3n completa, publicaci\u00f3n de investigaci\u00f3n, flujo de trabajo completo del art\u00edculo.",
     "path": "academic-pipeline/SKILL.md",
     "relative_directory": "academic-pipeline",
-    "sha256": "cca9a5d29e1a0825e008bdf609c2230e9fcc8c87891681eeb77bfba32b247cf6",
+    "sha256": "5ac4493f5e7cadc42748cfa3f016aa7ff6a35ebd736d2b4f817a9269efe4ed47",
     "linked_local_files": [
       ".claude-plugin/marketplace.json",
       ".claude-plugin/plugin.json",
@@ -3505,6 +3510,7 @@
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
+      "scripts/test_tier0_title_gate_prompt_sync.py",
       "scripts/test_title_fuzzy_false_positive.py",
       "scripts/test_tortured_phrase_screening.py",
       "scripts/test_transport_fixture_citation_gate.py",
@@ -3733,6 +3739,7 @@
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/paper_configuration_record.md",
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/stage3_reviewer_excerpt.md",
       "tests/fixtures/v3.6.6-ab/manifest.yaml",
+      "tests/test_formatter_1162.py",
       "tests/test_helpers.py",
       "tests/test_mark_read_args.py",
       "tools/release-discipline/scripts/check_command_invariants.py"
@@ -4643,6 +4650,7 @@
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
+      "scripts/test_tier0_title_gate_prompt_sync.py",
       "scripts/test_title_fuzzy_false_positive.py",
       "scripts/test_tortured_phrase_screening.py",
       "scripts/test_transport_fixture_citation_gate.py",
@@ -4871,6 +4879,7 @@
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/paper_configuration_record.md",
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/stage3_reviewer_excerpt.md",
       "tests/fixtures/v3.6.6-ab/manifest.yaml",
+      "tests/test_formatter_1162.py",
       "tests/test_helpers.py",
       "tests/test_mark_read_args.py",
       "tools/release-discipline/scripts/check_command_invariants.py"
@@ -5781,6 +5790,7 @@
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
+      "scripts/test_tier0_title_gate_prompt_sync.py",
       "scripts/test_title_fuzzy_false_positive.py",
       "scripts/test_tortured_phrase_screening.py",
       "scripts/test_transport_fixture_citation_gate.py",
@@ -6008,6 +6018,7 @@
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/paper_configuration_record.md",
       "tests/fixtures/v3.6.6-ab/inputs/paperC-known-fail-01/stage3_reviewer_excerpt.md",
       "tests/fixtures/v3.6.6-ab/manifest.yaml",
+      "tests/test_formatter_1162.py",
       "tests/test_helpers.py",
       "tests/test_mark_read_args.py",
       "tools/release-discipline/scripts/check_command_invariants.py"
@@ -6204,7 +6215,7 @@
     "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
     "path": "skills/engineering/to-tickets/SKILL.md",
     "relative_directory": "skills/engineering/to-tickets",
-    "sha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+    "sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
     "linked_local_files": []
   },
   {
@@ -6246,10 +6257,10 @@
     "source_repo": "mattpocock/skills",
     "repo_key": "mattpocock__skills",
     "skill_name": "chief-of-staff",
-    "description": "Pursue a long-running goal in a single session by co-ordinating subagents.",
+    "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
     "path": "skills/in-progress/chief-of-staff/SKILL.md",
     "relative_directory": "skills/in-progress/chief-of-staff",
-    "sha256": "f4c1d6533edece6b275155911cb627154a6b13e2bc19934f77330f3afdd07987",
+    "sha256": "1f508d8ebbdbad8704bb24c5016094897a4ebbfe5804e370434b5e5fbeb59c4a",
     "linked_local_files": []
   },
   {
@@ -6455,7 +6466,7 @@
     "description": ">",
     "path": "plugins/caveman/skills/cavecrew/SKILL.md",
     "relative_directory": "plugins/caveman/skills/cavecrew",
-    "sha256": "7a5acd01a87896d82bc9cb0bfcf1bc1eb7008fb437f0bc60d692b30fd81ac084",
+    "sha256": "e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674",
     "linked_local_files": []
   },
   {
@@ -6475,7 +6486,7 @@
     "description": ">",
     "path": "plugins/caveman/skills/caveman-compress/SKILL.md",
     "relative_directory": "plugins/caveman/skills/caveman-compress",
-    "sha256": "788d6fd86a35007845fd709fbcb788c7eda3c7dc51e63c67e276b0964d77faec",
+    "sha256": "86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9",
     "linked_local_files": [
       "plugins/caveman/skills/caveman-compress/scripts/__init__.py",
       "plugins/caveman/skills/caveman-compress/scripts/__main__.py",
@@ -6525,7 +6536,7 @@
     "description": ">",
     "path": "skills/cavecrew/SKILL.md",
     "relative_directory": "skills/cavecrew",
-    "sha256": "7a5acd01a87896d82bc9cb0bfcf1bc1eb7008fb437f0bc60d692b30fd81ac084",
+    "sha256": "e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674",
     "linked_local_files": []
   },
   {
@@ -6555,7 +6566,7 @@
     "description": ">",
     "path": "skills/caveman-compress/SKILL.md",
     "relative_directory": "skills/caveman-compress",
-    "sha256": "788d6fd86a35007845fd709fbcb788c7eda3c7dc51e63c67e276b0964d77faec",
+    "sha256": "86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9",
     "linked_local_files": [
       "skills/caveman-compress/scripts/__init__.py",
       "skills/caveman-compress/scripts/__main__.py",
@@ -6593,7 +6604,7 @@
     "description": "Read-only repository explorer for cold-start orientation, broad cross-file localization, or when a direct search failed. Skip it when the exact file or symbol is already named. Returns path:line citations only; its reads stay out of main context.",
     "path": "skills/caveman-explore/SKILL.md",
     "relative_directory": "skills/caveman-explore",
-    "sha256": "908f504ce45f5f8517ac7b64dc89fef57c4519d26f92b0b1843febf4b6fe2ac8",
+    "sha256": "583e5fb5c51590ecc63ca91d9796e968e5133837be61e66b2b7d43d48d04271f",
     "linked_local_files": []
   },
   {
@@ -6663,7 +6674,7 @@
     "description": ">",
     "path": "skills/caveman-stats/SKILL.md",
     "relative_directory": "skills/caveman-stats",
-    "sha256": "4632f1611a56483df7851a0dabcc1e0c1952393cd8f5d08ddeda17f81a4e1e50",
+    "sha256": "245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4",
     "linked_local_files": []
   },
   {
@@ -7534,6 +7545,28 @@
       "harness/pstack/claude-code/skills/statechart/scripts/ir.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/janitor.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/kill.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/Extract.lean",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/mermaid.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/report.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/frontends/facts.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/frontends/view.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/ir.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/attribute.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/blocks.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/budget.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/check.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/contract.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/fold.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/inline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/mark.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/reduce.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/trust.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/pipeline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/run.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/toolchain.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/annotate.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/label.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/lift.ts",
@@ -7690,7 +7723,7 @@
     "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
     "path": "harness/pstack/claude-code/skills/poteto-help/SKILL.md",
     "relative_directory": "harness/pstack/claude-code/skills/poteto-help",
-    "sha256": "929c228757b2c11836a86525898be3d6fcf1803e2da4240615a0c1f67c028fe2",
+    "sha256": "3583408ebe8d69140fd96fc0b088a1d9300319fdb44c6623a9184c9281978a0e",
     "linked_local_files": [
       "harness/pstack/claude-code/README.md",
       "harness/pstack/claude-code/agents/comment-sicko.md",
@@ -7788,6 +7821,7 @@
       "harness/pstack/claude-code/skills/principle-type-system-discipline/SKILL.md",
       "harness/pstack/claude-code/skills/recall/SKILL.md",
       "harness/pstack/claude-code/skills/reflect/SKILL.md",
+      "harness/pstack/claude-code/skills/reframe/SKILL.md",
       "harness/pstack/claude-code/skills/setup-pstack/SKILL.md",
       "harness/pstack/claude-code/skills/sharpen/SKILL.md",
       "harness/pstack/claude-code/skills/show-me-your-work/SKILL.md",
@@ -7811,6 +7845,28 @@
       "harness/pstack/claude-code/skills/statechart/scripts/ir.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/janitor.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/kill.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/Extract.lean",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/mermaid.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/report.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/frontends/facts.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/frontends/view.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/ir.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/attribute.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/blocks.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/budget.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/check.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/contract.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/fold.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/inline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/mark.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/reduce.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/trust.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/pipeline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/run.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/toolchain.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/annotate.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/label.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/lift.ts",
@@ -8151,6 +8207,16 @@
   {
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
+    "skill_name": "reframe",
+    "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+    "path": "harness/pstack/claude-code/skills/reframe/SKILL.md",
+    "relative_directory": "harness/pstack/claude-code/skills/reframe",
+    "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
     "skill_name": "setup-pstack",
     "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, \"configure pstack models\", \"pstack budget\", or changing pstack's model choices.",
     "path": "harness/pstack/claude-code/skills/setup-pstack/SKILL.md",
@@ -8188,10 +8254,10 @@
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
     "skill_name": "statechart",
-    "description": "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states.",
+    "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
     "path": "harness/pstack/claude-code/skills/statechart/SKILL.md",
     "relative_directory": "harness/pstack/claude-code/skills/statechart",
-    "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+    "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
     "linked_local_files": [
       "harness/pstack/claude-code/skills/statechart/references/render.md",
       "harness/pstack/claude-code/skills/statechart/scripts/backends/cfg.ts",
@@ -8210,6 +8276,28 @@
       "harness/pstack/claude-code/skills/statechart/scripts/ir.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/janitor.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/kill.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/Extract.lean",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/mermaid.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/backends/report.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/frontends/facts.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/frontends/view.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/ir.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/attribute.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/blocks.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/budget.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/check.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/contract.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/fold.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/inline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/mark.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/reduce.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/trust.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/pipeline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/run.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/lean/toolchain.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/annotate.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/label.ts",
       "harness/pstack/claude-code/skills/statechart/scripts/passes/lift.ts",
@@ -8511,6 +8599,28 @@
       "pstack/skills/statechart/scripts/ir.ts",
       "pstack/skills/statechart/scripts/janitor.ts",
       "pstack/skills/statechart/scripts/kill.ts",
+      "pstack/skills/statechart/scripts/lean/Extract.lean",
+      "pstack/skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "pstack/skills/statechart/scripts/lean/backends/mermaid.ts",
+      "pstack/skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "pstack/skills/statechart/scripts/lean/backends/report.ts",
+      "pstack/skills/statechart/scripts/lean/frontends/facts.ts",
+      "pstack/skills/statechart/scripts/lean/frontends/view.ts",
+      "pstack/skills/statechart/scripts/lean/ir.ts",
+      "pstack/skills/statechart/scripts/lean/passes/attribute.ts",
+      "pstack/skills/statechart/scripts/lean/passes/blocks.ts",
+      "pstack/skills/statechart/scripts/lean/passes/budget.ts",
+      "pstack/skills/statechart/scripts/lean/passes/check.ts",
+      "pstack/skills/statechart/scripts/lean/passes/contract.ts",
+      "pstack/skills/statechart/scripts/lean/passes/fold.ts",
+      "pstack/skills/statechart/scripts/lean/passes/inline.ts",
+      "pstack/skills/statechart/scripts/lean/passes/mark.ts",
+      "pstack/skills/statechart/scripts/lean/passes/reduce.ts",
+      "pstack/skills/statechart/scripts/lean/passes/trust.ts",
+      "pstack/skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "pstack/skills/statechart/scripts/lean/pipeline.ts",
+      "pstack/skills/statechart/scripts/lean/run.ts",
+      "pstack/skills/statechart/scripts/lean/toolchain.ts",
       "pstack/skills/statechart/scripts/passes/annotate.ts",
       "pstack/skills/statechart/scripts/passes/label.ts",
       "pstack/skills/statechart/scripts/passes/lift.ts",
@@ -8652,7 +8762,7 @@
     "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
     "path": "pstack/skills/poteto-help/SKILL.md",
     "relative_directory": "pstack/skills/poteto-help",
-    "sha256": "d6d72057e5cdfa5cebeec88ee50d1ebf8f46f2e64788f5580968a73a16aba08d",
+    "sha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b",
     "linked_local_files": [
       "pstack/README.md",
       "pstack/agents/comment-sicko.md",
@@ -8757,6 +8867,7 @@
       "pstack/skills/principle-type-system-discipline/SKILL.md",
       "pstack/skills/recall/SKILL.md",
       "pstack/skills/reflect/SKILL.md",
+      "pstack/skills/reframe/SKILL.md",
       "pstack/skills/setup-pstack/SKILL.md",
       "pstack/skills/sharpen/SKILL.md",
       "pstack/skills/show-me-your-work/SKILL.md",
@@ -8780,6 +8891,28 @@
       "pstack/skills/statechart/scripts/ir.ts",
       "pstack/skills/statechart/scripts/janitor.ts",
       "pstack/skills/statechart/scripts/kill.ts",
+      "pstack/skills/statechart/scripts/lean/Extract.lean",
+      "pstack/skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "pstack/skills/statechart/scripts/lean/backends/mermaid.ts",
+      "pstack/skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "pstack/skills/statechart/scripts/lean/backends/report.ts",
+      "pstack/skills/statechart/scripts/lean/frontends/facts.ts",
+      "pstack/skills/statechart/scripts/lean/frontends/view.ts",
+      "pstack/skills/statechart/scripts/lean/ir.ts",
+      "pstack/skills/statechart/scripts/lean/passes/attribute.ts",
+      "pstack/skills/statechart/scripts/lean/passes/blocks.ts",
+      "pstack/skills/statechart/scripts/lean/passes/budget.ts",
+      "pstack/skills/statechart/scripts/lean/passes/check.ts",
+      "pstack/skills/statechart/scripts/lean/passes/contract.ts",
+      "pstack/skills/statechart/scripts/lean/passes/fold.ts",
+      "pstack/skills/statechart/scripts/lean/passes/inline.ts",
+      "pstack/skills/statechart/scripts/lean/passes/mark.ts",
+      "pstack/skills/statechart/scripts/lean/passes/reduce.ts",
+      "pstack/skills/statechart/scripts/lean/passes/trust.ts",
+      "pstack/skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "pstack/skills/statechart/scripts/lean/pipeline.ts",
+      "pstack/skills/statechart/scripts/lean/run.ts",
+      "pstack/skills/statechart/scripts/lean/toolchain.ts",
       "pstack/skills/statechart/scripts/passes/annotate.ts",
       "pstack/skills/statechart/scripts/passes/label.ts",
       "pstack/skills/statechart/scripts/passes/lift.ts",
@@ -9113,6 +9246,16 @@
   {
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
+    "skill_name": "reframe",
+    "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+    "path": "pstack/skills/reframe/SKILL.md",
+    "relative_directory": "pstack/skills/reframe",
+    "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
     "skill_name": "setup-pstack",
     "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, \"configure pstack models\", \"pstack budget\", or changing pstack's model choices.",
     "path": "pstack/skills/setup-pstack/SKILL.md",
@@ -9147,10 +9290,10 @@
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
     "skill_name": "statechart",
-    "description": "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states.",
+    "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
     "path": "pstack/skills/statechart/SKILL.md",
     "relative_directory": "pstack/skills/statechart",
-    "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+    "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
     "linked_local_files": [
       "pstack/skills/statechart/references/render.md",
       "pstack/skills/statechart/scripts/backends/cfg.ts",
@@ -9169,6 +9312,28 @@
       "pstack/skills/statechart/scripts/ir.ts",
       "pstack/skills/statechart/scripts/janitor.ts",
       "pstack/skills/statechart/scripts/kill.ts",
+      "pstack/skills/statechart/scripts/lean/Extract.lean",
+      "pstack/skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "pstack/skills/statechart/scripts/lean/backends/mermaid.ts",
+      "pstack/skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "pstack/skills/statechart/scripts/lean/backends/report.ts",
+      "pstack/skills/statechart/scripts/lean/frontends/facts.ts",
+      "pstack/skills/statechart/scripts/lean/frontends/view.ts",
+      "pstack/skills/statechart/scripts/lean/ir.ts",
+      "pstack/skills/statechart/scripts/lean/passes/attribute.ts",
+      "pstack/skills/statechart/scripts/lean/passes/blocks.ts",
+      "pstack/skills/statechart/scripts/lean/passes/budget.ts",
+      "pstack/skills/statechart/scripts/lean/passes/check.ts",
+      "pstack/skills/statechart/scripts/lean/passes/contract.ts",
+      "pstack/skills/statechart/scripts/lean/passes/fold.ts",
+      "pstack/skills/statechart/scripts/lean/passes/inline.ts",
+      "pstack/skills/statechart/scripts/lean/passes/mark.ts",
+      "pstack/skills/statechart/scripts/lean/passes/reduce.ts",
+      "pstack/skills/statechart/scripts/lean/passes/trust.ts",
+      "pstack/skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "pstack/skills/statechart/scripts/lean/pipeline.ts",
+      "pstack/skills/statechart/scripts/lean/run.ts",
+      "pstack/skills/statechart/scripts/lean/toolchain.ts",
       "pstack/skills/statechart/scripts/passes/annotate.ts",
       "pstack/skills/statechart/scripts/passes/label.ts",
       "pstack/skills/statechart/scripts/passes/lift.ts",
@@ -9393,7 +9558,7 @@
     "description": ">-",
     "path": "third_party/x/skills/x-api-mcp-guide/SKILL.md",
     "relative_directory": "third_party/x/skills/x-api-mcp-guide",
-    "sha256": "b005b455cf0bed433f280b8f07ce74dcd30948d84e861e3cef907e9c77323ad6",
+    "sha256": "f748e3bbec382e32fc6896e98e863254b422ae1dc981ee14e962b6c7f9605844",
     "linked_local_files": []
   },
   {
@@ -21200,10 +21365,10 @@
     "source_repo": "mvanhorn/last30days-skill",
     "repo_key": "mvanhorn__last30days-skill",
     "skill_name": "last30days",
-    "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
+    "description": "Research the last 30 days; doctor diagnoses broken sources.",
     "path": "skills/last30days/SKILL.md",
     "relative_directory": "skills/last30days",
-    "sha256": "3d7e9d085ad8a6719001b0e053ba31ef1bd6275c55cb3333a3dbd91955adce11",
+    "sha256": "f748948b9f6580d729fc5cf70aa0f7697402e21329d054af8385ae501c695f5f",
     "linked_local_files": [
       "skills/last30days/references/agent-mode.md",
       "skills/last30days/references/category-peers.md",
@@ -21234,6 +21399,7 @@
       "skills/last30days/scripts/lib/agentcookie.py",
       "skills/last30days/scripts/lib/amazon.py",
       "skills/last30days/scripts/lib/arxiv.py",
+      "skills/last30days/scripts/lib/auth_safety.py",
       "skills/last30days/scripts/lib/backends.py",
       "skills/last30days/scripts/lib/bird_x.py",
       "skills/last30days/scripts/lib/bluesky.py",
@@ -21297,6 +21463,7 @@
       "skills/last30days/scripts/lib/jobs_digest.py",
       "skills/last30days/scripts/lib/jobs_story.py",
       "skills/last30days/scripts/lib/jobs_teams.py",
+      "skills/last30days/scripts/lib/juejin.py",
       "skills/last30days/scripts/lib/library.py",
       "skills/last30days/scripts/lib/library_index.py",
       "skills/last30days/scripts/lib/linkedin.py",
@@ -21342,6 +21509,7 @@
       "skills/last30days/scripts/lib/report_checklist.py",
       "skills/last30days/scripts/lib/rerank.py",
       "skills/last30days/scripts/lib/resolve.py",
+      "skills/last30days/scripts/lib/rust_accel.py",
       "skills/last30days/scripts/lib/safari_cookies.py",
       "skills/last30days/scripts/lib/schema.py",
       "skills/last30days/scripts/lib/setup_wizard.py",
@@ -21364,6 +21532,7 @@
       "skills/last30days/scripts/lib/truthsocial.py",
       "skills/last30days/scripts/lib/ui.py",
       "skills/last30days/scripts/lib/usage.py",
+      "skills/last30days/scripts/lib/v2ex.py",
       "skills/last30days/scripts/lib/vendor/bird-search/LICENSE",
       "skills/last30days/scripts/lib/vendor/bird-search/bird-search.mjs",
       "skills/last30days/scripts/lib/vendor/bird-search/lib/cookies.js",
@@ -23340,10 +23509,10 @@
     "source_repo": "emilkowalski/skills",
     "repo_key": "emilkowalski__skills",
     "skill_name": "gestures",
-    "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm \u2014 or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on \u2014 gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+    "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm \u2014 or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on \u2014 gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
     "path": "skills/gestures/SKILL.md",
     "relative_directory": "skills/gestures",
-    "sha256": "1928c86cce924a2a178ddd156ba5ed0f184665a1f95b549724ffb5ae703e994f",
+    "sha256": "a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f",
     "linked_local_files": [
       "skills/pick-ui-library/SKILL.md"
     ]
@@ -23391,7 +23560,7 @@
     "description": "Pick the library for a frontend task from a curated list \u2014 primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
     "path": "skills/pick-ui-library/SKILL.md",
     "relative_directory": "skills/pick-ui-library",
-    "sha256": "db10dc6b2a0c340d873f69e35140ceb3c929e15664b33fcacd1ecb25c5574df3",
+    "sha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d",
     "linked_local_files": []
   },
   {
@@ -23642,7 +23811,7 @@
     "description": "|",
     "path": "skills/modern-web-guidance/SKILL.md",
     "relative_directory": "skills/modern-web-guidance",
-    "sha256": "1292f0ce14794a5bc49af58e99d5f6d4edf10acd9472cade94ab0c5590892716",
+    "sha256": "4bbd5a56220b3560cd76a665d0aa21c8db5acb1b51088e47463eb068d9f6317d",
     "linked_local_files": []
   },
   {
@@ -23750,8 +23919,10 @@
       ".claude/skills/design/scripts/logo/generate.py",
       ".claude/skills/design/scripts/logo/search.py",
       ".claude/skills/design/scripts/logo/tests/test_generate.py",
+      ".claude/skills/design/scripts/logo/tests/test_logo_stdout_encoding.py",
       ".claude/skills/design/scripts/tests/test_cip_generate.py",
       ".claude/skills/design/scripts/tests/test_cip_stdout_encoding.py",
+      ".claude/skills/design/scripts/tests/test_env_file_encoding.py",
       ".claude/skills/design/scripts/tests/test_icon_generate.py"
     ]
   },
@@ -23838,10 +24009,10 @@
     "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "repo_key": "nextlevelbuilder__ui-ux-pro-max-skill",
     "skill_name": "ui-ux-pro-max",
-    "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 17 GSAP presets, 25 chart types, and 22 stacks.",
+    "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
     "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
     "relative_directory": ".claude/skills/ui-ux-pro-max",
-    "sha256": "d99f9475eaff0522549bc71843b6b2a8563253329d99ad7c0236275a039c2659",
+    "sha256": "39a82568d06b2555ad248afa7dfd035ed991c5d8bd23ae53460bf955da3af967",
     "linked_local_files": [
       ".claude/skills/ui-ux-pro-max/references/pro-rules.md",
       ".claude/skills/ui-ux-pro-max/references/quick-reference.md",
@@ -23930,8 +24101,10 @@
       "cli/assets/skills/design/scripts/logo/generate.py",
       "cli/assets/skills/design/scripts/logo/search.py",
       "cli/assets/skills/design/scripts/logo/tests/test_generate.py",
+      "cli/assets/skills/design/scripts/logo/tests/test_logo_stdout_encoding.py",
       "cli/assets/skills/design/scripts/tests/test_cip_generate.py",
       "cli/assets/skills/design/scripts/tests/test_cip_stdout_encoding.py",
+      "cli/assets/skills/design/scripts/tests/test_env_file_encoding.py",
       "cli/assets/skills/design/scripts/tests/test_icon_generate.py"
     ]
   },
@@ -24172,6 +24345,25 @@
     "relative_directory": "graphify",
     "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
     "linked_local_files": []
+  },
+  {
+    "source_repo": "Graphify-Labs/graphify",
+    "repo_key": "Graphify-Labs__graphify",
+    "skill_name": "graphify",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "path": "skills/graphify/SKILL.md",
+    "relative_directory": "skills/graphify",
+    "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "linked_local_files": [
+      "skills/graphify/references/add-watch.md",
+      "skills/graphify/references/exports.md",
+      "skills/graphify/references/extraction-spec.md",
+      "skills/graphify/references/github-and-merge.md",
+      "skills/graphify/references/hooks.md",
+      "skills/graphify/references/query.md",
+      "skills/graphify/references/transcribe.md",
+      "skills/graphify/references/update.md"
+    ]
   },
   {
     "source_repo": "shadcn/improve",

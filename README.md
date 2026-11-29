@@ -28,27 +28,27 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
 ## Source Repositories and Gists
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
-  - Archived commit: `8c99fa36d90068c82d547f7c12a9d67a3e95f4ee`
+  - Archived commit: `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74`
   - Snapshot: [`archives/addyosmani__agent-skills/snapshot`](archives/addyosmani__agent-skills/snapshot)
   - Skills discovered: 26
-  - Files retained in reduced snapshot: 48
+  - Files retained in reduced snapshot: 58
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
   - Archived commit: `2c606141936f1eeef17fa3043a72095b4765b9c2`
   - Snapshot: [`archives/multica-ai__andrej-karpathy-skills/snapshot`](archives/multica-ai__andrej-karpathy-skills/snapshot)
   - Skills discovered: 1
   - Files retained in reduced snapshot: 1
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
-  - Archived commit: `ae243ac2ad6ef2deeb46e35b636e6a2d137e50ec`
+  - Archived commit: `2ca37dc0feced1c915b0224027fb5acc399ad8f2`
   - Snapshot: [`archives/Imbad0202__academic-research-skills/snapshot`](archives/Imbad0202__academic-research-skills/snapshot)
   - Skills discovered: 5
-  - Files retained in reduced snapshot: 1130
+  - Files retained in reduced snapshot: 1132
 - [mattpocock/skills](https://github.com/mattpocock/skills)
-  - Archived commit: `abeeaf95660ba9e8b7c753eb38f441ca707a8823`
+  - Archived commit: `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777`
   - Snapshot: [`archives/mattpocock__skills/snapshot`](archives/mattpocock__skills/snapshot)
   - Skills discovered: 39
   - Files retained in reduced snapshot: 69
 - [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman)
-  - Archived commit: `70f4f34e834893ea9af9f4fc6022266bd56d18b1`
+  - Archived commit: `a8c62ab1661162dab985d7a0473a1d0ee122624c`
   - Snapshot: [`archives/juliusbrussee__caveman/snapshot`](archives/juliusbrussee__caveman/snapshot)
   - Skills discovered: 28
   - Files retained in reduced snapshot: 42
@@ -58,20 +58,20 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Skills discovered: 15
   - Files retained in reduced snapshot: 80
 - [cursor/plugins](https://github.com/cursor/plugins)
-  - Archived commit: `7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9`
+  - Archived commit: `4d5593ed7f5d978ab643800443aad3d8c131d289`
   - Snapshot: [`archives/cursor__plugins/snapshot`](archives/cursor__plugins/snapshot)
-  - Skills discovered: 173
-  - Files retained in reduced snapshot: 415
+  - Skills discovered: 175
+  - Files retained in reduced snapshot: 461
 - [affaan-m/ECC](https://github.com/affaan-m/ECC)
   - Archived commit: `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`
   - Snapshot: [`archives/affaan-m__ECC/snapshot`](archives/affaan-m__ECC/snapshot)
   - Skills discovered: 1089
   - Files retained in reduced snapshot: 1440
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-  - Archived commit: `64b1f006f800640022ce07f51de5ce56aad34b76`
+  - Archived commit: `2107c767942af0e3b15c387f6ef3509179c5e91d`
   - Snapshot: [`archives/mvanhorn__last30days-skill/snapshot`](archives/mvanhorn__last30days-skill/snapshot)
   - Skills discovered: 1
-  - Files retained in reduced snapshot: 196
+  - Files retained in reduced snapshot: 200
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
   - Archived commit: `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10`
   - Snapshot: [`archives/DietrichGebert__ponytail/snapshot`](archives/DietrichGebert__ponytail/snapshot)
@@ -84,12 +84,12 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Skills discovered: 1
   - Files retained in reduced snapshot: 2
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-  - Archived commit: `1ecea1993b7fce257ffbd686c070948b5e07eda6`
+  - Archived commit: `bc3cc3caab7f4c296ac1fc8ad6b36797bee03825`
   - Snapshot: [`archives/ayghri__i-have-adhd/snapshot`](archives/ayghri__i-have-adhd/snapshot)
   - Skills discovered: 2
   - Files retained in reduced snapshot: 2
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-  - Archived commit: `f6b76575f949707b4e3c37cd86cb44b0b98643e8`
+  - Archived commit: `952435f63acece7d2fcb4b4d3c1786c1c43603e0`
   - Snapshot: [`archives/Leonxlnx__taste-skill/snapshot`](archives/Leonxlnx__taste-skill/snapshot)
   - Skills discovered: 1
   - Files retained in reduced snapshot: 1631
@@ -99,7 +99,7 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Skills discovered: 1
   - Files retained in reduced snapshot: 1
 - [emilkowalski/skills](https://github.com/emilkowalski/skills)
-  - Archived commit: `64eb3deb9a5fbfa041faf783e0bc3fd635872e9c`
+  - Archived commit: `cdc447ac47ade70daa931b5134a56f9ba0b26e95`
   - Snapshot: [`archives/emilkowalski__skills/snapshot`](archives/emilkowalski__skills/snapshot)
   - Skills discovered: 20
   - Files retained in reduced snapshot: 29
@@ -117,10 +117,10 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Files retained in reduced snapshot: 1
   - Upstream license: [`LICENSE.md`](archives/janestreet__agent_skills/LICENSE.md)
 - [googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance)
-  - Archived commit: `64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65`
+  - Archived commit: `2b4aa13a72dd47cd135b06ce5abfccd92e19b24f`
   - Snapshot: [`archives/googlechrome__modern-web-guidance/snapshot`](archives/googlechrome__modern-web-guidance/snapshot)
   - Skills discovered: 2
-  - Files retained in reduced snapshot: 235
+  - Files retained in reduced snapshot: 236
   - Upstream license: [`LICENSE`](archives/googlechrome__modern-web-guidance/LICENSE)
   - Registered companion directory: [`skills/modern-web-guidance/guides`](archives/googlechrome__modern-web-guidance/snapshot/skills/modern-web-guidance/guides)
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
@@ -130,18 +130,18 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Files retained in reduced snapshot: 18
   - Upstream license: [`LICENSE`](archives/cloudflare__security-audit-skill/LICENSE)
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-  - Archived commit: `6ec2bb58334ca3014573c4cbd4834ee3a40afd9d`
+  - Archived commit: `968fb3156775cd86f2b2be8652fa25971b9ecacd`
   - Snapshot: [`archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot`](archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot)
   - Skills discovered: 13
-  - Files retained in reduced snapshot: 381
+  - Files retained in reduced snapshot: 387
   - Upstream license: [`LICENSE`](archives/nextlevelbuilder__ui-ux-pro-max-skill/LICENSE)
   - Registered companion directory: [`.claude/skills`](archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot/.claude/skills)
   - Registered companion directory: [`cli/assets/skills`](archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot/cli/assets/skills)
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-  - Archived commit: `3671f31124fdb1de4ec4e485b1bcd7059726a5f3`
+  - Archived commit: `5d962d2da8a9d8f50d632aaa8686d63dcf2450ff`
   - Snapshot: [`archives/Graphify-Labs__graphify/snapshot`](archives/Graphify-Labs__graphify/snapshot)
-  - Skills discovered: 16
-  - Files retained in reduced snapshot: 128
+  - Skills discovered: 17
+  - Files retained in reduced snapshot: 137
   - Upstream license: [`LICENSE`](archives/Graphify-Labs__graphify/LICENSE)
   - Upstream license: [`LICENSE-MIT`](archives/Graphify-Labs__graphify/LICENSE-MIT)
   - Upstream license: [`NOTICE`](archives/Graphify-Labs__graphify/NOTICE)
@@ -377,6 +377,7 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `principle-type-system-discipline`: [`harness/pstack/claude-code/skills/principle-type-system-discipline/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/principle-type-system-discipline/SKILL.md)
 - `recall`: [`harness/pstack/claude-code/skills/recall/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/recall/SKILL.md)
 - `reflect`: [`harness/pstack/claude-code/skills/reflect/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/reflect/SKILL.md)
+- `reframe`: [`harness/pstack/claude-code/skills/reframe/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/reframe/SKILL.md)
 - `setup-pstack`: [`harness/pstack/claude-code/skills/setup-pstack/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/setup-pstack/SKILL.md)
 - `sharpen`: [`harness/pstack/claude-code/skills/sharpen/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/sharpen/SKILL.md)
 - `show-me-your-work`: [`harness/pstack/claude-code/skills/show-me-your-work/SKILL.md`](archives/cursor__plugins/snapshot/harness/pstack/claude-code/skills/show-me-your-work/SKILL.md)
@@ -442,6 +443,7 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `principle-type-system-discipline`: [`pstack/skills/principle-type-system-discipline/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/principle-type-system-discipline/SKILL.md)
 - `recall`: [`pstack/skills/recall/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/recall/SKILL.md)
 - `reflect`: [`pstack/skills/reflect/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/reflect/SKILL.md)
+- `reframe`: [`pstack/skills/reframe/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/reframe/SKILL.md)
 - `setup-pstack`: [`pstack/skills/setup-pstack/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/setup-pstack/SKILL.md)
 - `sharpen`: [`pstack/skills/sharpen/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/sharpen/SKILL.md)
 - `show-me-your-work`: [`pstack/skills/show-me-your-work/SKILL.md`](archives/cursor__plugins/snapshot/pstack/skills/show-me-your-work/SKILL.md)
@@ -1663,14 +1665,15 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `graphify`: [`graphify/skill-vscode.md`](archives/Graphify-Labs__graphify/snapshot/graphify/skill-vscode.md)
 - `graphify`: [`graphify/skill-windows.md`](archives/Graphify-Labs__graphify/snapshot/graphify/skill-windows.md)
 - `graphify`: [`graphify/skill.md`](archives/Graphify-Labs__graphify/snapshot/graphify/skill.md)
+- `graphify`: [`skills/graphify/SKILL.md`](archives/Graphify-Labs__graphify/snapshot/skills/graphify/SKILL.md)
 
 ### shadcn/improve
 - `improve`: [`skills/improve/SKILL.md`](archives/shadcn__improve/snapshot/skills/improve/SKILL.md)
 
 ## Duplicate Tracking
 
-- Exact duplicate groups: 189
-- Repeated skill names: 354
+- Exact duplicate groups: 190
+- Repeated skill names: 355
 - Full report: [`catalog/duplicates.json`](catalog/duplicates.json)
 
 ## Add A Source
