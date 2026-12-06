@@ -1411,3 +1411,36 @@ Source commit matrix:
 | `googlechrome__modern-web-guidance` | `64a6d708f5a4` | `2b4aa13a72dd` | 2 -> 2 | 235 -> 236 |
 | `nextlevelbuilder__ui-ux-pro-max-skill` | `6ec2bb58334c` | `968fb3156775` | 13 -> 13 | 381 -> 387 |
 | `Graphify-Labs__graphify` | `3671f31124fd` | `5d962d2da8a9` | 16 -> 17 | 128 -> 137 |
+
+## 2026-12-06 20:04:48Z
+
+- Action: Weekly automation refresh
+- Sources synced: 22
+- Skills indexed: 1471
+- Exact duplicate groups: 190
+- Repeated skill names: 356
+- Synced `addyosmani__agent-skills` at commit `57d90c8b288b` with 26 skills and 62 files.
+- Synced `multica-ai__andrej-karpathy-skills` at commit `2c606141936f` with 1 skills and 1 files.
+- Synced `Imbad0202__academic-research-skills` at commit `28a5f9ffd4ed` with 5 skills and 1132 files.
+- Synced `mattpocock__skills` at commit `3e16bfae7f88` with 40 skills and 76 files.
+- Synced `juliusbrussee__caveman` at commit `c1b12c1771c2` with 28 skills and 42 files.
+- Synced `obra__Superpowers` at commit `22f0b463e7a5` with 15 skills and 80 files.
+- Synced `cursor__plugins` at commit `ab87fbc2134c` with 185 skills and 471 files.
+- Synced `affaan-m__ECC` at commit `4adeee6732a1` with 1089 skills and 1440 files.
+- Synced `mvanhorn__last30days-skill` at commit `f9dadcaf1797` with 1 skills and 201 files.
+- Synced `DietrichGebert__ponytail` at commit `ebd8654c2c62` with 12 skills and 12 files.
+- Synced `petergyang__no-ai-slop` at commit `000650b15698` with 1 skills and 2 files.
+- Synced `ayghri__i-have-adhd` at commit `cac5dd3efd9e` with 2 skills and 2 files.
+- Synced `Leonxlnx__taste-skill` at commit `952435f63ace` with 1 skills and 1631 files.
+- Synced `ChewingGlass__9a380da5d5a69a540b56d6449556ac5b` at commit `daad13e34461` with 1 skills and 1 files.
+- Synced `emilkowalski__skills` at commit `f2a50de0df80` with 21 skills and 32 files.
+- Synced `humanlayer__skills` at commit `4d69d20f6e9b` with 7 skills and 83 files.
+- Synced `janestreet__agent_skills` at commit `45a7e47ad18b` with 1 skills and 1 files.
+- Synced `googlechrome__modern-web-guidance` at commit `9eb7c2884b64` with 2 skills and 239 files.
+- Synced `cloudflare__security-audit-skill` at commit `c1c8a8c14710` with 1 skills and 18 files.
+- Synced `nextlevelbuilder__ui-ux-pro-max-skill` at commit `10c940056cce` with 13 skills and 395 files.
+- Synced `Graphify-Labs__graphify` at commit `da1245e36793` with 17 skills and 137 files.
+- Synced `shadcn__improve` at commit `cac56e1ebd3c` with 1 skills and 4 files.
+
+- Validation: all 55 regression tests passed; all 6,062 retained Git blobs/modes, recursive closure, registered companion directories, catalogs, README, duplicates, containment, 2,094 static import edges and 53 HumanLayer rpi files verified. No upstream code executed.
+- Delta: 12 source commits advanced; 12 skills added, none removed, 46 existing skill hashes changed. Exact duplicate groups remain 190; repeated names 355 -> 356. All 22 sources fetched successfully; no failures or parser repairs. Publication uses an isolated origin/main checkout and preserves owner state.

@@ -41,7 +41,7 @@
     "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, profile performance, or verify visual output with real runtime data. Requires the chrome-devtools MCP server to be configured.",
     "path": "skills/browser-testing-with-devtools/SKILL.md",
     "relative_directory": "skills/browser-testing-with-devtools",
-    "sha256": "e28dd45416e6df93f0db6fffeb3aa2477a0e48a22f8e05fd5bb1892484115bb6",
+    "sha256": "16375691721c2dd26b36037d2090509ea5c10628f336161a591900e25ca3fd00",
     "linked_local_files": []
   },
   {
@@ -61,8 +61,9 @@
     "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.",
     "path": "skills/code-review-and-quality/SKILL.md",
     "relative_directory": "skills/code-review-and-quality",
-    "sha256": "bf8aed920c98c5636a6d3417a09ab23cc33b0e5fc05853fc9744e12f36183366",
+    "sha256": "56a436f56ccc9863081f57ea779f7a8c5b043eab13c3031240d23582d849313d",
     "linked_local_files": [
+      "skills/code-review-and-quality/references/shared/agent-first-clis.md",
       "skills/code-review-and-quality/references/shared/performance-checklist.md",
       "skills/code-review-and-quality/references/shared/security-checklist.md"
     ]
@@ -97,8 +98,10 @@
     "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
     "path": "skills/context-engineering/SKILL.md",
     "relative_directory": "skills/context-engineering",
-    "sha256": "5ee2929d3aded01587aa24fc9907693c8820f87f807ea0c52a263af718b62d0b",
-    "linked_local_files": []
+    "sha256": "aaa46e0956c9c46a303772134fde44aab75db05a36b851b0b72526fb545650a7",
+    "linked_local_files": [
+      "skills/context-engineering/references/shared/agent-first-clis.md"
+    ]
   },
   {
     "source_repo": "addyosmani/agent-skills",
@@ -107,8 +110,10 @@
     "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why \u2014 a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cause looks obvious from reading it, so that the cause is named, the fix is minimal, and the reply says how to confirm it.",
     "path": "skills/debugging-and-error-recovery/SKILL.md",
     "relative_directory": "skills/debugging-and-error-recovery",
-    "sha256": "95e393819043b50b3ba6f4d89f0fea620d03e560eb52b592b3eb7a41836aaea1",
-    "linked_local_files": []
+    "sha256": "1d3cf0730acb9d03f924689c9cde5f4f1afdc3d05cc6153a5e318299f8aa8db4",
+    "linked_local_files": [
+      "skills/debugging-and-error-recovery/references/shared/agent-first-clis.md"
+    ]
   },
   {
     "source_repo": "addyosmani/agent-skills",
@@ -127,7 +132,7 @@
     "description": "Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with the code they describe, when working out which module docs are still accurate, or when setting up a check so docs cannot silently go out of date again.",
     "path": "skills/documentation-and-adrs/SKILL.md",
     "relative_directory": "skills/documentation-and-adrs",
-    "sha256": "a55e540b4544237c2d76873965869e2e6add1e7eee935324f194411eee11e096",
+    "sha256": "e346deb22a9aa12f1983663a8c36b463f6a3ab4281d9005f3a03f86b99e5cad9",
     "linked_local_files": []
   },
   {
@@ -161,8 +166,10 @@
     "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog. Use when asked to write a commit message or a changelog entry for a change, or to split a change into commits, even when the diff is pasted inline and the message seems easy to write from it.",
     "path": "skills/git-workflow-and-versioning/SKILL.md",
     "relative_directory": "skills/git-workflow-and-versioning",
-    "sha256": "d77c955f57cfafde73efb7641ed9a478ffaa0f61c0f31bd9fe87317702f1b60d",
-    "linked_local_files": []
+    "sha256": "eda099c54b9fd33ae280b315dba346d6ef56f3cba93f5f1940b71888ef794dd1",
+    "linked_local_files": [
+      "skills/git-workflow-and-versioning/references/shared/agent-first-clis.md"
+    ]
   },
   {
     "source_repo": "addyosmani/agent-skills",
@@ -217,10 +224,10 @@
     "source_repo": "addyosmani/agent-skills",
     "repo_key": "addyosmani__agent-skills",
     "skill_name": "performance-optimization",
-    "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
+    "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
     "path": "skills/performance-optimization/SKILL.md",
     "relative_directory": "skills/performance-optimization",
-    "sha256": "5f1e070d962230de8bab53768da2a72300a4ea2f11a7a81bbdf5b0e3c297d0e0",
+    "sha256": "4faf8222e2f1adf55458501bb3ab16fee81b229041421a8b733feb545af26853",
     "linked_local_files": [
       "skills/performance-optimization/references/optimization-patterns.md",
       "skills/performance-optimization/references/shared/performance-checklist.md"
@@ -258,7 +265,7 @@
     "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
     "path": "skills/shipping-and-launch/SKILL.md",
     "relative_directory": "skills/shipping-and-launch",
-    "sha256": "1d16f1baf1a43401f65c8b97525770478d347fd66f4504e043b90d966eebfb1f",
+    "sha256": "ba569d7e9252c3c946794fd310dff3adc5361ba16e8062a03a8ae73a9fe84b08",
     "linked_local_files": [
       "skills/shipping-and-launch/references/shared/accessibility-checklist.md",
       "skills/shipping-and-launch/references/shared/definition-of-done.md",
@@ -273,7 +280,7 @@
     "description": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where correctness matters.",
     "path": "skills/source-driven-development/SKILL.md",
     "relative_directory": "skills/source-driven-development",
-    "sha256": "df38a852658679a67c7a9e4840160570c95094a13a63307e834045ddbf8aa287",
+    "sha256": "36d95022095067b424c533041132e03577be99d4eb8165d30d76f1bb719e04c8",
     "linked_local_files": []
   },
   {
@@ -286,6 +293,7 @@
     "sha256": "516eaa5fbe8b1dd2e3a675f0a4361443d3828c41aec04750ae4b3143bb4f82ed",
     "linked_local_files": [
       "skills/context-engineering/SKILL.md",
+      "skills/context-engineering/references/shared/agent-first-clis.md",
       "skills/incremental-implementation/SKILL.md",
       "skills/incremental-implementation/references/shared/definition-of-done.md",
       "skills/test-driven-development/SKILL.md",
@@ -6031,7 +6039,7 @@
     "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
     "path": "skills/engineering/ask-matt/SKILL.md",
     "relative_directory": "skills/engineering/ask-matt",
-    "sha256": "1371f5ce005de0992a44b137748bfb960a56948aa9871b405fe9d90b24332e3c",
+    "sha256": "7ad2ba121e1778e1901dbeb7da76daed2c640c8c6d08800243a0bd2abe071110",
     "linked_local_files": [
       "skills/engineering/ask-matt/PHASE-BOUNDARIES.md"
     ]
@@ -6043,7 +6051,7 @@
     "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
     "path": "skills/engineering/code-review/SKILL.md",
     "relative_directory": "skills/engineering/code-review",
-    "sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+    "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
     "linked_local_files": []
   },
   {
@@ -6078,7 +6086,7 @@
     "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
     "path": "skills/engineering/domain-modeling/SKILL.md",
     "relative_directory": "skills/engineering/domain-modeling",
-    "sha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
+    "sha256": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
     "linked_local_files": [
       "skills/engineering/domain-modeling/ADR-FORMAT.md",
       "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md"
@@ -6101,7 +6109,7 @@
     "description": "Implement a piece of work based on a spec or set of tickets.",
     "path": "skills/engineering/implement/SKILL.md",
     "relative_directory": "skills/engineering/implement",
-    "sha256": "483bdc4ccf4ac31d86ac7beeaa0d0db80313e71e120bb8c59b3196ae5decd53d",
+    "sha256": "2012221c05eab3e98073ef075d67e1e9b34c2319082c79f9048fac519925727c",
     "linked_local_files": []
   },
   {
@@ -6111,7 +6119,7 @@
     "description": "Implement the result of /to-spec and /to-tickets in code.",
     "path": "skills/engineering/implement-spec/SKILL.md",
     "relative_directory": "skills/engineering/implement-spec",
-    "sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+    "sha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
     "linked_local_files": []
   },
   {
@@ -6121,7 +6129,7 @@
     "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
     "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
     "relative_directory": "skills/engineering/improve-codebase-architecture",
-    "sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
+    "sha256": "94c7082a62baa44c612e007c2f33d5a2b71a450ee80fe5d137c2bc69ef95fa26",
     "linked_local_files": [
       "skills/engineering/improve-codebase-architecture/HTML-REPORT.md"
     ]
@@ -6143,7 +6151,7 @@
     "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
     "path": "skills/engineering/prototype/SKILL.md",
     "relative_directory": "skills/engineering/prototype",
-    "sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+    "sha256": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a",
     "linked_local_files": [
       "skills/engineering/prototype/LOGIC.md",
       "skills/engineering/prototype/UI.md"
@@ -6166,7 +6174,7 @@
     "description": "Conduct a retrospective on a coding session.",
     "path": "skills/engineering/retro/SKILL.md",
     "relative_directory": "skills/engineering/retro",
-    "sha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+    "sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
     "linked_local_files": []
   },
   {
@@ -6176,7 +6184,7 @@
     "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
     "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
     "relative_directory": "skills/engineering/setup-matt-pocock-skills",
-    "sha256": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
+    "sha256": "3c44c6133cdf6cbb087d3d52c2e29856adfbbecc844e29ec07014fdfc6412ad6",
     "linked_local_files": [
       "skills/engineering/setup-matt-pocock-skills/domain.md",
       "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
@@ -6238,7 +6246,7 @@
     "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
     "path": "skills/engineering/wayfinder/SKILL.md",
     "relative_directory": "skills/engineering/wayfinder",
-    "sha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
+    "sha256": "5faf3fc7b4beb2db8cf1f9d1e2610225f2d8d3e8fd0a7d47cf5818590ed15827",
     "linked_local_files": []
   },
   {
@@ -6282,6 +6290,23 @@
     "relative_directory": "skills/in-progress/loop-me",
     "sha256": "e44d1cc3e760fb86ac42964c2a5f1fcac511715db50fb375f3f7be814de1eaa7",
     "linked_local_files": []
+  },
+  {
+    "source_repo": "mattpocock/skills",
+    "repo_key": "mattpocock__skills",
+    "skill_name": "perfect-docs",
+    "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+    "path": "skills/in-progress/perfect-docs/SKILL.md",
+    "relative_directory": "skills/in-progress/perfect-docs",
+    "sha256": "77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
+    "linked_local_files": [
+      "skills/in-progress/perfect-docs/examples.md",
+      "skills/in-progress/perfect-docs/guides.md",
+      "skills/in-progress/perfect-docs/learn.md",
+      "skills/in-progress/perfect-docs/links.md",
+      "skills/in-progress/perfect-docs/reference.md",
+      "skills/in-progress/perfect-docs/style.md"
+    ]
   },
   {
     "source_repo": "mattpocock/skills",
@@ -6400,7 +6425,7 @@
     "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
     "path": "skills/productivity/grilling/SKILL.md",
     "relative_directory": "skills/productivity/grilling",
-    "sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+    "sha256": "14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd",
     "linked_local_files": []
   },
   {
@@ -6410,7 +6435,7 @@
     "description": "Compact the current conversation into a handoff document for another agent to pick up.",
     "path": "skills/productivity/handoff/SKILL.md",
     "relative_directory": "skills/productivity/handoff",
-    "sha256": "4cbb043950dad2ffd3662ff1a5a0b51ae676004b5cae10e3787e8ee7a4ee69d3",
+    "sha256": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
     "linked_local_files": []
   },
   {
@@ -7719,11 +7744,24 @@
   {
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
+    "skill_name": "no-prose",
+    "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+    "path": "harness/pstack/claude-code/skills/no-prose/SKILL.md",
+    "relative_directory": "harness/pstack/claude-code/skills/no-prose",
+    "sha256": "f79c8f7f4ae592261bb6507b78ea424762765931c5eee9ac4d17cfb6b6d11658",
+    "linked_local_files": [
+      "harness/pstack/claude-code/docs/harness/claude-code.md",
+      "harness/pstack/claude-code/skills/poteto-mode/playbooks/eval.md"
+    ]
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
     "skill_name": "poteto-help",
     "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
     "path": "harness/pstack/claude-code/skills/poteto-help/SKILL.md",
     "relative_directory": "harness/pstack/claude-code/skills/poteto-help",
-    "sha256": "3583408ebe8d69140fd96fc0b088a1d9300319fdb44c6623a9184c9281978a0e",
+    "sha256": "91a5d20b0ef6574dac2d4c7217542be02489c960afdac217f0fa566d296986d8",
     "linked_local_files": [
       "harness/pstack/claude-code/README.md",
       "harness/pstack/claude-code/agents/comment-sicko.md",
@@ -7768,6 +7806,7 @@
       "harness/pstack/claude-code/skills/maintain-verification-skill/SKILL.md",
       "harness/pstack/claude-code/skills/make-bot-ui/SKILL.md",
       "harness/pstack/claude-code/skills/no-comments/SKILL.md",
+      "harness/pstack/claude-code/skills/no-prose/SKILL.md",
       "harness/pstack/claude-code/skills/poteto-help/references/prompting.md",
       "harness/pstack/claude-code/skills/poteto-help/references/recipes.md",
       "harness/pstack/claude-code/skills/poteto-mode/SKILL.md",
@@ -8254,10 +8293,10 @@
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
     "skill_name": "statechart",
-    "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
+    "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
     "path": "harness/pstack/claude-code/skills/statechart/SKILL.md",
     "relative_directory": "harness/pstack/claude-code/skills/statechart",
-    "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+    "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
     "linked_local_files": [
       "harness/pstack/claude-code/skills/statechart/references/render.md",
       "harness/pstack/claude-code/skills/statechart/scripts/backends/cfg.ts",
@@ -8758,11 +8797,23 @@
   {
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
+    "skill_name": "no-prose",
+    "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+    "path": "pstack/skills/no-prose/SKILL.md",
+    "relative_directory": "pstack/skills/no-prose",
+    "sha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+    "linked_local_files": [
+      "pstack/skills/poteto-mode/playbooks/eval.md"
+    ]
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
     "skill_name": "poteto-help",
     "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
     "path": "pstack/skills/poteto-help/SKILL.md",
     "relative_directory": "pstack/skills/poteto-help",
-    "sha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b",
+    "sha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
     "linked_local_files": [
       "pstack/README.md",
       "pstack/agents/comment-sicko.md",
@@ -8814,6 +8865,7 @@
       "pstack/skills/maintain-verification-skill/SKILL.md",
       "pstack/skills/make-bot-ui/SKILL.md",
       "pstack/skills/no-comments/SKILL.md",
+      "pstack/skills/no-prose/SKILL.md",
       "pstack/skills/poteto-help/references/prompting.md",
       "pstack/skills/poteto-help/references/recipes.md",
       "pstack/skills/poteto-mode/SKILL.md",
@@ -9290,10 +9342,10 @@
     "source_repo": "cursor/plugins",
     "repo_key": "cursor__plugins",
     "skill_name": "statechart",
-    "description": "Check a TLA+ model or a Lean 4 proof and draw it as Mermaid. For TLA+, checks rules with TLC and shows shortest bug paths. For Lean 4, draws lemma dependencies and proof trees in plain English, flagging unproven gaps, failing steps, native code, and custom axioms. Use for /statechart.",
+    "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
     "path": "pstack/skills/statechart/SKILL.md",
     "relative_directory": "pstack/skills/statechart",
-    "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+    "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
     "linked_local_files": [
       "pstack/skills/statechart/references/render.md",
       "pstack/skills/statechart/scripts/backends/cfg.ts",
@@ -9539,6 +9591,86 @@
     "path": "third_party/google-slides/skills/google-slides/SKILL.md",
     "relative_directory": "third_party/google-slides/skills/google-slides",
     "sha256": "5f0529fec61100feecf5a5db472a9c4225652479dc4f68ce4b335c8daf2bef6f",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "safe-transactions",
+    "description": "Prepare a Morpho transaction (vault deposit, withdraw or redeem, market supply, borrow, repay, collateral, refinance, claim rewards) with the morpho_prepare_* tools. Use whenever the user asks to deposit into or exit a vault, lend, borrow, repay, move collateral, refinance or claim rewards on Morpho.",
+    "path": "third_party/morpho/skills/safe-transactions/SKILL.md",
+    "relative_directory": "third_party/morpho/skills/safe-transactions",
+    "sha256": "e7bc163d83a7c57211e00872d1ee61d27c96d6f388d211cf80274cf27937b680",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "recheck-config",
+    "description": "Use when you create or tune the recheck block and recheck/* presets in redocly.yaml for a project \u2014 choose presets, set severities from measured counts, add exceptions, adopt a baseline, and validate the result.",
+    "path": "third_party/redocly/skills/recheck-config/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/recheck-config",
+    "sha256": "0b76530c19c25409c6265ca7a7d79da85a6b1b4ad39e5791420585e034f275a1",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "recheck-lint",
+    "description": "Use when you write or edit Markdown in a project whose redocly.yaml has a recheck block or a recheck/* preset in extends \u2014 run redocly recheck on the touched files before you commit them or hand them over, and fix what it finds.",
+    "path": "third_party/redocly/skills/recheck-lint/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/recheck-lint",
+    "sha256": "95b4be0cfc139e1471eaff649ef5efabe1bc094bae3693c823c470ea50dfeabd",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "redocly",
+    "description": ">-",
+    "path": "third_party/redocly/skills/redocly/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/redocly",
+    "sha256": "ec6f5c3ed084e1e186fac16bcf015710aa4872ded10c0882c4dd4fb4ccade92f",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "redocly-api-docs",
+    "description": ">-",
+    "path": "third_party/redocly/skills/redocly-api-docs/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/redocly-api-docs",
+    "sha256": "66121e2ec3a886880fb538f9140583c16ab378450e7c88b66a8264c378ef08d5",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "redocly-authoring",
+    "description": ">-",
+    "path": "third_party/redocly/skills/redocly-authoring/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/redocly-authoring",
+    "sha256": "5c598ff1ecb89623ef5b2ca021604aa611b84ceabae2d409cc4ee0c55af164e5",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "redocly-cli",
+    "description": "Redocly CLI for OpenAPI, AsyncAPI, Arazzo, and Overlay descriptions, and for Markdown docs. Use when the user wants to lint, bundle, split, or join an API description, apply decorators or overlays, build or preview API docs, lint Markdown or prose with recheck, test a live API with respect or Arazzo, capture traffic or check drift, get stats or a score, generate a TypeScript client, document an MCP server in an OpenAPI description, push to the Redocly platform, clone a Redocly-hosted project and open its pull requests, or find the node type a rule or plugin should target.",
+    "path": "third_party/redocly/skills/redocly-cli/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/redocly-cli",
+    "sha256": "1c713f2e93390a3bd24bd4dbe845569ec358213a03e2388427b75ef9f756d67b",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "redocly-lint-rules",
+    "description": "Implement a Redocly CLI lint rule in a user's redocly.yaml or custom plugin for an OpenAPI, AsyncAPI, or Arazzo description. Use when the user wants a convention enforced, asks for a configurable rule or a plugin rule, debugs a rule that never reports or gives false positives, or migrates rules from another linter such as Spectral.",
+    "path": "third_party/redocly/skills/redocly-lint-rules/SKILL.md",
+    "relative_directory": "third_party/redocly/skills/redocly-lint-rules",
+    "sha256": "b2e2ed5307cd0638af6b6c923b7b58c919a9a77ffec511d6744b5cae63e1e65c",
     "linked_local_files": []
   },
   {
@@ -21368,7 +21500,7 @@
     "description": "Research the last 30 days; doctor diagnoses broken sources.",
     "path": "skills/last30days/SKILL.md",
     "relative_directory": "skills/last30days",
-    "sha256": "f748948b9f6580d729fc5cf70aa0f7697402e21329d054af8385ae501c695f5f",
+    "sha256": "243f4429d45e53d45b3126278bc1c32f21e207101563b96a6048e07a04c4bd69",
     "linked_local_files": [
       "skills/last30days/references/agent-mode.md",
       "skills/last30days/references/category-peers.md",
@@ -21469,6 +21601,7 @@
       "skills/last30days/scripts/lib/linkedin.py",
       "skills/last30days/scripts/lib/log.py",
       "skills/last30days/scripts/lib/meta_ads.py",
+      "skills/last30days/scripts/lib/news_rss.py",
       "skills/last30days/scripts/lib/normalize.py",
       "skills/last30days/scripts/lib/parallel_mcp.py",
       "skills/last30days/scripts/lib/patent_digest.py",
@@ -23440,7 +23573,7 @@
     "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
     "path": "skills/ask-emil/SKILL.md",
     "relative_directory": "skills/ask-emil",
-    "sha256": "b14d6fec27af1ce59e48c5444520c08abc3ae90e93e1843e19ca382512ac6233",
+    "sha256": "28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c",
     "linked_local_files": []
   },
   {
@@ -23503,6 +23636,19 @@
     "linked_local_files": [
       "skills/choreograph/RECIPES.md",
       "skills/choreograph/SKILL.md"
+    ]
+  },
+  {
+    "source_repo": "emilkowalski/skills",
+    "repo_key": "emilkowalski__skills",
+    "skill_name": "fix-layout-shift",
+    "description": "Find and fix every layout shift in an app \u2014 content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the cache disabled at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video of every fix. Use when asked to find, audit, or fix layout shift, CLS, jumping or jumpy content, janky loading, \"the button moved when I clicked\", or flicker on load. For motion that feels wrong use review-animations; for dropped frames use animation-performance.",
+    "path": "skills/fix-layout-shift/SKILL.md",
+    "relative_directory": "skills/fix-layout-shift",
+    "sha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad",
+    "linked_local_files": [
+      "skills/fix-layout-shift/CATALOG.md",
+      "skills/fix-layout-shift/scripts/shifts.cjs"
     ]
   },
   {
@@ -23811,7 +23957,7 @@
     "description": "|",
     "path": "skills/modern-web-guidance/SKILL.md",
     "relative_directory": "skills/modern-web-guidance",
-    "sha256": "4bbd5a56220b3560cd76a665d0aa21c8db5acb1b51088e47463eb068d9f6317d",
+    "sha256": "5c22f24b1d786f49f335606f7fcaa8dbb1fad73b15cc8f919e050601709ad1f9",
     "linked_local_files": []
   },
   {
@@ -23958,6 +24104,7 @@
       ".claude/skills/design-system/scripts/search-slides.py",
       ".claude/skills/design-system/scripts/slide-token-validator.py",
       ".claude/skills/design-system/scripts/slide_search_core.py",
+      ".claude/skills/design-system/scripts/tests/test_html_token_validator.py",
       ".claude/skills/design-system/scripts/tests/test_utf8_io.py",
       ".claude/skills/design-system/scripts/tests/test_validate_tokens.py",
       ".claude/skills/design-system/scripts/validate-tokens.cjs"
@@ -24012,7 +24159,7 @@
     "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
     "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
     "relative_directory": ".claude/skills/ui-ux-pro-max",
-    "sha256": "39a82568d06b2555ad248afa7dfd035ed991c5d8bd23ae53460bf955da3af967",
+    "sha256": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c",
     "linked_local_files": [
       ".claude/skills/ui-ux-pro-max/references/pro-rules.md",
       ".claude/skills/ui-ux-pro-max/references/quick-reference.md",
@@ -24140,6 +24287,7 @@
       "cli/assets/skills/design-system/scripts/search-slides.py",
       "cli/assets/skills/design-system/scripts/slide-token-validator.py",
       "cli/assets/skills/design-system/scripts/slide_search_core.py",
+      "cli/assets/skills/design-system/scripts/tests/test_html_token_validator.py",
       "cli/assets/skills/design-system/scripts/tests/test_utf8_io.py",
       "cli/assets/skills/design-system/scripts/tests/test_validate_tokens.py",
       "cli/assets/skills/design-system/scripts/validate-tokens.cjs"
@@ -24190,170 +24338,170 @@
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-agents.md",
     "relative_directory": "graphify",
-    "sha256": "8f72895893b6e46d8da42ff9e6f41c3e6990ded70c0d7c2449e14afb622bdaa4",
+    "sha256": "90d19f5be266227775aa05d3caf5ac22fb1c879a31d66397236db91e25d15829",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-aider.md",
     "relative_directory": "graphify",
-    "sha256": "fd72c42bb35cc890d4d10368154f5d2e97a0d78eae2dc23479d4f79ccf31cba4",
+    "sha256": "b4c62e558bf4a080935a1550edf91aecc7678630d4ae27938b9678dc8276a84d",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-amp.md",
     "relative_directory": "graphify",
-    "sha256": "8f72895893b6e46d8da42ff9e6f41c3e6990ded70c0d7c2449e14afb622bdaa4",
+    "sha256": "90d19f5be266227775aa05d3caf5ac22fb1c879a31d66397236db91e25d15829",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-claw.md",
     "relative_directory": "graphify",
-    "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-codex.md",
     "relative_directory": "graphify",
-    "sha256": "7511352c4cf6da3647462516de41e99a4be53d9ea106fd2e6fadf0bafb9740b0",
+    "sha256": "522a9ccb66e0a920b8c65c478734a43a2e568fce054e43d0d9c7e57e9805dabf",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-copilot.md",
     "relative_directory": "graphify",
-    "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-devin.md",
     "relative_directory": "graphify",
-    "sha256": "c29391454a0360a854440f2f0ed05ed43a4ab39aabc7d6c67ee706d07dec143c",
+    "sha256": "0cf0c81aebc2393dae78f76e3ed4f1352135934cf23f4383e067d8f747852a58",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-droid.md",
     "relative_directory": "graphify",
-    "sha256": "f5955fe171d8b45250b92d40b90705e822137464cf184e371cd945c0d74cc6e2",
+    "sha256": "b7e5b3880bd59ad0418726517a4fccb7f1a1b414e8b910268c33b182e056474e",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-kilo.md",
     "relative_directory": "graphify",
-    "sha256": "42c746d897426b367b196a8d4e315fb19482e77f4a0324b58873f4a030a5f93b",
+    "sha256": "06f50a5ab53c9a08fe68c1d861eaedfacb30b199bf5b2fdd756df921ab8c4d97",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-kiro.md",
     "relative_directory": "graphify",
-    "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-opencode.md",
     "relative_directory": "graphify",
-    "sha256": "484a7c26709ed97ffc5358505c9b025bd4237ee1d41ddc6d1f4f67fbccbd6a6d",
+    "sha256": "ed8449f784a5f5eb2458a91a5063a95664df40d37390578f2d6ec008e999ef5a",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-pi.md",
     "relative_directory": "graphify",
-    "sha256": "48673df0826ffd97ed1bd69962200fd943221d6258aaa7978ee29150e88cec46",
+    "sha256": "cc5e7ada9335fa38c089ff89d06b47f465b7e96075bbaa2f1b350e00b509c091",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-trae.md",
     "relative_directory": "graphify",
-    "sha256": "0d4d4c3ddcea09256d2268e4f17a7a2dc5b80289f0241216e9bbf13234ff778b",
+    "sha256": "cbd902cc89a33b8a45ab9acc9b38d7feceb60d7cb61b447129faec856de14fb2",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-vscode.md",
     "relative_directory": "graphify",
-    "sha256": "9d1c4e8d0d1225d1ad51be4f435874262a70b94c63ec3868c539e12d2c60bc36",
+    "sha256": "1951d28d264e4cc1ab106d31d3cac85f4e5f3b215c75ddbe22a7bcc2870f4fe1",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill-windows.md",
     "relative_directory": "graphify",
-    "sha256": "47451608eccfaa233149f22cbf1de3e882091ca41f515622bdaf29b4ae954465",
+    "sha256": "24b6325cfab1be70c574806bffd16d14df4ff996d6f1771346360148e8f01ad1",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "graphify/skill.md",
     "relative_directory": "graphify",
-    "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
     "linked_local_files": []
   },
   {
     "source_repo": "Graphify-Labs/graphify",
     "repo_key": "Graphify-Labs__graphify",
     "skill_name": "graphify",
-    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "path": "skills/graphify/SKILL.md",
     "relative_directory": "skills/graphify",
-    "sha256": "bbddbc077b4374a2d6b5181e0d9d0e7cac576df46dff328d7934a1c2f077bc4d",
+    "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
     "linked_local_files": [
       "skills/graphify/references/add-watch.md",
       "skills/graphify/references/exports.md",
