@@ -598,6 +598,18 @@ def extract_local_file_refs(
                         found.update(expanded)
                         break
 
+    # A linked guide can name example directories in inline code. Only
+    # expand local package examples, never arbitrary project inventories.
+    if path.name != "SKILL.md" and path.suffix.lower() in {".md", ".mdx"}:
+        for match in INLINE_DIRECTORY_RE.finditer(content):
+            candidate = match.group("path")
+            directory = path.parent / candidate
+            if directory.name != "examples" or ".." in directory.parts:
+                continue
+            if directory.resolve() != directory or not directory.is_relative_to(skill_root):
+                continue
+            found.update(expand_local_directory_glob(path, repo_root, candidate))
+
     patterns = [DIRECTORY_GLOB_TOKEN_RE]
     if path.name == "SKILL.md":
         patterns.append(INLINE_DIRECTORY_RE)

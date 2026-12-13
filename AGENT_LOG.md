@@ -1444,3 +1444,38 @@ Source commit matrix:
 
 - Validation: all 55 regression tests passed; all 6,062 retained Git blobs/modes, recursive closure, registered companion directories, catalogs, README, duplicates, containment, 2,094 static import edges and 53 HumanLayer rpi files verified. No upstream code executed.
 - Delta: 12 source commits advanced; 12 skills added, none removed, 46 existing skill hashes changed. Exact duplicate groups remain 190; repeated names 355 -> 356. All 22 sources fetched successfully; no failures or parser repairs. Publication uses an isolated origin/main checkout and preserves owner state.
+
+## 2026-12-13 21:12:50Z
+
+- Action: Weekly automation refresh
+- Sources synced: 22
+- Skills indexed: 1476
+- Exact duplicate groups: 190
+- Repeated skill names: 358
+- Synced `addyosmani__agent-skills` at commit `57d90c8b288b` with 26 skills and 62 files.
+- Synced `multica-ai__andrej-karpathy-skills` at commit `2c606141936f` with 1 skills and 1 files.
+- Synced `Imbad0202__academic-research-skills` at commit `961215c6ae85` with 5 skills and 1140 files.
+- Synced `mattpocock__skills` at commit `dc4eb4d7e5e8` with 40 skills and 76 files.
+- Synced `juliusbrussee__caveman` at commit `c5fea1e0b4f1` with 28 skills and 42 files.
+- Synced `obra__Superpowers` at commit `522986dabe61` with 15 skills and 81 files.
+- Synced `cursor__plugins` at commit `67f6abcbeaa4` with 186 skills and 472 files.
+- Synced `affaan-m__ECC` at commit `4adeee6732a1` with 1089 skills and 1440 files.
+- Synced `mvanhorn__last30days-skill` at commit `2f6d2437a734` with 1 skills and 204 files.
+- Synced `DietrichGebert__ponytail` at commit `5cc613617728` with 14 skills and 14 files.
+- Synced `petergyang__no-ai-slop` at commit `000650b15698` with 1 skills and 2 files.
+- Synced `ayghri__i-have-adhd` at commit `658a9d0ff51e` with 2 skills and 2 files.
+- Synced `Leonxlnx__taste-skill` at commit `952435f63ace` with 1 skills and 1631 files.
+- Synced `ChewingGlass__9a380da5d5a69a540b56d6449556ac5b` at commit `daad13e34461` with 1 skills and 1 files.
+- Synced `emilkowalski__skills` at commit `8660acef2380` with 22 skills and 32 files.
+- Synced `humanlayer__skills` at commit `4d69d20f6e9b` with 7 skills and 83 files.
+- Synced `janestreet__agent_skills` at commit `45a7e47ad18b` with 1 skills and 1 files.
+- Synced `googlechrome__modern-web-guidance` at commit `583b65a74d80` with 2 skills and 240 files.
+- Synced `cloudflare__security-audit-skill` at commit `b76cf16b6b6b` with 2 skills and 64 files.
+- Synced `nextlevelbuilder__ui-ux-pro-max-skill` at commit `dc798091282c` with 13 skills and 401 files.
+- Synced `Graphify-Labs__graphify` at commit `464e551a0dea` with 17 skills and 137 files.
+- Synced `shadcn__improve` at commit `cac56e1ebd3c` with 1 skills and 4 files.
+
+- All 22 sources fetched successfully. Thirteen commits advanced. Five new entries cover Ponytail task-to-PR in two installations, Cursor Prosocial, Emil Kowalski’s interrupt-ui and Cloudflare’s lean security-audit variant. Fifty existing skills changed and none were removed. The two removed companions were absent upstream.
+- Exact duplicate groups stayed at 190. Repeated names rose from 356 to 358 with `ponytail-task-to-pr` and `security-audit`. The initial comparison helper treated the generated timestamp as a group. Comparing the two group arrays and recomputing them independently confirmed the counts.
+- Linked Markdown guides named two example directories that the parser skipped. A regression reproduced the omission. The fix follows inline example directories inside the skill package. Both syncs fetched identical commits, and the repair added exactly four Cloudflare YAML examples with no other snapshot changes.
+- All 57 tests passed. Verified 6,130 snapshot files against Git blobs and modes, 11 licenses, 5,804 text hashes, 9,687 linked references, 2,156 Python import edges, registered companion trees, catalogs, README and duplicates. All 53 HumanLayer rpi files match upstream. No archived code ran.

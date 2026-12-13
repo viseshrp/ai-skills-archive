@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:04:48.556729+00:00",
+  "generated_at": "2026-12-13T21:12:49.986601+00:00",
   "exact_skill_duplicates": [
     {
       "sha256": "00a0d01e234f213d343f0040bbebd56e042978768ce5bb7117776a75bd9547e8",
@@ -4710,7 +4710,7 @@
         {
           "source_repo": "Imbad0202/academic-research-skills",
           "path": "deep-research/SKILL.md",
-          "sha256": "d4b056eab3bb520bf7a45aeb3cf16260b532e0d99cec414d9ed9085b1f470948"
+          "sha256": "da4436c92ca94e723d4142656c624c4959c54de0b53d7c4973f1f9e15ba04338"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -8116,12 +8116,12 @@
         {
           "source_repo": "DietrichGebert/ponytail",
           "path": ".openclaw/skills/ponytail-help/SKILL.md",
-          "sha256": "3a267f1c71058854b608c4eebcf2291a90c1a25972cbdd52fef777d6a2c60945"
+          "sha256": "b892f6e9dce9a998cd102332f0d45c33534e20da0f3565235d9ea3006b0f154c"
         },
         {
           "source_repo": "DietrichGebert/ponytail",
           "path": "skills/ponytail-help/SKILL.md",
-          "sha256": "86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9"
+          "sha256": "0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3"
         }
       ]
     },
@@ -8132,12 +8132,28 @@
         {
           "source_repo": "DietrichGebert/ponytail",
           "path": ".openclaw/skills/ponytail-review/SKILL.md",
-          "sha256": "1f010d87a90d9e801f5634e3b863510b40121608f6e980f20bb3db8b2d165299"
+          "sha256": "1d59a9275a7f61fd70add982d9bec319312e08b1ddc0460bd80f3b3238caade2"
         },
         {
           "source_repo": "DietrichGebert/ponytail",
           "path": "skills/ponytail-review/SKILL.md",
-          "sha256": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e"
+          "sha256": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da"
+        }
+      ]
+    },
+    {
+      "skill_name": "ponytail-task-to-pr",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "DietrichGebert/ponytail",
+          "path": ".openclaw/skills/ponytail-task-to-pr/SKILL.md",
+          "sha256": "50fc0d4ef8dcea3deedb6eb12682a4d10eddba39751a5fb1236a165d67f9474e"
+        },
+        {
+          "source_repo": "DietrichGebert/ponytail",
+          "path": "skills/ponytail-task-to-pr/SKILL.md",
+          "sha256": "3ded8e0e8ae80be3cb0558adaeed836d41f807e3ead0fdc7aaeb0f7caec8a844"
         }
       ]
     },
@@ -8809,7 +8825,7 @@
         {
           "source_repo": "emilkowalski/skills",
           "path": "skills/prototype/SKILL.md",
-          "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0"
+          "sha256": "2b70c6a84f7dea0edee9be47987684437ebc7aa7d999c0b889b146318bd549b4"
         }
       ]
     },
@@ -9629,6 +9645,22 @@
       ]
     },
     {
+      "skill_name": "security-audit",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "cloudflare/security-audit-skill",
+          "path": "bench/audit-variants/lean/SKILL.md",
+          "sha256": "bb41dc0303314845635fed7cc7386b78bda99a16c6b0ea929be2adb1552adbdc"
+        },
+        {
+          "source_repo": "cloudflare/security-audit-skill",
+          "path": "skills/security-audit/SKILL.md",
+          "sha256": "84a0ca736d4079141e148b9b5710b84f72b3c7c8428f279d8602b045bfd08ffc"
+        }
+      ]
+    },
+    {
       "skill_name": "security-bounty-hunter",
       "count": 3,
       "locations": [
@@ -10254,7 +10286,7 @@
         {
           "source_repo": "mattpocock/skills",
           "path": "skills/engineering/tdd/SKILL.md",
-          "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0"
+          "sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de"
         },
         {
           "source_repo": "cursor/plugins",

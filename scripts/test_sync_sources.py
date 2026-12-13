@@ -396,6 +396,29 @@ class SkillBaseReferenceTests(unittest.TestCase):
             {"skills/demo/guides/run.md", "skills/demo/scripts/deep/check.mjs"},
         )
 
+    def test_linked_guide_declares_inline_example_directories(self):
+        self.write("skills/demo/guide.md", "Copy `build/examples/` and `run/examples/`.")
+        self.write("skills/demo/build/examples/ci.yml", "Read `../../notes.md`.")
+        self.write("skills/demo/run/examples/local/job.yaml")
+        self.write("skills/demo/notes.md")
+        self.write("skills/demo/build/unrelated.md")
+        self.assertEqual(
+            self.related("Read [guide](guide.md)."),
+            {
+                "skills/demo/guide.md",
+                "skills/demo/build/examples/ci.yml",
+                "skills/demo/run/examples/local/job.yaml",
+                "skills/demo/notes.md",
+            },
+        )
+
+    def test_linked_guide_examples_stay_inside_package(self):
+        self.write("skills/demo/guide.md", "See `../examples/`, `other/examples/` and `docs/`.")
+        self.write("skills/examples/outside.md")
+        self.write("skills/demo/docs/unrelated.md")
+        (self.root / "skills/demo/other").symlink_to(self.root / "skills", target_is_directory=True)
+        self.assertEqual(self.related("Read `guide.md`."), {"skills/demo/guide.md"})
+
     def test_root_and_git_directories_are_not_expanded(self):
         self.write("unrelated.md")
         self.write(".git/private")

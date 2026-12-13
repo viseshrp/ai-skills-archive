@@ -338,10 +338,10 @@
     "source_repo": "Imbad0202/academic-research-skills",
     "repo_key": "Imbad0202__academic-research-skills",
     "skill_name": "academic-paper",
-    "description": "12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, \u5beb\u8ad6\u6587, \u5b78\u8853\u8ad6\u6587, \u5f15\u5c0e\u6211\u5beb\u8ad6\u6587, \u5be9\u67e5\u610f\u898b, \u6211\u6536\u5230\u5be9\u67e5\u610f\u898b, \u4fee\u8a02\u8def\u7dda\u5716, \u8a55\u4f30\u56de\u8986, \u6aa2\u67e5\u5f15\u7528, \u5f15\u7528\u6aa2\u67e5, \u6aa2\u67e5\u53c3\u8003\u6587\u737b, \u6838\u5c0d\u6587\u737b, \ub17c\ubb38 \uc791\uc131, \ucd08\ub85d \uc791\uc131, \ub17c\ubb38 \uc218\uc815, \ub17c\ubb38 \uacc4\ud68d\uc744 \ub3c4\uc640\uc918, \uc2ec\uc0ac \uc758\uacac\uc744 \ubc1b\uc558\uc5b4, \uc2ec\uc0ac \uc758\uacac \ubc18\uc601, \ub2f5\ubcc0\uc11c \uc810\uac80, AI \uc0ac\uc6a9 \uace0\uc9c0, \uc778\uc6a9 \ud655\uc778, \uc778\uc6a9 \ud615\uc2dd \uac80\uc0ac, enmendar mi art\u00edculo, redactar art\u00edculo, gu\u00eda mi art\u00edculo, analizar rese\u00f1as, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgaci\u00f3n de IA.",
+    "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, \u5beb\u8ad6\u6587, \u5b78\u8853\u8ad6\u6587, \u5f15\u5c0e\u6211\u5beb\u8ad6\u6587, \u5be9\u67e5\u610f\u898b, \u6211\u6536\u5230\u5be9\u67e5\u610f\u898b, \u4fee\u8a02\u8def\u7dda\u5716, \u8a55\u4f30\u56de\u8986, \u6aa2\u67e5\u5f15\u7528, \u5f15\u7528\u6aa2\u67e5, \u6aa2\u67e5\u53c3\u8003\u6587\u737b, \u6838\u5c0d\u6587\u737b, \ub17c\ubb38 \uc791\uc131, \ucd08\ub85d \uc791\uc131, \ub17c\ubb38 \uc218\uc815, \ub17c\ubb38 \uacc4\ud68d\uc744 \ub3c4\uc640\uc918, \uc2ec\uc0ac \uc758\uacac\uc744 \ubc1b\uc558\uc5b4, \uc2ec\uc0ac \uc758\uacac \ubc18\uc601, \ub2f5\ubcc0\uc11c \uc810\uac80, AI \uc0ac\uc6a9 \uace0\uc9c0, \uc778\uc6a9 \ud655\uc778, \uc778\uc6a9 \ud615\uc2dd \uac80\uc0ac, enmendar mi art\u00edculo, redactar art\u00edculo, gu\u00eda mi art\u00edculo, analizar rese\u00f1as, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgaci\u00f3n de IA.",
     "path": "academic-paper/SKILL.md",
     "relative_directory": "academic-paper",
-    "sha256": "7cae675b3f7bc6bcc2207aad29bc5cb2c59f962e96026db956fd4f032d542192",
+    "sha256": "3ff7fdf41780a3b3798d48c2f565f8ab932faef41552c5dca9db478e43cb539b",
     "linked_local_files": [
       ".claude-plugin/marketplace.json",
       ".claude-plugin/plugin.json",
@@ -685,6 +685,7 @@
       "docs/design/2026-09-23-887-handoff-integrity-design.md",
       "docs/design/2026-09-23-890-instruction-data-boundary-extension.md",
       "docs/design/2026-09-24-894-instruction-data-boundary-tool-calls.md",
+      "docs/design/2026-12-08-1244-argument-map-revision-impact-spec.md",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/icmje.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/ieee.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/manifest.yaml",
@@ -766,6 +767,8 @@
       "scripts/_claim_audit_constants.py",
       "scripts/_e4_evidence.py",
       "scripts/_eval_threshold_gate.py",
+      "scripts/_in_place_mutation_lock.py",
+      "scripts/_located_tokens.py",
       "scripts/_markdown_lint_util.py",
       "scripts/_next_verified_at_ms.py",
       "scripts/_passport_yaml.py",
@@ -883,6 +886,7 @@
       "scripts/check_instruction_data_boundary.py",
       "scripts/check_judge_prompt_version.py",
       "scripts/check_literature_corpus_schema.py",
+      "scripts/check_manuscript_retractions.py",
       "scripts/check_method_weaknesses_sync.py",
       "scripts/check_model_tiering.py",
       "scripts/check_panel_synthesis.py",
@@ -1103,6 +1107,7 @@
       "scripts/test_check_human_subjects_reference_migration.py",
       "scripts/test_check_instruction_data_boundary.py",
       "scripts/test_check_judge_prompt_version.py",
+      "scripts/test_check_manuscript_retractions.py",
       "scripts/test_check_method_weaknesses_sync.py",
       "scripts/test_check_model_tiering.py",
       "scripts/test_check_panel_synthesis.py",
@@ -1193,8 +1198,10 @@
       "scripts/test_file_lock.py",
       "scripts/test_human_read_attestation_resolver.py",
       "scripts/test_ideation_diversity_assignment_gate.py",
+      "scripts/test_in_place_mutation_lock.py",
       "scripts/test_indirect_prompt_injection_behavior_probe.py",
       "scripts/test_inquiry_branch_ledger.py",
+      "scripts/test_located_tokens.py",
       "scripts/test_migrate_literature_corpus_to_v3_7_3.py",
       "scripts/test_migrate_literature_corpus_to_v3_9_0.py",
       "scripts/test_normalize_compat_verdict.py",
@@ -1235,6 +1242,7 @@
       "scripts/test_skill_lint_marker_block.py",
       "scripts/test_slr_lineage_emission.py",
       "scripts/test_socratic_rq_non_generation_contract.py",
+      "scripts/test_source_verification_agent_spec.py",
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
@@ -1480,7 +1488,7 @@
     "description": "Multi-perspective academic paper review with dynamic reviewer personas. Runs a 5-seat, role-separated review panel (Journal-Fit Reviewer + 3 peer-review roles + Devil's Advocate) with field-specific expertise; role separation is not a claim of independent error processes. Supports full review, re-review (verification), quick assessment, methodology focus, Socratic guided, and calibration modes. Triggers on: review paper, peer review, manuscript review, referee report, review my paper, critique paper, simulate review, editorial review, calibrate reviewer, reviewer calibration, measure reviewer accuracy, \u5be9\u67e5\u8ad6\u6587, \u8ad6\u6587\u5be9\u67e5, \u6a21\u64ec\u5be9\u67e5, \u540c\u5115\u5be9\u67e5, \u5e6b\u6211\u5be9\u9019\u7bc7, \u4ee5\u5be9\u67e5\u4eba\u89d2\u5ea6\u8a55\u4f30, \u5be9\u67e5\u8005\u6821\u6e96, \ub17c\ubb38 \uc2ec\uc0ac, \ub3d9\ub8cc \uc2ec\uc0ac, \ubaa8\uc758 \uc2ec\uc0ac, \uc2ec\uc0ac\uc790 \uad00\uc810\uc5d0\uc11c \ud3c9\uac00, \uc2ec\uc0ac\uc790 \ubcf4\uc815, revisar art\u00edculo, revisi\u00f3n entre pares, revisi\u00f3n de manuscrito, informe de \u00e1rbitro, revisa mi art\u00edculo, criticar art\u00edculo, simular revisi\u00f3n, revisi\u00f3n editorial, calibrar revisor.",
     "path": "academic-paper-reviewer/SKILL.md",
     "relative_directory": "academic-paper-reviewer",
-    "sha256": "f65faaf1414f95c729307af7604ef253bb93ccf80484af61bc9f390b68141bd6",
+    "sha256": "ed7e169adfcb4c624b5500b4c3847af30e686690116fe346aadedbed5bf131d5",
     "linked_local_files": [
       ".claude-plugin/marketplace.json",
       ".claude-plugin/plugin.json",
@@ -1825,6 +1833,7 @@
       "docs/design/2026-09-23-887-handoff-integrity-design.md",
       "docs/design/2026-09-23-890-instruction-data-boundary-extension.md",
       "docs/design/2026-09-24-894-instruction-data-boundary-tool-calls.md",
+      "docs/design/2026-12-08-1244-argument-map-revision-impact-spec.md",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/icmje.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/ieee.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/manifest.yaml",
@@ -1906,6 +1915,8 @@
       "scripts/_claim_audit_constants.py",
       "scripts/_e4_evidence.py",
       "scripts/_eval_threshold_gate.py",
+      "scripts/_in_place_mutation_lock.py",
+      "scripts/_located_tokens.py",
       "scripts/_markdown_lint_util.py",
       "scripts/_next_verified_at_ms.py",
       "scripts/_passport_yaml.py",
@@ -2023,6 +2034,7 @@
       "scripts/check_instruction_data_boundary.py",
       "scripts/check_judge_prompt_version.py",
       "scripts/check_literature_corpus_schema.py",
+      "scripts/check_manuscript_retractions.py",
       "scripts/check_method_weaknesses_sync.py",
       "scripts/check_model_tiering.py",
       "scripts/check_panel_synthesis.py",
@@ -2243,6 +2255,7 @@
       "scripts/test_check_human_subjects_reference_migration.py",
       "scripts/test_check_instruction_data_boundary.py",
       "scripts/test_check_judge_prompt_version.py",
+      "scripts/test_check_manuscript_retractions.py",
       "scripts/test_check_method_weaknesses_sync.py",
       "scripts/test_check_model_tiering.py",
       "scripts/test_check_panel_synthesis.py",
@@ -2333,8 +2346,10 @@
       "scripts/test_file_lock.py",
       "scripts/test_human_read_attestation_resolver.py",
       "scripts/test_ideation_diversity_assignment_gate.py",
+      "scripts/test_in_place_mutation_lock.py",
       "scripts/test_indirect_prompt_injection_behavior_probe.py",
       "scripts/test_inquiry_branch_ledger.py",
+      "scripts/test_located_tokens.py",
       "scripts/test_migrate_literature_corpus_to_v3_7_3.py",
       "scripts/test_migrate_literature_corpus_to_v3_9_0.py",
       "scripts/test_normalize_compat_verdict.py",
@@ -2375,6 +2390,7 @@
       "scripts/test_skill_lint_marker_block.py",
       "scripts/test_slr_lineage_emission.py",
       "scripts/test_socratic_rq_non_generation_contract.py",
+      "scripts/test_source_verification_agent_spec.py",
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
@@ -2620,7 +2636,7 @@
     "description": "Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check -> finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory, coverage-bounded integrity checks, two-stage peer review, and auditable quality-assurance artifacts. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow, \uc5f0\uad6c\ubd80\ud130 \ub17c\ubb38\uae4c\uc9c0, \uc5f0\uad6c \uc8fc\uc81c \uc124\uc815\ubd80\ud130 \ub17c\ubb38 \uc644\uc131\uae4c\uc9c0, \ub17c\ubb38 \uc804\uccb4 \uc6cc\ud06c\ud50c\ub85c, flujo de trabajo acad\u00e9mico, investigaci\u00f3n a art\u00edculo, flujo completo de art\u00edculo, pipeline de investigaci\u00f3n completa, publicaci\u00f3n de investigaci\u00f3n, flujo de trabajo completo del art\u00edculo.",
     "path": "academic-pipeline/SKILL.md",
     "relative_directory": "academic-pipeline",
-    "sha256": "5ac4493f5e7cadc42748cfa3f016aa7ff6a35ebd736d2b4f817a9269efe4ed47",
+    "sha256": "475c2c46d308a59692afcf1e208447750f078e47928fcb21707667bb6fbbe287",
     "linked_local_files": [
       ".claude-plugin/marketplace.json",
       ".claude-plugin/plugin.json",
@@ -2965,6 +2981,7 @@
       "docs/design/2026-09-23-887-handoff-integrity-design.md",
       "docs/design/2026-09-23-890-instruction-data-boundary-extension.md",
       "docs/design/2026-09-24-894-instruction-data-boundary-tool-calls.md",
+      "docs/design/2026-12-08-1244-argument-map-revision-impact-spec.md",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/icmje.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/ieee.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/manifest.yaml",
@@ -3046,6 +3063,8 @@
       "scripts/_claim_audit_constants.py",
       "scripts/_e4_evidence.py",
       "scripts/_eval_threshold_gate.py",
+      "scripts/_in_place_mutation_lock.py",
+      "scripts/_located_tokens.py",
       "scripts/_markdown_lint_util.py",
       "scripts/_next_verified_at_ms.py",
       "scripts/_passport_yaml.py",
@@ -3163,6 +3182,7 @@
       "scripts/check_instruction_data_boundary.py",
       "scripts/check_judge_prompt_version.py",
       "scripts/check_literature_corpus_schema.py",
+      "scripts/check_manuscript_retractions.py",
       "scripts/check_method_weaknesses_sync.py",
       "scripts/check_model_tiering.py",
       "scripts/check_panel_synthesis.py",
@@ -3383,6 +3403,7 @@
       "scripts/test_check_human_subjects_reference_migration.py",
       "scripts/test_check_instruction_data_boundary.py",
       "scripts/test_check_judge_prompt_version.py",
+      "scripts/test_check_manuscript_retractions.py",
       "scripts/test_check_method_weaknesses_sync.py",
       "scripts/test_check_model_tiering.py",
       "scripts/test_check_panel_synthesis.py",
@@ -3473,8 +3494,10 @@
       "scripts/test_file_lock.py",
       "scripts/test_human_read_attestation_resolver.py",
       "scripts/test_ideation_diversity_assignment_gate.py",
+      "scripts/test_in_place_mutation_lock.py",
       "scripts/test_indirect_prompt_injection_behavior_probe.py",
       "scripts/test_inquiry_branch_ledger.py",
+      "scripts/test_located_tokens.py",
       "scripts/test_migrate_literature_corpus_to_v3_7_3.py",
       "scripts/test_migrate_literature_corpus_to_v3_9_0.py",
       "scripts/test_normalize_compat_verdict.py",
@@ -3515,6 +3538,7 @@
       "scripts/test_skill_lint_marker_block.py",
       "scripts/test_slr_lineage_emission.py",
       "scripts/test_socratic_rq_non_generation_contract.py",
+      "scripts/test_source_verification_agent_spec.py",
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
@@ -3760,7 +3784,7 @@
     "description": "Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 8 modes: full research, quick brief, paper review, lit-review, fact-check, three-way literature scan, Socratic guided research dialogue, and systematic review with optional meta-analysis. Covers research question formulation, Socratic mentoring, methodology design, systematic literature search, source verification, cross-source synthesis, risk of bias assessment, meta-analysis, APA 7.0 report compilation, editorial review, devil's advocate challenges, ethics review, and post-research literature monitoring. Triggers on: research, deep research, literature review, systematic review, meta-analysis, PRISMA, evidence synthesis, fact-check, WHY HOW WHAT papers, 3W literature scan, guide my research, help me think through, \u7814\u7a76, \u6df1\u5ea6\u7814\u7a76, \u6587\u737b\u56de\u9867, \u6587\u737b\u63a2\u8a0e, \u7cfb\u7d71\u6027\u56de\u9867, \u5f8c\u8a2d\u5206\u6790, \u4e8b\u5be6\u67e5\u6838, \u4e09\u6bb5\u5f0f\u6587\u737b\u6383\u63cf, \u5f15\u5c0e\u6211\u7684\u7814\u7a76, \u5e6b\u6211\u91d0\u6e05, \u5e6b\u6211\u60f3\u60f3, \u6211\u4e0d\u78ba\u5b9a\u8981\u7814\u7a76\u4ec0\u9ebc, \u7814\u7a76\u65b9\u5411, \u7814\u7a76\u4e3b\u984c, \uc2ec\uce35 \uc5f0\uad6c, \ubb38\ud5cc \uc870\uc0ac, \uccb4\uacc4\uc801 \ubb38\ud5cc\uace0\ucc30, \uba54\ud0c0\ubd84\uc11d, \uc0ac\uc2e4 \ud655\uc778, \uc5f0\uad6c \ubc29\ud5a5\uc744 \uc7a1\uc544\uc918, \uc5f0\uad6c \uc8fc\uc81c \uc815\ud558\ub294 \uac83\uc744 \ub3c4\uc640\uc918, revisi\u00f3n de literatura, metaan\u00e1lisis",
     "path": "deep-research/SKILL.md",
     "relative_directory": "deep-research",
-    "sha256": "d4b056eab3bb520bf7a45aeb3cf16260b532e0d99cec414d9ed9085b1f470948",
+    "sha256": "da4436c92ca94e723d4142656c624c4959c54de0b53d7c4973f1f9e15ba04338",
     "linked_local_files": [
       ".claude-plugin/marketplace.json",
       ".claude-plugin/plugin.json",
@@ -4105,6 +4129,7 @@
       "docs/design/2026-09-23-887-handoff-integrity-design.md",
       "docs/design/2026-09-23-890-instruction-data-boundary-extension.md",
       "docs/design/2026-09-24-894-instruction-data-boundary-tool-calls.md",
+      "docs/design/2026-12-08-1244-argument-map-revision-impact-spec.md",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/icmje.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/ieee.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/manifest.yaml",
@@ -4186,6 +4211,8 @@
       "scripts/_claim_audit_constants.py",
       "scripts/_e4_evidence.py",
       "scripts/_eval_threshold_gate.py",
+      "scripts/_in_place_mutation_lock.py",
+      "scripts/_located_tokens.py",
       "scripts/_markdown_lint_util.py",
       "scripts/_next_verified_at_ms.py",
       "scripts/_passport_yaml.py",
@@ -4303,6 +4330,7 @@
       "scripts/check_instruction_data_boundary.py",
       "scripts/check_judge_prompt_version.py",
       "scripts/check_literature_corpus_schema.py",
+      "scripts/check_manuscript_retractions.py",
       "scripts/check_method_weaknesses_sync.py",
       "scripts/check_model_tiering.py",
       "scripts/check_panel_synthesis.py",
@@ -4523,6 +4551,7 @@
       "scripts/test_check_human_subjects_reference_migration.py",
       "scripts/test_check_instruction_data_boundary.py",
       "scripts/test_check_judge_prompt_version.py",
+      "scripts/test_check_manuscript_retractions.py",
       "scripts/test_check_method_weaknesses_sync.py",
       "scripts/test_check_model_tiering.py",
       "scripts/test_check_panel_synthesis.py",
@@ -4613,8 +4642,10 @@
       "scripts/test_file_lock.py",
       "scripts/test_human_read_attestation_resolver.py",
       "scripts/test_ideation_diversity_assignment_gate.py",
+      "scripts/test_in_place_mutation_lock.py",
       "scripts/test_indirect_prompt_injection_behavior_probe.py",
       "scripts/test_inquiry_branch_ledger.py",
+      "scripts/test_located_tokens.py",
       "scripts/test_migrate_literature_corpus_to_v3_7_3.py",
       "scripts/test_migrate_literature_corpus_to_v3_9_0.py",
       "scripts/test_normalize_compat_verdict.py",
@@ -4655,6 +4686,7 @@
       "scripts/test_skill_lint_marker_block.py",
       "scripts/test_slr_lineage_emission.py",
       "scripts/test_socratic_rq_non_generation_contract.py",
+      "scripts/test_source_verification_agent_spec.py",
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
@@ -4900,7 +4932,7 @@
     "description": "Protocol-driven study screening for systematic, scoping and rapid reviews. Turns a proposal or PROSPERO protocol into confirmed eligibility rules, then screens titles/abstracts and full texts with two blinded AI reviewers and a third-reviewer adjudicator: ordered exclusion codes, no silent defaults, resumable batch runs, QC (seed studies, near-miss rechecks, kappa and PABAK), PRISMA 2020 counts, EndNote/Zotero RIS groups, an Excel log, a methods draft and a literature_corpus handoff to academic-paper. Reads RIS, PubMed .nbib, Web of Science and CSV exports; removes duplicates. 8 modes: protocol, quick, pilot, ta-screen, ft-screen, adjudicate, audit, report. Use it to screen records against eligibility criteria, pilot screening, resolve screening conflicts, audit exclusions or report the selection process. Triggers on: screen these papers, title/abstract screening, full-text screening, screening conflicts, inclusion criteria, PRISMA flow, \u063a\u0631\u0628\u0627\u0644\u06af\u0631\u06cc \u0645\u0642\u0627\u0644\u0627\u062a, \u0627\u0633\u06a9\u0631\u06cc\u0646\u06cc\u0646\u06af \u0639\u0646\u0648\u0627\u0646 \u0648 \u0686\u06a9\u06cc\u062f\u0647, \u0645\u0639\u06cc\u0627\u0631\u0647\u0627\u06cc \u0648\u0631\u0648\u062f \u0648 \u062e\u0631\u0648\u062c.",
     "path": "sr-screener/SKILL.md",
     "relative_directory": "sr-screener",
-    "sha256": "6bab01023c6a4b6534a5ba904511c60f1212416ce3f51be36c73486059ad4789",
+    "sha256": "6345dae0f6c4f745a3555e344efc1cfe796e61f49018b2d81f540663e7b6dd06",
     "linked_local_files": [
       ".claude-plugin/marketplace.json",
       ".claude-plugin/plugin.json",
@@ -5245,6 +5277,7 @@
       "docs/design/2026-09-23-887-handoff-integrity-design.md",
       "docs/design/2026-09-23-890-instruction-data-boundary-extension.md",
       "docs/design/2026-09-24-894-instruction-data-boundary-tool-calls.md",
+      "docs/design/2026-12-08-1244-argument-map-revision-impact-spec.md",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/icmje.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/ieee.html",
       "docs/design/snapshots/2026-05-13-ai-disclosure-discovery/manifest.yaml",
@@ -5326,6 +5359,8 @@
       "scripts/_claim_audit_constants.py",
       "scripts/_e4_evidence.py",
       "scripts/_eval_threshold_gate.py",
+      "scripts/_in_place_mutation_lock.py",
+      "scripts/_located_tokens.py",
       "scripts/_markdown_lint_util.py",
       "scripts/_next_verified_at_ms.py",
       "scripts/_passport_yaml.py",
@@ -5443,6 +5478,7 @@
       "scripts/check_instruction_data_boundary.py",
       "scripts/check_judge_prompt_version.py",
       "scripts/check_literature_corpus_schema.py",
+      "scripts/check_manuscript_retractions.py",
       "scripts/check_method_weaknesses_sync.py",
       "scripts/check_model_tiering.py",
       "scripts/check_panel_synthesis.py",
@@ -5663,6 +5699,7 @@
       "scripts/test_check_human_subjects_reference_migration.py",
       "scripts/test_check_instruction_data_boundary.py",
       "scripts/test_check_judge_prompt_version.py",
+      "scripts/test_check_manuscript_retractions.py",
       "scripts/test_check_method_weaknesses_sync.py",
       "scripts/test_check_model_tiering.py",
       "scripts/test_check_panel_synthesis.py",
@@ -5753,8 +5790,10 @@
       "scripts/test_file_lock.py",
       "scripts/test_human_read_attestation_resolver.py",
       "scripts/test_ideation_diversity_assignment_gate.py",
+      "scripts/test_in_place_mutation_lock.py",
       "scripts/test_indirect_prompt_injection_behavior_probe.py",
       "scripts/test_inquiry_branch_ledger.py",
+      "scripts/test_located_tokens.py",
       "scripts/test_migrate_literature_corpus_to_v3_7_3.py",
       "scripts/test_migrate_literature_corpus_to_v3_9_0.py",
       "scripts/test_normalize_compat_verdict.py",
@@ -5795,6 +5834,7 @@
       "scripts/test_skill_lint_marker_block.py",
       "scripts/test_slr_lineage_emission.py",
       "scripts/test_socratic_rq_non_generation_contract.py",
+      "scripts/test_source_verification_agent_spec.py",
       "scripts/test_sr_screener_pipeline.py",
       "scripts/test_standing_constraint_entry_schema.py",
       "scripts/test_text_similarity.py",
@@ -6039,7 +6079,7 @@
     "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
     "path": "skills/engineering/ask-matt/SKILL.md",
     "relative_directory": "skills/engineering/ask-matt",
-    "sha256": "7ad2ba121e1778e1901dbeb7da76daed2c640c8c6d08800243a0bd2abe071110",
+    "sha256": "e2256c5fe1e7a0e674eb7eb3fb5e0c70462d09cfd6ceb3dbe0afcaecc1cdbfbe",
     "linked_local_files": [
       "skills/engineering/ask-matt/PHASE-BOUNDARIES.md"
     ]
@@ -6184,7 +6224,7 @@
     "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
     "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
     "relative_directory": "skills/engineering/setup-matt-pocock-skills",
-    "sha256": "3c44c6133cdf6cbb087d3d52c2e29856adfbbecc844e29ec07014fdfc6412ad6",
+    "sha256": "bdfbc45bd2fc944ffd0ea11eec9d2fcbe95e0c5448b514a4720ccb357482f91f",
     "linked_local_files": [
       "skills/engineering/setup-matt-pocock-skills/domain.md",
       "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
@@ -6200,7 +6240,7 @@
     "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
     "path": "skills/engineering/tdd/SKILL.md",
     "relative_directory": "skills/engineering/tdd",
-    "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+    "sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
     "linked_local_files": [
       "skills/engineering/tdd/mocking.md",
       "skills/engineering/tdd/tests.md"
@@ -6246,7 +6286,7 @@
     "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
     "path": "skills/engineering/wayfinder/SKILL.md",
     "relative_directory": "skills/engineering/wayfinder",
-    "sha256": "5faf3fc7b4beb2db8cf1f9d1e2610225f2d8d3e8fd0a7d47cf5818590ed15827",
+    "sha256": "ef9b0a18d1300f0b5ffbda6c70e6c040b222b5d59deefd433963d34d428cfa5a",
     "linked_local_files": []
   },
   {
@@ -6315,7 +6355,7 @@
     "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
     "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
     "relative_directory": "skills/in-progress/setup-ts-deep-modules",
-    "sha256": "29acca66ac99d4532e2a6f0370d8125d7cba1e87c9ac66573203c75189d3e6c7",
+    "sha256": "c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
     "linked_local_files": [
       "skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs"
     ]
@@ -6425,7 +6465,7 @@
     "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
     "path": "skills/productivity/grilling/SKILL.md",
     "relative_directory": "skills/productivity/grilling",
-    "sha256": "14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd",
+    "sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
     "linked_local_files": []
   },
   {
@@ -6789,7 +6829,7 @@
     "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
     "path": "skills/brainstorming/SKILL.md",
     "relative_directory": "skills/brainstorming",
-    "sha256": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
+    "sha256": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
     "linked_local_files": [
       "skills/brainstorming/builder-check-prompt.md",
       "skills/brainstorming/scripts/frame-template.html",
@@ -6830,6 +6870,7 @@
       "skills/subagent-driven-development/implementer-prompt.md",
       "skills/subagent-driven-development/re-review-prompt.md",
       "skills/subagent-driven-development/references/batching.md",
+      "skills/subagent-driven-development/references/branch-guard.md",
       "skills/subagent-driven-development/references/cannot-verify.md",
       "skills/subagent-driven-development/references/final-review.md",
       "skills/subagent-driven-development/references/fix-loop.md",
@@ -6879,7 +6920,7 @@
     "description": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" \u2014 or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
     "path": "skills/diagnosing-superpowers/SKILL.md",
     "relative_directory": "skills/diagnosing-superpowers",
-    "sha256": "3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886",
+    "sha256": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
     "linked_local_files": [
       "skills/diagnosing-superpowers/prompts/analyst-common.md",
       "skills/diagnosing-superpowers/prompts/cost-and-time.md",
@@ -6919,7 +6960,7 @@
     "description": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available",
     "path": "skills/executing-plans/SKILL.md",
     "relative_directory": "skills/executing-plans",
-    "sha256": "deaf176fa179827e80f2ea3101db3ea90fdf562ebef340eba761e4687940f5f5",
+    "sha256": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
     "linked_local_files": [
       "skills/executing-plans/scripts/task-done",
       "skills/executing-plans/scripts/task-start",
@@ -6942,7 +6983,7 @@
     "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
     "path": "skills/finishing-a-development-branch/SKILL.md",
     "relative_directory": "skills/finishing-a-development-branch",
-    "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+    "sha256": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
     "linked_local_files": []
   },
   {
@@ -6962,7 +7003,7 @@
     "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
     "path": "skills/requesting-code-review/SKILL.md",
     "relative_directory": "skills/requesting-code-review",
-    "sha256": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+    "sha256": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
     "linked_local_files": [
       "skills/requesting-code-review/code-reviewer.md"
     ]
@@ -6974,12 +7015,13 @@
     "description": "Use when executing implementation plans with independent tasks in the current session",
     "path": "skills/subagent-driven-development/SKILL.md",
     "relative_directory": "skills/subagent-driven-development",
-    "sha256": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
+    "sha256": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
     "linked_local_files": [
       "skills/requesting-code-review/code-reviewer.md",
       "skills/subagent-driven-development/implementer-prompt.md",
       "skills/subagent-driven-development/re-review-prompt.md",
       "skills/subagent-driven-development/references/batching.md",
+      "skills/subagent-driven-development/references/branch-guard.md",
       "skills/subagent-driven-development/references/cannot-verify.md",
       "skills/subagent-driven-development/references/final-review.md",
       "skills/subagent-driven-development/references/fix-loop.md",
@@ -6999,7 +7041,7 @@
     "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
     "path": "skills/systematic-debugging/SKILL.md",
     "relative_directory": "skills/systematic-debugging",
-    "sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+    "sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
     "linked_local_files": [
       "skills/systematic-debugging/condition-based-waiting-example.ts",
       "skills/systematic-debugging/condition-based-waiting.md",
@@ -7027,7 +7069,7 @@
     "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
     "path": "skills/using-git-worktrees/SKILL.md",
     "relative_directory": "skills/using-git-worktrees",
-    "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+    "sha256": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0",
     "linked_local_files": []
   },
   {
@@ -7064,7 +7106,7 @@
     "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
     "path": "skills/writing-plans/SKILL.md",
     "relative_directory": "skills/writing-plans",
-    "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
+    "sha256": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
     "linked_local_files": []
   },
   {
@@ -7074,9 +7116,8 @@
     "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
     "path": "skills/writing-skills/SKILL.md",
     "relative_directory": "skills/writing-skills",
-    "sha256": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
+    "sha256": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
     "linked_local_files": [
-      "skills/using-superpowers/references/codex-tools.md",
       "skills/using-superpowers/references/gemini-tools.md",
       "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
       "skills/writing-skills/references/anthropic-best-practices.md",
@@ -9601,6 +9642,16 @@
     "path": "third_party/morpho/skills/safe-transactions/SKILL.md",
     "relative_directory": "third_party/morpho/skills/safe-transactions",
     "sha256": "e7bc163d83a7c57211e00872d1ee61d27c96d6f388d211cf80274cf27937b680",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "cursor/plugins",
+    "repo_key": "cursor__plugins",
+    "skill_name": "personalize-with-prosocial",
+    "description": "Use ProSocial when the user wants to take or continue their People Skills Index (PSI), check or rewrite a message for warmth and competence or in their own voice, audit a bio/profile/website first impression, prep to meet someone new, pull Science of People tactics or conversation starters, try or log a Behavioral Lab experiment, sync communication goals, or find voice roleplays, Charisma Dojos, or a Certified People Coach.",
+    "path": "third_party/prosocial/skills/personalize-with-prosocial/SKILL.md",
+    "relative_directory": "third_party/prosocial/skills/personalize-with-prosocial",
+    "sha256": "b32417f6dc02d97411783f7d01fc131bf238e3d971546b8a677c0159cf735162",
     "linked_local_files": []
   },
   {
@@ -21500,7 +21551,7 @@
     "description": "Research the last 30 days; doctor diagnoses broken sources.",
     "path": "skills/last30days/SKILL.md",
     "relative_directory": "skills/last30days",
-    "sha256": "243f4429d45e53d45b3126278bc1c32f21e207101563b96a6048e07a04c4bd69",
+    "sha256": "bae7f43a43990fbf126e9d5c0c4c52fcf88aa1d88046d12ec4dd020290f1e203",
     "linked_local_files": [
       "skills/last30days/references/agent-mode.md",
       "skills/last30days/references/category-peers.md",
@@ -21538,6 +21589,7 @@
       "skills/last30days/scripts/lib/bounded_get.py",
       "skills/last30days/scripts/lib/brief_capture.py",
       "skills/last30days/scripts/lib/brightdata.py",
+      "skills/last30days/scripts/lib/captions.py",
       "skills/last30days/scripts/lib/categories.py",
       "skills/last30days/scripts/lib/chrome_cdp.py",
       "skills/last30days/scripts/lib/chrome_cookies.py",
@@ -21613,6 +21665,7 @@
       "skills/last30days/scripts/lib/pinterest.py",
       "skills/last30days/scripts/lib/pipeline.py",
       "skills/last30days/scripts/lib/planner.py",
+      "skills/last30days/scripts/lib/podcasts.py",
       "skills/last30days/scripts/lib/polymarket.py",
       "skills/last30days/scripts/lib/preflight.py",
       "skills/last30days/scripts/lib/prescriptions.py",
@@ -21661,6 +21714,7 @@
       "skills/last30days/scripts/lib/topic_shape.py",
       "skills/last30days/scripts/lib/transcribe.py",
       "skills/last30days/scripts/lib/transcript_harvest.py",
+      "skills/last30days/scripts/lib/treg.py",
       "skills/last30days/scripts/lib/trustpilot.py",
       "skills/last30days/scripts/lib/truthsocial.py",
       "skills/last30days/scripts/lib/ui.py",
@@ -21751,7 +21805,7 @@
     "description": "Quick reference for ponytail's modes, skills, and commands. One-shot display.",
     "path": ".openclaw/skills/ponytail-help/SKILL.md",
     "relative_directory": ".openclaw/skills/ponytail-help",
-    "sha256": "3a267f1c71058854b608c4eebcf2291a90c1a25972cbdd52fef777d6a2c60945",
+    "sha256": "b892f6e9dce9a998cd102332f0d45c33534e20da0f3565235d9ea3006b0f154c",
     "linked_local_files": []
   },
   {
@@ -21761,7 +21815,17 @@
     "description": "Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it.",
     "path": ".openclaw/skills/ponytail-review/SKILL.md",
     "relative_directory": ".openclaw/skills/ponytail-review",
-    "sha256": "1f010d87a90d9e801f5634e3b863510b40121608f6e980f20bb3db8b2d165299",
+    "sha256": "1d59a9275a7f61fd70add982d9bec319312e08b1ddc0460bd80f3b3238caade2",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "DietrichGebert/ponytail",
+    "repo_key": "DietrichGebert__ponytail",
+    "skill_name": "ponytail-task-to-pr",
+    "description": "A task in, a reviewed GitHub PR out: code, PR, then review rounds that fix every comment until nothing is left. Runs only when called.",
+    "path": ".openclaw/skills/ponytail-task-to-pr/SKILL.md",
+    "relative_directory": ".openclaw/skills/ponytail-task-to-pr",
+    "sha256": "50fc0d4ef8dcea3deedb6eb12682a4d10eddba39751a5fb1236a165d67f9474e",
     "linked_local_files": []
   },
   {
@@ -21811,7 +21875,7 @@
     "description": ">",
     "path": "skills/ponytail-help/SKILL.md",
     "relative_directory": "skills/ponytail-help",
-    "sha256": "86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9",
+    "sha256": "0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3",
     "linked_local_files": []
   },
   {
@@ -21821,7 +21885,17 @@
     "description": ">",
     "path": "skills/ponytail-review/SKILL.md",
     "relative_directory": "skills/ponytail-review",
-    "sha256": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e",
+    "sha256": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "DietrichGebert/ponytail",
+    "repo_key": "DietrichGebert__ponytail",
+    "skill_name": "ponytail-task-to-pr",
+    "description": ">",
+    "path": "skills/ponytail-task-to-pr/SKILL.md",
+    "relative_directory": "skills/ponytail-task-to-pr",
+    "sha256": "3ded8e0e8ae80be3cb0558adaeed836d41f807e3ead0fdc7aaeb0f7caec8a844",
     "linked_local_files": []
   },
   {
@@ -23514,7 +23588,7 @@
     "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
     "path": "skills/animate/SKILL.md",
     "relative_directory": "skills/animate",
-    "sha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+    "sha256": "939215f29270167564e16538112ab4c4a344427665afe4c8d30cbf5b1d7c5e79",
     "linked_local_files": [
       "skills/animate/RECIPES.md",
       "skills/choreograph/RECIPES.md",
@@ -23529,7 +23603,7 @@
     "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
     "path": "skills/animate-expo/SKILL.md",
     "relative_directory": "skills/animate-expo",
-    "sha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d",
+    "sha256": "3abfc71f1594215e65bee5affae5838869e2bd466c9ecf605e06771ba308c1d7",
     "linked_local_files": [
       "skills/animate-expo/RECIPES.md"
     ]
@@ -23541,7 +23615,7 @@
     "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
     "path": "skills/animation-performance/SKILL.md",
     "relative_directory": "skills/animation-performance",
-    "sha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80",
+    "sha256": "dbe7b3e2291ca5aeab851f846d5de8a10792e8f191f77c64e9b2c957c529fea0",
     "linked_local_files": []
   },
   {
@@ -23551,7 +23625,7 @@
     "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" \u2192 Pop in; \"the iOS rubber-band scroll\" \u2192 Rubber-banding). Use when the user asks \"what's it called when\u2026\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
     "path": "skills/animation-vocabulary/SKILL.md",
     "relative_directory": "skills/animation-vocabulary",
-    "sha256": "42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b",
+    "sha256": "223da1a4a53b65ee3ef4d070ee733c807a00040c35708f3e0252fdf2f5cfad64",
     "linked_local_files": []
   },
   {
@@ -23561,7 +23635,7 @@
     "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
     "path": "skills/apple-design/SKILL.md",
     "relative_directory": "skills/apple-design",
-    "sha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+    "sha256": "9f2bcfe67110632119406acc2582a13a7c3d5e04f92cb71f6c67edac2bae7ed1",
     "linked_local_files": [
       "skills/animation-performance/SKILL.md"
     ]
@@ -23573,7 +23647,7 @@
     "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
     "path": "skills/ask-emil/SKILL.md",
     "relative_directory": "skills/ask-emil",
-    "sha256": "28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c",
+    "sha256": "9b81c861dcf724ba7126f5839d2e5bf2034b384a8a81f22a02969b3f75ddc0a4",
     "linked_local_files": []
   },
   {
@@ -23583,7 +23657,7 @@
     "description": "Guide to Sonner, the React toast library \u2014 install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it \u2014 toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
     "path": "skills/ask-sonner/SKILL.md",
     "relative_directory": "skills/ask-sonner",
-    "sha256": "4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46",
+    "sha256": "3663d2c7c47eb51c324cc95e5e842a26d954b8cf646f373afabb6f87cb3abcfb",
     "linked_local_files": [
       "skills/ask-sonner/API.md"
     ]
@@ -23595,7 +23669,7 @@
     "description": "Try to break a piece of UI by feeding it worst-case data \u2014 long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers \u2014 then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations.",
     "path": "skills/break-ui/SKILL.md",
     "relative_directory": "skills/break-ui",
-    "sha256": "fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18",
+    "sha256": "350dec2a6b65dfa36d247e2d7091cb8a9fd121254b0a9a6f11f54c04f3de0683",
     "linked_local_files": [
       "skills/break-ui/CATALOG.md"
     ]
@@ -23607,7 +23681,7 @@
     "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on \u2014 stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
     "path": "skills/choreograph/SKILL.md",
     "relative_directory": "skills/choreograph",
-    "sha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478",
+    "sha256": "3e59090b754b2782e4a12d1f592f972b631d2c7718934e9b5ae27bb3a0276072",
     "linked_local_files": [
       "skills/choreograph/RECIPES.md"
     ]
@@ -23619,7 +23693,7 @@
     "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
     "path": "skills/emil-design-eng/SKILL.md",
     "relative_directory": "skills/emil-design-eng",
-    "sha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6",
+    "sha256": "4227d85116f3aedbfaf59bead116ce21dbb7071d5134551ae8cca5dc2a52c6a8",
     "linked_local_files": [
       "skills/choreograph/RECIPES.md",
       "skills/choreograph/SKILL.md"
@@ -23632,7 +23706,7 @@
     "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
     "path": "skills/find-animation-opportunities/SKILL.md",
     "relative_directory": "skills/find-animation-opportunities",
-    "sha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4",
+    "sha256": "ad03701cf21e0400f6f207ba30e4deed5258a77fb5f649e41bded6efdcdad3d4",
     "linked_local_files": [
       "skills/choreograph/RECIPES.md",
       "skills/choreograph/SKILL.md"
@@ -23645,10 +23719,9 @@
     "description": "Find and fix every layout shift in an app \u2014 content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the cache disabled at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video of every fix. Use when asked to find, audit, or fix layout shift, CLS, jumping or jumpy content, janky loading, \"the button moved when I clicked\", or flicker on load. For motion that feels wrong use review-animations; for dropped frames use animation-performance.",
     "path": "skills/fix-layout-shift/SKILL.md",
     "relative_directory": "skills/fix-layout-shift",
-    "sha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad",
+    "sha256": "b94972d62d55869c9ca6c69bcc24f5f00f5d8bd21051f6f76fab54cf46c39d87",
     "linked_local_files": [
-      "skills/fix-layout-shift/CATALOG.md",
-      "skills/fix-layout-shift/scripts/shifts.cjs"
+      "skills/fix-layout-shift/CATALOG.md"
     ]
   },
   {
@@ -23658,7 +23731,7 @@
     "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm \u2014 or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on \u2014 gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
     "path": "skills/gestures/SKILL.md",
     "relative_directory": "skills/gestures",
-    "sha256": "a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f",
+    "sha256": "7fc38441b4ee9b1cb23c19f57ea879c26c043a247d289979ac91368b1787a6ea",
     "linked_local_files": [
       "skills/pick-ui-library/SKILL.md"
     ]
@@ -23670,7 +23743,7 @@
     "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code \u2014 it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
     "path": "skills/improve-animations/SKILL.md",
     "relative_directory": "skills/improve-animations",
-    "sha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+    "sha256": "d85710d9046371d32fe11f7694ddea7f28d3af92bccf50dd0bb13f11626befb4",
     "linked_local_files": [
       "skills/choreograph/RECIPES.md",
       "skills/choreograph/SKILL.md",
@@ -23682,11 +23755,21 @@
   {
     "source_repo": "emilkowalski/skills",
     "repo_key": "emilkowalski__skills",
+    "skill_name": "interrupt-ui",
+    "description": "Make every animation interruptible \u2014 interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations.",
+    "path": "skills/interrupt-ui/SKILL.md",
+    "relative_directory": "skills/interrupt-ui",
+    "sha256": "b59edeb59f36e892500a279f3cc51f5b5ef4ed227ebfc3e63b223ac97eecc906",
+    "linked_local_files": []
+  },
+  {
+    "source_repo": "emilkowalski/skills",
+    "repo_key": "emilkowalski__skills",
     "skill_name": "learn-taste",
     "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
     "path": "skills/learn-taste/SKILL.md",
     "relative_directory": "skills/learn-taste",
-    "sha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e",
+    "sha256": "adb601981b0b5da94fddff3138d8d3b65ba704a3c6f4a7058ac7c63aab32f1fd",
     "linked_local_files": []
   },
   {
@@ -23696,7 +23779,7 @@
     "description": "Make a web app feel native on a phone \u2014 the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
     "path": "skills/mobile-native/SKILL.md",
     "relative_directory": "skills/mobile-native",
-    "sha256": "705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968",
+    "sha256": "153a52f33f1dbe992404a05139616fb9e1c227fee4e81d5a0513780a5caf0331",
     "linked_local_files": []
   },
   {
@@ -23706,7 +23789,7 @@
     "description": "Pick the library for a frontend task from a curated list \u2014 primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
     "path": "skills/pick-ui-library/SKILL.md",
     "relative_directory": "skills/pick-ui-library",
-    "sha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d",
+    "sha256": "6a563113a951c2b06a2c67065070abab88e5ddc75ee1b44b75dec525c31308fc",
     "linked_local_files": []
   },
   {
@@ -23716,7 +23799,7 @@
     "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
     "path": "skills/prototype/SKILL.md",
     "relative_directory": "skills/prototype",
-    "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+    "sha256": "2b70c6a84f7dea0edee9be47987684437ebc7aa7d999c0b889b146318bd549b4",
     "linked_local_files": [
       "skills/prototype/PICKER.md"
     ]
@@ -23728,7 +23811,7 @@
     "description": "Find the animations an interface doesn't need and remove them \u2014 motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose \u2014 then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.",
     "path": "skills/remove-animations/SKILL.md",
     "relative_directory": "skills/remove-animations",
-    "sha256": "228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408",
+    "sha256": "92604ae1de1f390253b9ddf8287e761df2408d66b458cae3d7a1ecf7a6816792",
     "linked_local_files": []
   },
   {
@@ -23738,7 +23821,7 @@
     "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
     "path": "skills/review-animations/SKILL.md",
     "relative_directory": "skills/review-animations",
-    "sha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+    "sha256": "1b883627bc5b1fc7ed0b37dd5277ca37195b678e0474429af91129a179235d2f",
     "linked_local_files": [
       "skills/choreograph/RECIPES.md",
       "skills/choreograph/SKILL.md",
@@ -23752,7 +23835,7 @@
     "description": "How to write modern Swift well \u2014 modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
     "path": "skills/write-swift/SKILL.md",
     "relative_directory": "skills/write-swift",
-    "sha256": "ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2",
+    "sha256": "92a6b1b66e42e1e9b7c5816d79e48c8fc5636ba25663b5917b0c1abf167f50bf",
     "linked_local_files": []
   },
   {
@@ -23957,33 +24040,89 @@
     "description": "|",
     "path": "skills/modern-web-guidance/SKILL.md",
     "relative_directory": "skills/modern-web-guidance",
-    "sha256": "5c22f24b1d786f49f335606f7fcaa8dbb1fad73b15cc8f919e050601709ad1f9",
+    "sha256": "a7d4ef83cd43097ba2f79da609c1c608602802b1a9d53ac49d7f656e09d42b91",
     "linked_local_files": []
   },
   {
     "source_repo": "cloudflare/security-audit-skill",
     "repo_key": "cloudflare__security-audit-skill",
     "skill_name": "security-audit",
-    "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+    "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+    "path": "bench/audit-variants/lean/SKILL.md",
+    "relative_directory": "bench/audit-variants/lean",
+    "sha256": "bb41dc0303314845635fed7cc7386b78bda99a16c6b0ea929be2adb1552adbdc",
+    "linked_local_files": [
+      "bench/audit-variants/lean/HUNTING.md",
+      "bench/audit-variants/lean/RECONNAISSANCE.md",
+      "bench/audit-variants/lean/VALIDATION-AND-REPORTING.md"
+    ]
+  },
+  {
+    "source_repo": "cloudflare/security-audit-skill",
+    "repo_key": "cloudflare__security-audit-skill",
+    "skill_name": "security-audit",
+    "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
     "path": "skills/security-audit/SKILL.md",
     "relative_directory": "skills/security-audit",
-    "sha256": "5e3e96a1e438d8f35fef0a1e38f02d4f00e2bdf910401b7dfe00e6779c6dac85",
+    "sha256": "84a0ca736d4079141e148b9b5710b84f72b3c7c8428f279d8602b045bfd08ffc",
     "linked_local_files": [
       "skills/security-audit/AI-AND-LLM.md",
       "skills/security-audit/ATTACK-CLASSES.md",
       "skills/security-audit/CLIENT-SIDE.md",
       "skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
       "skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+      "skills/security-audit/DELEGATION.md",
       "skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+      "skills/security-audit/DIFF-REVIEW.md",
+      "skills/security-audit/FRAMEWORK-DEFAULTS.md",
       "skills/security-audit/HUNTING.md",
       "skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
+      "skills/security-audit/ORG-CONTEXT-TEMPLATE.md",
       "skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
       "skills/security-audit/RECONNAISSANCE.md",
       "skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
       "skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
+      "skills/security-audit/THREAT-MODEL.md",
+      "skills/security-audit/UNIT-REVIEW.md",
       "skills/security-audit/VALIDATION-AND-REPORTING.md",
       "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+      "skills/security-audit/advise.cjs",
+      "skills/security-audit/attack-classes.cjs",
+      "skills/security-audit/delegate/omp-audit-reader.md",
+      "skills/security-audit/delegate/omp-source.py",
+      "skills/security-audit/delegate/run-agents.cjs",
+      "skills/security-audit/deps/parsers.cjs",
+      "skills/security-audit/deps/scan-deps.cjs",
+      "skills/security-audit/diff-review/build-packet.cjs",
+      "skills/security-audit/diff-review/examples/github-actions.yml",
+      "skills/security-audit/diff-review/examples/gitlab-ci.yml",
+      "skills/security-audit/diff-review/gate.cjs",
+      "skills/security-audit/diff-review/host-contract.test.cjs",
+      "skills/security-audit/diff-review/instructions.host.md",
+      "skills/security-audit/diff-review/instructions.md",
+      "skills/security-audit/diff-review/review-schema.json",
+      "skills/security-audit/diff-review/verify.md",
+      "skills/security-audit/framework-defaults.cjs",
+      "skills/security-audit/org-context.cjs",
+      "skills/security-audit/prompt-parts.md",
       "skills/security-audit/report-schema.json",
+      "skills/security-audit/unit-review/candidate-rules.md",
+      "skills/security-audit/unit-review/chain.md",
+      "skills/security-audit/unit-review/cross-unit.cjs",
+      "skills/security-audit/unit-review/cross-unit.md",
+      "skills/security-audit/unit-review/dep-parser.md",
+      "skills/security-audit/unit-review/entry-group.md",
+      "skills/security-audit/unit-review/entry-inventory.md",
+      "skills/security-audit/unit-review/examples/github-actions.yml",
+      "skills/security-audit/unit-review/examples/gitlab-ci.yml",
+      "skills/security-audit/unit-review/final-report.cjs",
+      "skills/security-audit/unit-review/instructions.md",
+      "skills/security-audit/unit-review/lifecycle-flow.md",
+      "skills/security-audit/unit-review/lifecycle-inventory.md",
+      "skills/security-audit/unit-review/merge-units.cjs",
+      "skills/security-audit/unit-review/plan-units.cjs",
+      "skills/security-audit/unit-review/variant.md",
+      "skills/security-audit/unit-review/verify.md",
       "skills/security-audit/validate-coverage-ledger.cjs",
       "skills/security-audit/validate-findings.cjs"
     ]
@@ -24024,6 +24163,7 @@
       ".claude/skills/brand/scripts/inject-brand-context.cjs",
       ".claude/skills/brand/scripts/sync-brand-to-tokens.cjs",
       ".claude/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+      ".claude/skills/brand/scripts/tests/test_validate_asset.py",
       ".claude/skills/brand/scripts/validate-asset.cjs",
       ".claude/skills/brand/templates/brand-guidelines-starter.md",
       ".claude/skills/design-system/scripts/generate-tokens.cjs"
@@ -24104,10 +24244,13 @@
       ".claude/skills/design-system/scripts/search-slides.py",
       ".claude/skills/design-system/scripts/slide-token-validator.py",
       ".claude/skills/design-system/scripts/slide_search_core.py",
+      ".claude/skills/design-system/scripts/tests/test_generate_tokens.py",
       ".claude/skills/design-system/scripts/tests/test_html_token_validator.py",
+      ".claude/skills/design-system/scripts/tests/test_slide_search_domain.py",
       ".claude/skills/design-system/scripts/tests/test_utf8_io.py",
       ".claude/skills/design-system/scripts/tests/test_validate_tokens.py",
-      ".claude/skills/design-system/scripts/validate-tokens.cjs"
+      ".claude/skills/design-system/scripts/validate-tokens.cjs",
+      ".claude/skills/design-system/templates/design-tokens-starter.json"
     ]
   },
   {
@@ -24159,8 +24302,9 @@
     "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
     "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
     "relative_directory": ".claude/skills/ui-ux-pro-max",
-    "sha256": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c",
+    "sha256": "e395a1377174ffd6e2aa00a63e7e16df6afe6fcb32c2210bbac2b60117e4e0fd",
     "linked_local_files": [
+      ".claude/skills/ui-ux-pro-max/data/styles.csv",
       ".claude/skills/ui-ux-pro-max/references/pro-rules.md",
       ".claude/skills/ui-ux-pro-max/references/quick-reference.md",
       ".claude/skills/ui-ux-pro-max/scripts/core.py",
@@ -24207,6 +24351,7 @@
       "cli/assets/skills/brand/scripts/inject-brand-context.cjs",
       "cli/assets/skills/brand/scripts/sync-brand-to-tokens.cjs",
       "cli/assets/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+      "cli/assets/skills/brand/scripts/tests/test_validate_asset.py",
       "cli/assets/skills/brand/scripts/validate-asset.cjs",
       "cli/assets/skills/brand/templates/brand-guidelines-starter.md",
       "cli/assets/skills/design-system/scripts/generate-tokens.cjs"
@@ -24287,10 +24432,13 @@
       "cli/assets/skills/design-system/scripts/search-slides.py",
       "cli/assets/skills/design-system/scripts/slide-token-validator.py",
       "cli/assets/skills/design-system/scripts/slide_search_core.py",
+      "cli/assets/skills/design-system/scripts/tests/test_generate_tokens.py",
       "cli/assets/skills/design-system/scripts/tests/test_html_token_validator.py",
+      "cli/assets/skills/design-system/scripts/tests/test_slide_search_domain.py",
       "cli/assets/skills/design-system/scripts/tests/test_utf8_io.py",
       "cli/assets/skills/design-system/scripts/tests/test_validate_tokens.py",
-      "cli/assets/skills/design-system/scripts/validate-tokens.cjs"
+      "cli/assets/skills/design-system/scripts/validate-tokens.cjs",
+      "cli/assets/skills/design-system/templates/design-tokens-starter.json"
     ]
   },
   {
