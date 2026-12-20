@@ -1479,3 +1479,39 @@ Source commit matrix:
 - Exact duplicate groups stayed at 190. Repeated names rose from 356 to 358 with `ponytail-task-to-pr` and `security-audit`. The initial comparison helper treated the generated timestamp as a group. Comparing the two group arrays and recomputing them independently confirmed the counts.
 - Linked Markdown guides named two example directories that the parser skipped. A regression reproduced the omission. The fix follows inline example directories inside the skill package. Both syncs fetched identical commits, and the repair added exactly four Cloudflare YAML examples with no other snapshot changes.
 - All 57 tests passed. Verified 6,130 snapshot files against Git blobs and modes, 11 licenses, 5,804 text hashes, 9,687 linked references, 2,156 Python import edges, registered companion trees, catalogs, README and duplicates. All 53 HumanLayer rpi files match upstream. No archived code ran.
+
+## 2026-12-20 20:08:44Z
+
+- Action: Weekly automation refresh
+- Sources synced: 22
+- Skills indexed: 1546
+- Exact duplicate groups: 219
+- Repeated skill names: 360
+- Synced `addyosmani__agent-skills` at commit `6d9652ef3c1d` with 26 skills and 62 files.
+- Synced `multica-ai__andrej-karpathy-skills` at commit `2c606141936f` with 1 skills and 1 files.
+- Synced `Imbad0202__academic-research-skills` at commit `8a70cb5a6e0a` with 5 skills and 1150 files.
+- Synced `mattpocock__skills` at commit `6634aff3416b` with 39 skills and 75 files.
+- Synced `juliusbrussee__caveman` at commit `c5fea1e0b4f1` with 28 skills and 42 files.
+- Synced `obra__Superpowers` at commit `522986dabe61` with 15 skills and 81 files.
+- Synced `cursor__plugins` at commit `6e5454d31229` with 186 skills and 472 files.
+- Synced `affaan-m__ECC` at commit `58749dcbb288` with 1143 skills and 1580 files.
+- Synced `mvanhorn__last30days-skill` at commit `827d1080b3df` with 1 skills and 209 files.
+- Synced `DietrichGebert__ponytail` at commit `c01848810e99` with 14 skills and 14 files.
+- Synced `petergyang__no-ai-slop` at commit `000650b15698` with 1 skills and 2 files.
+- Synced `ayghri__i-have-adhd` at commit `658a9d0ff51e` with 2 skills and 2 files.
+- Synced `Leonxlnx__taste-skill` at commit `bada7b70eb0c` with 17 skills and 3529 files.
+- Synced `ChewingGlass__9a380da5d5a69a540b56d6449556ac5b` at commit `daad13e34461` with 1 skills and 1 files.
+- Synced `emilkowalski__skills` at commit `82d613b20ae1` with 23 skills and 33 files.
+- Synced `humanlayer__skills` at commit `4d69d20f6e9b` with 7 skills and 83 files.
+- Synced `janestreet__agent_skills` at commit `45a7e47ad18b` with 1 skills and 1 files.
+- Synced `googlechrome__modern-web-guidance` at commit `f86bda736bdb` with 2 skills and 242 files.
+- Synced `cloudflare__security-audit-skill` at commit `ff8913ca9000` with 2 skills and 67 files.
+- Synced `nextlevelbuilder__ui-ux-pro-max-skill` at commit `2d52958f3e7f` with 13 skills and 410 files.
+- Synced `Graphify-Labs__graphify` at commit `05849b4d4fca` with 17 skills and 137 files.
+- Synced `shadcn__improve` at commit `cac56e1ebd3c` with 1 skills and 4 files.
+
+- Both refreshes fetched all 22 sources at identical commits. Thirteen advanced since the previous refresh. Addy Osmani, Academic Research Skills, Cursor, last30days, Cloudflare and UI UX Pro Max updated existing skills. Chrome added two guides. Ponytail and Graphify advanced without changing retained files.
+- Added 72 entries covering 19 new names. ECC added 49 Devin copies, three Korean Swift entries and two metric-reconciliation entries. Taste added copywriting and 15 design subskills. Emil Kowalski added ui-research and Matt Pocock added ea. Matt removed chief-of-staff and setup-pre-commit. In total, 63 existing entries changed. The two removed skills and 62 removed Taste assets were absent upstream.
+- Exact duplicate groups rose from 190 to 219. Twenty groups gained members, seven kept their members with new hashes, and the mcp-server-patterns pair now matches Pi with Devin. Repeated names rose from 358 to 360 with ecc-conventions and metric-reconciliation.
+- The initial snapshot missed package-relative tools, literal JavaScript example directories, named Markdown modules and Lua installers with Fusion presets. Four failing regressions reproduced the omissions. Added those tests and a boundary test, then repaired the resolver. At identical upstream commits the rebuild added 63 Taste and 40 ECC files, changed no existing snapshot bytes or modes and removed no files.
+- All 62 tests passed. Verified 8,197 snapshot files and 11 licenses against Git blobs and modes, including an independent comparison of all 53 HumanLayer rpi files. Checked 7,244 text hashes, 11,786 linked references, 2,301 Python import edges, registered companion directories, duplicate groups, catalogs and README. No archived code ran.

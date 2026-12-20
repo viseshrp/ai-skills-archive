@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:12:49.986601+00:00",
+  "generated_at": "2026-12-20T20:08:44.676416+00:00",
   "exact_skill_duplicates": [
     {
       "sha256": "00a0d01e234f213d343f0040bbebd56e042978768ce5bb7117776a75bd9547e8",
@@ -72,6 +72,20 @@
       ]
     },
     {
+      "sha256": "03bd2ef6e08191cd336e9b8e7a55c29040e7a3225defdaeab1b51d983565661f",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/crosspost/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/crosspost/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "05030a7a083c337676f793881b4e93cd218e8f1dd676529f56e6ac1d3efb8d1f",
       "count": 2,
       "locations": [
@@ -82,6 +96,20 @@
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/principle-never-block-on-the-human/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "061ec2d4ebaa95114415ac6c28ed4a14521fc0de944cb5862bc3d3e438978805",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/rails-security/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/rails-security/SKILL.md"
         }
       ]
     },
@@ -101,11 +129,15 @@
     },
     {
       "sha256": "0cdbfe3c822ff50d21df8cd0e20c72407a6f5658089edc0e96e79a03927cb956",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/agent-introspection-debugging/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/agent-introspection-debugging/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -124,6 +156,20 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/agent-security-hardening/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "0ee9356f9305eb8ceec671753700a0a7a438c76dca9983ed87c66be0b5681b64",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/plan-canvas/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/plan-canvas/SKILL.md"
         }
       ]
     },
@@ -282,6 +328,24 @@
       ]
     },
     {
+      "sha256": "17ad3a105a38c18ecfb44b576764ee893a44aa0dd9cd74c99d8afe5e46754733",
+      "count": 3,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/e2e-testing/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/e2e-testing/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/e2e-testing/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "1969e4cb6cd13cdafff5f84353047d6e55cebc24e1a595ec48e6e2c666f3d8b1",
       "count": 2,
       "locations": [
@@ -320,6 +384,20 @@
         {
           "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "path": "cli/assets/skills/brand/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "1c3be090bffc100e31d185196cff0eb7075a877523cf41c19d781baca65b219f",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/strategic-compact/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/strategic-compact/SKILL.md"
         }
       ]
     },
@@ -476,12 +554,30 @@
       ]
     },
     {
-      "sha256": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4",
+      "sha256": "246242187c2da04369c23d782ba0970bcb9b9fb74acb421161649e4c572d4b54",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/skill-host-compat/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/skill-host-compat/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4",
+      "count": 3,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/mle-workflow/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/mle-workflow/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -491,11 +587,15 @@
     },
     {
       "sha256": "250e464413a13c0eb93cc73447b423df1f9aa8e4f80e5e68c41f895b2c33e352",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/api-design/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/api-design/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -518,6 +618,20 @@
       ]
     },
     {
+      "sha256": "270926ac55c5419e315870769e41b30e1b4e057d557d3cc40eda78c58a409b05",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/kubernetes-patterns/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/kubernetes-patterns/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
       "count": 2,
       "locations": [
@@ -528,6 +642,20 @@
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/statechart/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "28443bdd7d6a8629cd5a7efa9007eebedf0aeda34a6e086737a82ee8b19a7adc",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/react-performance/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/react-performance/SKILL.md"
         }
       ]
     },
@@ -602,26 +730,30 @@
       ]
     },
     {
-      "sha256": "32cadd702f7430e87a626c1e9f4044b11b288ed41588c625f0c3e2a73fea15ce",
+      "sha256": "316894ef4f7751ddb9defa6a9c71171e21489f4836047c1500e8102500cf6e9d",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/tdd-workflow/SKILL.md"
+          "path": "plugins/devin/skills/competitive-report-structure/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/tdd-workflow/SKILL.md"
+          "path": "skills/competitive-report-structure/SKILL.md"
         }
       ]
     },
     {
       "sha256": "336034322d2022f47b097e55b5448cbc1e204c11f964910fa6fb3baeab06a474",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/nextjs-turbopack/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/nextjs-turbopack/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -654,6 +786,20 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/compose-multiplatform-patterns/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/eval-harness/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/eval-harness/SKILL.md"
         }
       ]
     },
@@ -724,6 +870,24 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/contract-first/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "3fce3cbbb8d4568532a7cc9d62178674558b142ca0a6346e99deab334490f4da",
+      "count": 3,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/tdd-workflow/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/tdd-workflow/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/tdd-workflow/SKILL.md"
         }
       ]
     },
@@ -812,22 +976,22 @@
       ]
     },
     {
-      "sha256": "44c8a160b0afc449a0c190411200c4b9cdb4c553c612e84a6a8913ce804782e9",
+      "sha256": "43daffccd7cb44bd781b2ca9755e81ca589ef4eb333c69200763bdd465a01d06",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/rails-security/SKILL.md"
+          "path": ".agents/skills/ecc-conventions/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/rails-security/SKILL.md"
+          "path": "plugins/devin/skills/ecc-conventions/SKILL.md"
         }
       ]
     },
     {
       "sha256": "46f1a9fb999db9dfb8eb952b495b1a83723afaadb0ee8e43b98f813bc5ba5ab0",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -836,6 +1000,10 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/docs-governance/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/docs-governance/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -868,6 +1036,48 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/ml-adoption-playbook/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/article-writing/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/article-writing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "4ab8c9ef5a511e8a0de9ed375b9edbbfa74f23a0881519d2aceea67e7252b197",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/video-editing/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/video-editing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "4d036ef0b6961a1ac9d51f61e4a471c8d2000130a6e57ad0a2a1a29bf90858a5",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/git-workflow/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/git-workflow/SKILL.md"
         }
       ]
     },
@@ -970,6 +1180,20 @@
       ]
     },
     {
+      "sha256": "57c7f8440b7bd4c91c0d325640b5c6fb7a3dc7fc05595946c7bc705761a987a7",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/brand-voice/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/brand-voice/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "57fa683e356b6f5612bc6d7dc101ae39c126e6edf9a48f4ec53afea3e80d7e5d",
       "count": 2,
       "locations": [
@@ -994,6 +1218,20 @@
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "5847fc20cf0fd0d00c0c2dbacca03472c5a43af429978cf874dd41ecc144dc53",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/agent-sort/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/agent-sort/SKILL.md"
         }
       ]
     },
@@ -1040,20 +1278,6 @@
       ]
     },
     {
-      "sha256": "58fe0f172e73c3f870cb2e65b9dc171316643808e95e8c1a2b6ea59fc3291760",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/security-review/SKILL.md"
-        },
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "skills/security-review/SKILL.md"
-        }
-      ]
-    },
-    {
       "sha256": "59e98c2c2871627ee42984a1509da0d2c3e92d80b10b04d4f93338e5e0c9b0d6",
       "count": 2,
       "locations": [
@@ -1069,7 +1293,7 @@
     },
     {
       "sha256": "5c3db104f8e4aec868d010fa9354ec64b4c138557a59d13d7355fc9eacdcc846",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -1078,6 +1302,10 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/module-regression/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/module-regression/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -1352,16 +1580,16 @@
       ]
     },
     {
-      "sha256": "7094ab94802d7e839dc33c6ea230020327260518b1b1ce62b42d56d051c1d7c5",
+      "sha256": "723ffbe93063a8927a07a9d2c6d5743045ffb15d292f90472dee89582ed7714f",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/git-workflow/SKILL.md"
+          "path": "plugins/devin/skills/fal-ai-media/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/git-workflow/SKILL.md"
+          "path": "skills/fal-ai-media/SKILL.md"
         }
       ]
     },
@@ -1381,7 +1609,7 @@
     },
     {
       "sha256": "741138330940e2c9d3cc7bec9e671787f24a361ff89be44e09a56abc8e10dcfa",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -1390,6 +1618,10 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/test-collaboration/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/test-collaboration/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -1408,6 +1640,20 @@
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/principle-build-the-lever/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/mcp-dependency-review/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/mcp-dependency-review/SKILL.md"
         }
       ]
     },
@@ -1454,6 +1700,20 @@
       ]
     },
     {
+      "sha256": "7e66ef7b130bd58c591dc561088f59dff1c698c1daae26d370959d22913fe92d",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/frontend-slides/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/frontend-slides/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "7f41406abaf10185d9a784e894108ded771a0177b1051e0b2c65d14f226bd581",
       "count": 2,
       "locations": [
@@ -1496,16 +1756,16 @@
       ]
     },
     {
-      "sha256": "826b574c2dfc0421143e65a2808e753f2341677be7c925e4bf0ee4d3a0c3c301",
+      "sha256": "81ad2b5b4acbe02259f4b6cbfd9111d81d5cfe51025051b6048959c45f6516c1",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/typescript-patterns/SKILL.md"
+          "path": "plugins/devin/skills/documentation-lookup/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/typescript-patterns/SKILL.md"
+          "path": "skills/documentation-lookup/SKILL.md"
         }
       ]
     },
@@ -1520,6 +1780,20 @@
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/principle-attack-the-premise/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "858c52297c206a40b4f94e8049df9e6057d67b5e57b6c8cc1f4d15c5ab5abc8b",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/ui-canvas/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/ui-canvas/SKILL.md"
         }
       ]
     },
@@ -1664,6 +1938,34 @@
       ]
     },
     {
+      "sha256": "918bc38158432f28e2d2469dc4c5512621628a312fdebe677dc6734743f68cec",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/metric-reconciliation/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/metric-reconciliation/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "921836c6a10e65516654974815ec5acd358ce093e8043932781ba43bdd0a64a5",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/dmux-workflows/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/dmux-workflows/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
       "count": 2,
       "locations": [
@@ -1674,6 +1976,20 @@
         {
           "source_repo": "cursor/plugins",
           "path": "pstack/skills/principle-model-the-domain/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "997937ac9dc11779c6bb6c16833630836a22f1b2f115482982f6350474fa8ff1",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/x-api/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/x-api/SKILL.md"
         }
       ]
     },
@@ -1693,11 +2009,15 @@
     },
     {
       "sha256": "9b983d0297a983110fdfda8dce55d19b750ca3e53ef155d75a3eff740d3874b8",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/backend-patterns/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/backend-patterns/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -1735,7 +2055,7 @@
     },
     {
       "sha256": "9cf89d924847c5241d53f858181612ee76e1e5c2d4ad16afda03d3f4c8080e98",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -1744,6 +2064,10 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/module-governance/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/module-governance/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -1766,16 +2090,16 @@
       ]
     },
     {
-      "sha256": "9ee288d426660b0c785f534a003a4960fb4d8083a21302d8a4fd9b035b2edbb1",
+      "sha256": "9d868bf06258b7228dc9cd91fe8d0e5b3e2edfd0da5caba6366a188fc830826e",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/verification-loop/SKILL.md"
+          "path": "plugins/devin/skills/competitive-platform-analysis/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/verification-loop/SKILL.md"
+          "path": "skills/competitive-platform-analysis/SKILL.md"
         }
       ]
     },
@@ -1794,12 +2118,44 @@
       ]
     },
     {
-      "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740",
+      "sha256": "a00a41612e821fd056dda02504b300524e7b8d14ed4898e9cd7123c21ae17ed1",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "path": ".claude/skills/design/SKILL.md"
+        },
+        {
+          "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/design/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "a1ccc0ecfe30ae53db26a73159a80ecad8c63a6a96c461a297789d889bf9ad2c",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/content-engine/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/content-engine/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740",
+      "count": 3,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/frontend-patterns/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/frontend-patterns/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -1892,20 +2248,6 @@
       ]
     },
     {
-      "sha256": "ac76e8694d4f802a7bccc3c07a73ac68ace6d82a65ea10f10d8b7384dda61a8f",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/react-performance/SKILL.md"
-        },
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "skills/react-performance/SKILL.md"
-        }
-      ]
-    },
-    {
       "sha256": "ae77c0c905720f86a83edbe95659e893904b2f68f1a0972d429ba344eb89618f",
       "count": 2,
       "locations": [
@@ -1962,20 +2304,6 @@
       ]
     },
     {
-      "sha256": "b0e00e7e17cb259101139900816c5528aed18dd10bcf5f9cb42cfc35baf8a755",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/e2e-testing/SKILL.md"
-        },
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "skills/e2e-testing/SKILL.md"
-        }
-      ]
-    },
-    {
       "sha256": "b179eaae200cffb54eaa5ce7f2a0f21eaca081e76373248ed1f0e666b7def0bd",
       "count": 2,
       "locations": [
@@ -1991,7 +2319,7 @@
     },
     {
       "sha256": "b48edce72b47828fed94d7836237566e1b46f464050a799728b0cb7e41f11267",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -2003,13 +2331,17 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/context-and-decisions/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/context-and-decisions/SKILL.md"
         }
       ]
     },
     {
       "sha256": "b605804d0a63308851099d9ba88df53685397b39c52278b021131651315d84a3",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -2021,21 +2353,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/ecc-contribution-review/SKILL.md"
-        }
-      ]
-    },
-    {
-      "sha256": "b8245dbbe3e9cf690c1f13e830feae700c5ff4fee207cfb190d1de14bc47cdd3",
-      "count": 2,
-      "locations": [
-        {
-          "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/kubernetes-patterns/SKILL.md"
+          "path": "plugins/devin/skills/ecc-contribution-review/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/kubernetes-patterns/SKILL.md"
+          "path": "skills/ecc-contribution-review/SKILL.md"
         }
       ]
     },
@@ -2055,7 +2377,7 @@
     },
     {
       "sha256": "b8d8a11417af8b84e93983a8eb682e3b9a16d04f926778eb635c96e90019bf18",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -2067,21 +2389,29 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/change-impact/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/change-impact/SKILL.md"
         }
       ]
     },
     {
-      "sha256": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
-      "count": 2,
+      "sha256": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903",
+      "count": 3,
       "locations": [
         {
-          "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "path": ".claude/skills/design/SKILL.md"
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/security-review/SKILL.md"
         },
         {
-          "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "path": "cli/assets/skills/design/SKILL.md"
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/security-review/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/security-review/SKILL.md"
         }
       ]
     },
@@ -2110,6 +2440,20 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/jpa-patterns/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "bfeb076e7702db8dbf750de910b36c916e2c5a656a5705d82d27bb31eb187b0c",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/mcp-server-patterns/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/mcp-server-patterns/SKILL.md"
         }
       ]
     },
@@ -2157,7 +2501,7 @@
     },
     {
       "sha256": "c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -2165,7 +2509,25 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/product-capability/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/product-capability/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "c42e96155783a44a50f13ab63e9d7f33c9d03b7a1f30777ef434401469c1630a",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/unified-memory/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/unified-memory/SKILL.md"
         }
       ]
     },
@@ -2212,16 +2574,16 @@
       ]
     },
     {
-      "sha256": "c9449f169a3b920fd01875e3b2b2712c743c5fe8f469d2eabfe78886c590d04a",
+      "sha256": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/springboot-verification/SKILL.md"
+          "path": "plugins/devin/skills/deep-research/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/springboot-verification/SKILL.md"
+          "path": "skills/deep-research/SKILL.md"
         }
       ]
     },
@@ -2282,6 +2644,38 @@
       ]
     },
     {
+      "sha256": "cf417253fe0768476c8a8b6c984ca833932cbe67ed120a0e96890e89bd98d1eb",
+      "count": 3,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/verification-loop/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/verification-loop/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/verification-loop/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "d1b427b5cef96634b1a7b72827e326e18fee059baf8939d0e9644afa7fbb520b",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/springboot-verification/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/springboot-verification/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "d8258362442794d46996194b3177ca80ef407ba74114a0b48604cfea9870b6e7",
       "count": 2,
       "locations": [
@@ -2334,6 +2728,20 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/frontend-a11y/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "e2c8d64412e2af9a2def3144b3d1e32f0fd69c724f2d17615fcf5a9bfa5f01cc",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/investor-materials/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/investor-materials/SKILL.md"
         }
       ]
     },
@@ -2422,6 +2830,20 @@
       ]
     },
     {
+      "sha256": "e5d4918dcbc62eb25d42829b56683ae6befe3a623f7ce6ed66bef37ce1a57c65",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/investor-outreach/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/investor-outreach/SKILL.md"
+        }
+      ]
+    },
+    {
       "sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
       "count": 2,
       "locations": [
@@ -2436,12 +2858,44 @@
       ]
     },
     {
-      "sha256": "e80544c3d1eac5b14f22022146bd91a6b0ecc30e099cf5181894853aeb81dee1",
+      "sha256": "e6b9999ef722a42e0a01cd663072608609f69acc6bfd558fa3d4a14fcc3650b9",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/brand-discovery/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/brand-discovery/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "e7c607d2d24bafe10411b559e841a0f88462238bbbebee0c621fdcf6d305ef22",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/typescript-patterns/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/typescript-patterns/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "e80544c3d1eac5b14f22022146bd91a6b0ecc30e099cf5181894853aeb81dee1",
+      "count": 3,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/coding-standards/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/coding-standards/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -2478,16 +2932,16 @@
       ]
     },
     {
-      "sha256": "eacb07c953e0440c758e3ee7d92984d2c9128e3444005ea7ad5da7bc0201d43d",
+      "sha256": "ebc8e7ab299a6649f575e218f0c25f4d869017b8ad4b5f7725cedceaf82700e5",
       "count": 2,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
-          "path": "pi/core/skills/mcp-server-patterns/SKILL.md"
+          "path": "plugins/devin/skills/exa-search/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
-          "path": "skills/mcp-server-patterns/SKILL.md"
+          "path": "skills/exa-search/SKILL.md"
         }
       ]
     },
@@ -2558,6 +3012,34 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/codebase-onboarding/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "f24585262b9c3e106dc27d45f75c4b965501680a16ff6dc5a9995a53322549df",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/benchmark-methodology/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/benchmark-methodology/SKILL.md"
+        }
+      ]
+    },
+    {
+      "sha256": "f27f30f5b2eccca123e6f2bd7fb193294b2f9da56f867eadf0c4b00babc6dd8c",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/market-research/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/market-research/SKILL.md"
         }
       ]
     },
@@ -2647,11 +3129,15 @@
     },
     {
       "sha256": "fc0ff230f098d3537c5a6c6fa0466a4d3cc20c3a903cee40c774713fb52aa61f",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/bun-runtime/SKILL.md"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/bun-runtime/SKILL.md"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -2804,7 +3290,7 @@
     },
     {
       "skill_name": "agent-introspection-debugging",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -2824,6 +3310,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/agent-introspection-debugging/SKILL.md",
+          "sha256": "0cdbfe3c822ff50d21df8cd0e20c72407a6f5658089edc0e96e79a03927cb956"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/agent-introspection-debugging/SKILL.md",
           "sha256": "0cdbfe3c822ff50d21df8cd0e20c72407a6f5658089edc0e96e79a03927cb956"
         },
         {
@@ -2888,7 +3379,7 @@
     },
     {
       "skill_name": "agent-sort",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -2904,6 +3395,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/agent-sort/SKILL.md",
           "sha256": "ca0eb9ad041999fcf74634935c4344611b72596dc182d85a4f4d387405aa586b"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/agent-sort/SKILL.md",
+          "sha256": "5847fc20cf0fd0d00c0c2dbacca03472c5a43af429978cf874dd41ecc144dc53"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -3081,7 +3577,7 @@
     },
     {
       "skill_name": "api-design",
-      "count": 8,
+      "count": 9,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3116,6 +3612,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/api-design/SKILL.md",
+          "sha256": "250e464413a13c0eb93cc73447b423df1f9aa8e4f80e5e68c41f895b2c33e352"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/api-design/SKILL.md",
           "sha256": "250e464413a13c0eb93cc73447b423df1f9aa8e4f80e5e68c41f895b2c33e352"
         },
         {
@@ -3185,7 +3686,7 @@
     },
     {
       "skill_name": "article-writing",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3206,6 +3707,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/article-writing/SKILL.md",
           "sha256": "a06b98e18501b50cdf5d261f4c1801458e24c87e0cd11fb12cabc67bad742675"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/article-writing/SKILL.md",
+          "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -3300,7 +3806,7 @@
     },
     {
       "skill_name": "backend-patterns",
-      "count": 10,
+      "count": 11,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3345,6 +3851,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/backend-patterns/SKILL.md",
+          "sha256": "9b983d0297a983110fdfda8dce55d19b750ca3e53ef155d75a3eff740d3874b8"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/backend-patterns/SKILL.md",
           "sha256": "9b983d0297a983110fdfda8dce55d19b750ca3e53ef155d75a3eff740d3874b8"
         },
         {
@@ -3414,12 +3925,17 @@
     },
     {
       "skill_name": "benchmark-methodology",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/benchmark-methodology/SKILL.md",
           "sha256": "f2cba14bb87ff43f80c2eaec6311eee7ead4d8b89949864442362eb368acbbac"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/benchmark-methodology/SKILL.md",
+          "sha256": "f24585262b9c3e106dc27d45f75c4b965501680a16ff6dc5a9995a53322549df"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -3520,12 +4036,17 @@
     },
     {
       "skill_name": "brand-discovery",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/brand-discovery/SKILL.md",
           "sha256": "83c94b91d54d8bf1dcebccefce0d86f0dacf19372c65d2b25a03a9d102d1e86d"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/brand-discovery/SKILL.md",
+          "sha256": "e6b9999ef722a42e0a01cd663072608609f69acc6bfd558fa3d4a14fcc3650b9"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -3536,7 +4057,7 @@
     },
     {
       "skill_name": "brand-voice",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3552,6 +4073,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/brand-voice/SKILL.md",
           "sha256": "f1afd0d435aa14984b608d89a1debaa903be03adc2e8184ad5edb9b358661420"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/brand-voice/SKILL.md",
+          "sha256": "57c7f8440b7bd4c91c0d325640b5c6fb7a3dc7fc05595946c7bc705761a987a7"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -3599,7 +4125,7 @@
     },
     {
       "skill_name": "bun-runtime",
-      "count": 6,
+      "count": 7,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3624,6 +4150,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/bun-runtime/SKILL.md",
+          "sha256": "fc0ff230f098d3537c5a6c6fa0466a4d3cc20c3a903cee40c774713fb52aa61f"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/bun-runtime/SKILL.md",
           "sha256": "fc0ff230f098d3537c5a6c6fa0466a4d3cc20c3a903cee40c774713fb52aa61f"
         },
         {
@@ -3741,7 +4272,7 @@
     },
     {
       "skill_name": "change-impact",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3751,6 +4282,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/change-impact/SKILL.md",
+          "sha256": "b8d8a11417af8b84e93983a8eb682e3b9a16d04f926778eb635c96e90019bf18"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/change-impact/SKILL.md",
           "sha256": "b8d8a11417af8b84e93983a8eb682e3b9a16d04f926778eb635c96e90019bf18"
         },
         {
@@ -3913,7 +4449,7 @@
     },
     {
       "skill_name": "coding-standards",
-      "count": 10,
+      "count": 11,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -3962,6 +4498,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/coding-standards/SKILL.md",
+          "sha256": "e80544c3d1eac5b14f22022146bd91a6b0ecc30e099cf5181894853aeb81dee1"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/coding-standards/SKILL.md",
           "sha256": "e80544c3d1eac5b14f22022146bd91a6b0ecc30e099cf5181894853aeb81dee1"
         }
@@ -3969,12 +4510,17 @@
     },
     {
       "skill_name": "competitive-platform-analysis",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/competitive-platform-analysis/SKILL.md",
           "sha256": "c0487e265a1a78a18891c8f95afc68b4f77a7cee56b0e7d5eedbd66cf9c874ff"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/competitive-platform-analysis/SKILL.md",
+          "sha256": "9d868bf06258b7228dc9cd91fe8d0e5b3e2edfd0da5caba6366a188fc830826e"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -3985,12 +4531,17 @@
     },
     {
       "skill_name": "competitive-report-structure",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/competitive-report-structure/SKILL.md",
           "sha256": "a983e68bd3eaaaead38aa4cd047b2ac5b2553fe16e873da9fb5573cc8bc5b8bd"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/competitive-report-structure/SKILL.md",
+          "sha256": "316894ef4f7751ddb9defa6a9c71171e21489f4836047c1500e8102500cf6e9d"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -4069,7 +4620,7 @@
     },
     {
       "skill_name": "content-engine",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -4090,6 +4641,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/content-engine/SKILL.md",
           "sha256": "c05ae681bfb5b467f4c7a6a9893d010164f46b64510475ea476da20ddda8043b"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/content-engine/SKILL.md",
+          "sha256": "a1ccc0ecfe30ae53db26a73159a80ecad8c63a6a96c461a297789d889bf9ad2c"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -4131,7 +4687,7 @@
     },
     {
       "skill_name": "context-and-decisions",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -4141,6 +4697,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/context-and-decisions/SKILL.md",
+          "sha256": "b48edce72b47828fed94d7836237566e1b46f464050a799728b0cb7e41f11267"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/context-and-decisions/SKILL.md",
           "sha256": "b48edce72b47828fed94d7836237566e1b46f464050a799728b0cb7e41f11267"
         },
         {
@@ -4270,7 +4831,7 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/continuous-learning-v2/SKILL.md",
-          "sha256": "b4d5f321543ba70952a9044863e2163bd6d905bbe4226cced3b3698a473faa39"
+          "sha256": "c5492cc51a42d231e2843b55851104868a2221a659db108530b228eed0c03af3"
         }
       ]
     },
@@ -4481,7 +5042,7 @@
     },
     {
       "skill_name": "crosspost",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -4497,6 +5058,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/crosspost/SKILL.md",
           "sha256": "6641022b1a50e37d568a9f6dd3f7b79ee9897e1347a0c7b594bdc7065de53c9c"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/crosspost/SKILL.md",
+          "sha256": "03bd2ef6e08191cd336e9b8e7a55c29040e7a3225defdaeab1b51d983565661f"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -4705,7 +5271,7 @@
     },
     {
       "skill_name": "deep-research",
-      "count": 6,
+      "count": 7,
       "locations": [
         {
           "source_repo": "Imbad0202/academic-research-skills",
@@ -4731,6 +5297,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/deep-research/SKILL.md",
           "sha256": "9ec6d738c16021dfd53d1d160b895da578bdde4ab62bb0d70c605f9f71d2f151"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/deep-research/SKILL.md",
+          "sha256": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -4808,12 +5379,12 @@
         {
           "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "path": ".claude/skills/design/SKILL.md",
-          "sha256": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080"
+          "sha256": "a00a41612e821fd056dda02504b300524e7b8d14ed4898e9cd7123c21ae17ed1"
         },
         {
           "source_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "path": "cli/assets/skills/design/SKILL.md",
-          "sha256": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080"
+          "sha256": "a00a41612e821fd056dda02504b300524e7b8d14ed4898e9cd7123c21ae17ed1"
         }
       ]
     },
@@ -5037,7 +5608,7 @@
     },
     {
       "skill_name": "dmux-workflows",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5053,6 +5624,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/dmux-workflows/SKILL.md",
           "sha256": "bcbfd73f195ca68065ef5456d621513ca540dda8944d8c5d18474923f175193a"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/dmux-workflows/SKILL.md",
+          "sha256": "921836c6a10e65516654974815ec5acd358ce093e8043932781ba43bdd0a64a5"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -5104,7 +5680,7 @@
     },
     {
       "skill_name": "docs-governance",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5118,6 +5694,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/docs-governance/SKILL.md",
+          "sha256": "46f1a9fb999db9dfb8eb952b495b1a83723afaadb0ee8e43b98f813bc5ba5ab0"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/docs-governance/SKILL.md",
           "sha256": "46f1a9fb999db9dfb8eb952b495b1a83723afaadb0ee8e43b98f813bc5ba5ab0"
         }
@@ -5125,7 +5706,7 @@
     },
     {
       "skill_name": "documentation-lookup",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5146,6 +5727,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/documentation-lookup/SKILL.md",
           "sha256": "e07ad1a86197716f5665362a971680759ced580e8b0752444cec80a479922bcb"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/documentation-lookup/SKILL.md",
+          "sha256": "81ad2b5b4acbe02259f4b6cbfd9111d81d5cfe51025051b6048959c45f6516c1"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -5182,17 +5768,17 @@
     },
     {
       "skill_name": "e2e-testing",
-      "count": 8,
+      "count": 9,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/e2e-testing/SKILL.md",
-          "sha256": "8cfa22c35e5370c1f85400921d27e259cc99ba67a890625412bf2fc650a1d038"
+          "sha256": "76f5296acc616a3826beb9aed51ecab53a3f8dc2f80171de91da2694b9855650"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": ".kiro/skills/e2e-testing/SKILL.md",
-          "sha256": "7b177f8bf4a0981bcada3456d327ac09ceaab97997efc0040b7104e4a3798947"
+          "sha256": "ccac871138bec1efc45bcf64bf0145ab58d25b3e03d774679e24fe87ad7a65a6"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -5217,18 +5803,23 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/e2e-testing/SKILL.md",
-          "sha256": "b0e00e7e17cb259101139900816c5528aed18dd10bcf5f9cb42cfc35baf8a755"
+          "sha256": "17ad3a105a38c18ecfb44b576764ee893a44aa0dd9cd74c99d8afe5e46754733"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/e2e-testing/SKILL.md",
+          "sha256": "17ad3a105a38c18ecfb44b576764ee893a44aa0dd9cd74c99d8afe5e46754733"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/e2e-testing/SKILL.md",
-          "sha256": "b0e00e7e17cb259101139900816c5528aed18dd10bcf5f9cb42cfc35baf8a755"
+          "sha256": "17ad3a105a38c18ecfb44b576764ee893a44aa0dd9cd74c99d8afe5e46754733"
         }
       ]
     },
     {
       "skill_name": "ecc-contribution-review",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5242,8 +5833,29 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/ecc-contribution-review/SKILL.md",
+          "sha256": "b605804d0a63308851099d9ba88df53685397b39c52278b021131651315d84a3"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/ecc-contribution-review/SKILL.md",
           "sha256": "b605804d0a63308851099d9ba88df53685397b39c52278b021131651315d84a3"
+        }
+      ]
+    },
+    {
+      "skill_name": "ecc-conventions",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": ".agents/skills/ecc-conventions/SKILL.md",
+          "sha256": "43daffccd7cb44bd781b2ca9755e81ca589ef4eb333c69200763bdd465a01d06"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/ecc-conventions/SKILL.md",
+          "sha256": "43daffccd7cb44bd781b2ca9755e81ca589ef4eb333c69200763bdd465a01d06"
         }
       ]
     },
@@ -5375,12 +5987,12 @@
     },
     {
       "skill_name": "eval-harness",
-      "count": 8,
+      "count": 9,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/eval-harness/SKILL.md",
-          "sha256": "49a5a10975860bb2d7e3c4e260ff19b6580e43f5fbc7770b32dece02dde48e49"
+          "sha256": "bf6a6e63e79f4de3c4b5c5c9e02b83bbe6dbc703cdefafa135ea2170625ac215"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -5414,6 +6026,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/eval-harness/SKILL.md",
+          "sha256": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/eval-harness/SKILL.md",
           "sha256": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07"
         }
@@ -5442,7 +6059,7 @@
     },
     {
       "skill_name": "exa-search",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5461,6 +6078,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/exa-search/SKILL.md",
+          "sha256": "ebc8e7ab299a6649f575e218f0c25f4d869017b8ad4b5f7725cedceaf82700e5"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/exa-search/SKILL.md",
           "sha256": "ebc8e7ab299a6649f575e218f0c25f4d869017b8ad4b5f7725cedceaf82700e5"
         }
@@ -5468,7 +6090,7 @@
     },
     {
       "skill_name": "fal-ai-media",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5484,6 +6106,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/fal-ai-media/SKILL.md",
           "sha256": "2ce85237ab2988974c15feac026deebd8da0635a839ca2a39070cd5342dc1812"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/fal-ai-media/SKILL.md",
+          "sha256": "723ffbe93063a8927a07a9d2c6d5743045ffb15d292f90472dee89582ed7714f"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -5657,7 +6284,7 @@
     },
     {
       "skill_name": "frontend-patterns",
-      "count": 10,
+      "count": 11,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5706,6 +6333,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/frontend-patterns/SKILL.md",
+          "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/frontend-patterns/SKILL.md",
           "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740"
         }
@@ -5713,7 +6345,7 @@
     },
     {
       "skill_name": "frontend-slides",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -5734,6 +6366,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/frontend-slides/SKILL.md",
           "sha256": "dbaf7ca6ac13196928978e5c23edbf91e9440a56a7299daf72a0a00950580fc7"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/frontend-slides/SKILL.md",
+          "sha256": "7e66ef7b130bd58c591dc561088f59dff1c698c1daae26d370959d22913fe92d"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -5801,7 +6438,7 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/gateguard/SKILL.md",
-          "sha256": "de155882076fb4c04e83d76140d30b8efb3f25240d8b3363f03a5074c0748bd2"
+          "sha256": "7b7266fe303950a77a5a7e44b6b67ca7f47692a7c261cf15fd93223a5fc69ada"
         }
       ]
     },
@@ -5822,12 +6459,12 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/git-workflow/SKILL.md",
-          "sha256": "7094ab94802d7e839dc33c6ea230020327260518b1b1ce62b42d56d051c1d7c5"
+          "sha256": "4d036ef0b6961a1ac9d51f61e4a471c8d2000130a6e57ad0a2a1a29bf90858a5"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/git-workflow/SKILL.md",
-          "sha256": "7094ab94802d7e839dc33c6ea230020327260518b1b1ce62b42d56d051c1d7c5"
+          "sha256": "4d036ef0b6961a1ac9d51f61e4a471c8d2000130a6e57ad0a2a1a29bf90858a5"
         }
       ]
     },
@@ -6470,7 +7107,7 @@
     },
     {
       "skill_name": "investor-materials",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -6494,6 +7131,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/investor-materials/SKILL.md",
+          "sha256": "e2c8d64412e2af9a2def3144b3d1e32f0fd69c724f2d17615fcf5a9bfa5f01cc"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/investor-materials/SKILL.md",
           "sha256": "e2c8d64412e2af9a2def3144b3d1e32f0fd69c724f2d17615fcf5a9bfa5f01cc"
         }
@@ -6501,7 +7143,7 @@
     },
     {
       "skill_name": "investor-outreach",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -6522,6 +7164,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/investor-outreach/SKILL.md",
           "sha256": "b57c63faf6ac76a79210a8e102c79fb30efe06d30b5aaf09f2aa7b7edac4a6c0"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/investor-outreach/SKILL.md",
+          "sha256": "e5d4918dcbc62eb25d42829b56683ae6befe3a623f7ce6ed66bef37ce1a57c65"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -6615,17 +7262,17 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "docs/ja-JP/skills/jira-integration/SKILL.md",
-          "sha256": "29423179597a201aab6203bd4b2b8acc8731667503596e06e318496a501d5bb7"
+          "sha256": "3cb03de4fbdc2d214163d01ba48991942bcd57cecef60174274006bac45fc8e9"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/jira-integration/SKILL.md",
-          "sha256": "846c094ec5201d528ccb470d2caba2beb487025bd93402d84454eb0c1cab6f9e"
+          "sha256": "2fe46847311a46dfd95d636f3a788d0738befdae5846c59033387b3567efe7e9"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/jira-integration/SKILL.md",
-          "sha256": "193c0f418a4231ac1e7168db3d893d6afbc285521632dfee84a51bc95e755efd"
+          "sha256": "fb5de478a67c7756f1fbb531a3dd75ec294b015ee5e074a35172b623a04a502c"
         }
       ]
     },
@@ -6890,12 +7537,12 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/kubernetes-patterns/SKILL.md",
-          "sha256": "b8245dbbe3e9cf690c1f13e830feae700c5ff4fee207cfb190d1de14bc47cdd3"
+          "sha256": "270926ac55c5419e315870769e41b30e1b4e057d557d3cc40eda78c58a409b05"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/kubernetes-patterns/SKILL.md",
-          "sha256": "b8245dbbe3e9cf690c1f13e830feae700c5ff4fee207cfb190d1de14bc47cdd3"
+          "sha256": "270926ac55c5419e315870769e41b30e1b4e057d557d3cc40eda78c58a409b05"
         }
       ]
     },
@@ -7277,7 +7924,7 @@
     },
     {
       "skill_name": "market-research",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7301,6 +7948,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/market-research/SKILL.md",
+          "sha256": "f27f30f5b2eccca123e6f2bd7fb193294b2f9da56f867eadf0c4b00babc6dd8c"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/market-research/SKILL.md",
           "sha256": "f27f30f5b2eccca123e6f2bd7fb193294b2f9da56f867eadf0c4b00babc6dd8c"
         }
@@ -7308,7 +7960,7 @@
     },
     {
       "skill_name": "mcp-dependency-review",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7322,6 +7974,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/mcp-dependency-review/SKILL.md",
+          "sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/mcp-dependency-review/SKILL.md",
           "sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12"
         }
@@ -7329,7 +7986,7 @@
     },
     {
       "skill_name": "mcp-server-patterns",
-      "count": 6,
+      "count": 7,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7354,7 +8011,12 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/mcp-server-patterns/SKILL.md",
-          "sha256": "eacb07c953e0440c758e3ee7d92984d2c9128e3444005ea7ad5da7bc0201d43d"
+          "sha256": "bfeb076e7702db8dbf750de910b36c916e2c5a656a5705d82d27bb31eb187b0c"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/mcp-server-patterns/SKILL.md",
+          "sha256": "bfeb076e7702db8dbf750de910b36c916e2c5a656a5705d82d27bb31eb187b0c"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -7401,6 +8063,22 @@
       ]
     },
     {
+      "skill_name": "metric-reconciliation",
+      "count": 2,
+      "locations": [
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "pi/core/skills/metric-reconciliation/SKILL.md",
+          "sha256": "918bc38158432f28e2d2469dc4c5512621628a312fdebe677dc6734743f68cec"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "skills/metric-reconciliation/SKILL.md",
+          "sha256": "918bc38158432f28e2d2469dc4c5512621628a312fdebe677dc6734743f68cec"
+        }
+      ]
+    },
+    {
       "skill_name": "ml-adoption-playbook",
       "count": 2,
       "locations": [
@@ -7418,7 +8096,7 @@
     },
     {
       "skill_name": "mle-workflow",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7442,6 +8120,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/mle-workflow/SKILL.md",
+          "sha256": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/mle-workflow/SKILL.md",
           "sha256": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4"
         }
@@ -7449,7 +8132,7 @@
     },
     {
       "skill_name": "module-governance",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7463,6 +8146,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/module-governance/SKILL.md",
+          "sha256": "9cf89d924847c5241d53f858181612ee76e1e5c2d4ad16afda03d3f4c8080e98"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/module-governance/SKILL.md",
           "sha256": "9cf89d924847c5241d53f858181612ee76e1e5c2d4ad16afda03d3f4c8080e98"
         }
@@ -7470,7 +8158,7 @@
     },
     {
       "skill_name": "module-regression",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7480,6 +8168,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/module-regression/SKILL.md",
+          "sha256": "5c3db104f8e4aec868d010fa9354ec64b4c138557a59d13d7355fc9eacdcc846"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/module-regression/SKILL.md",
           "sha256": "5c3db104f8e4aec868d010fa9354ec64b4c138557a59d13d7355fc9eacdcc846"
         },
         {
@@ -7653,7 +8346,7 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/netmiko-ssh-automation/SKILL.md",
-          "sha256": "6dc91c80144c2ad86a5f457c5377dc5193fd0b64dd3e1ca4433f70188a38e104"
+          "sha256": "50f8ce2a3592f88cef54c3e7746a0743175336db1448da54008a17783f312e48"
         }
       ]
     },
@@ -7707,7 +8400,7 @@
     },
     {
       "skill_name": "nextjs-turbopack",
-      "count": 9,
+      "count": 10,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -7747,6 +8440,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/nextjs-turbopack/SKILL.md",
+          "sha256": "336034322d2022f47b097e55b5448cbc1e204c11f964910fa6fb3baeab06a474"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/nextjs-turbopack/SKILL.md",
           "sha256": "336034322d2022f47b097e55b5448cbc1e204c11f964910fa6fb3baeab06a474"
         },
         {
@@ -7994,12 +8692,17 @@
     },
     {
       "skill_name": "plan-canvas",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/plan-canvas/SKILL.md",
           "sha256": "45b208f8551ccc3736f9030ca0f18ede7df6a8e9c6e49e3c8848a705700a9f8b"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/plan-canvas/SKILL.md",
+          "sha256": "0ee9356f9305eb8ceec671753700a0a7a438c76dca9983ed87c66be0b5681b64"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -8658,7 +9361,7 @@
     },
     {
       "skill_name": "product-capability",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -8678,6 +9381,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/product-capability/SKILL.md",
+          "sha256": "c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/product-capability/SKILL.md",
           "sha256": "c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced"
         },
         {
@@ -9110,12 +9818,12 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/rails-security/SKILL.md",
-          "sha256": "44c8a160b0afc449a0c190411200c4b9cdb4c553c612e84a6a8913ce804782e9"
+          "sha256": "061ec2d4ebaa95114415ac6c28ed4a14521fc0de944cb5862bc3d3e438978805"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/rails-security/SKILL.md",
-          "sha256": "44c8a160b0afc449a0c190411200c4b9cdb4c553c612e84a6a8913ce804782e9"
+          "sha256": "061ec2d4ebaa95114415ac6c28ed4a14521fc0de944cb5862bc3d3e438978805"
         }
       ]
     },
@@ -9184,12 +9892,12 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/react-performance/SKILL.md",
-          "sha256": "ac76e8694d4f802a7bccc3c07a73ac68ace6d82a65ea10f10d8b7384dda61a8f"
+          "sha256": "28443bdd7d6a8629cd5a7efa9007eebedf0aeda34a6e086737a82ee8b19a7adc"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/react-performance/SKILL.md",
-          "sha256": "ac76e8694d4f802a7bccc3c07a73ac68ace6d82a65ea10f10d8b7384dda61a8f"
+          "sha256": "28443bdd7d6a8629cd5a7efa9007eebedf0aeda34a6e086737a82ee8b19a7adc"
         }
       ]
     },
@@ -9625,7 +10333,7 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": ".kiro/skills/search-first/SKILL.md",
-          "sha256": "11fd42cf56e09cc2e27c3f08afc84cfb78cb5f25c3617dc0ecaa53676d8b337b"
+          "sha256": "8507577ec9f9c5a382398f66ae94953e7a57d231e9c7ce3f1f1c623144202ffe"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -9640,7 +10348,7 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/search-first/SKILL.md",
-          "sha256": "76835db48dd910061d2e4271b1151793d2fddbabeb2d2866eed068b3580c55d5"
+          "sha256": "7d79d88b98436d7e75799ad07c3ba0b44bb95a65fe93dba7338a078e0a2c8c85"
         }
       ]
     },
@@ -9656,7 +10364,7 @@
         {
           "source_repo": "cloudflare/security-audit-skill",
           "path": "skills/security-audit/SKILL.md",
-          "sha256": "84a0ca736d4079141e148b9b5710b84f72b3c7c8428f279d8602b045bfd08ffc"
+          "sha256": "aaa50f472a339eb6ee810d9f7e6fb695f93c0c33bb426b816e2de62dc1445165"
         }
       ]
     },
@@ -9683,12 +10391,12 @@
     },
     {
       "skill_name": "security-review",
-      "count": 10,
+      "count": 11,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/security-review/SKILL.md",
-          "sha256": "1bffd0cb53bca22fd9a5b6d9a350649f2d648a9c15a92184ecae7d4c2e0484dd"
+          "sha256": "4fbe43156808eba683bf1f805505b4ca538bd4e2b25d06b510c86cd26be5cab3"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -9728,12 +10436,17 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/security-review/SKILL.md",
-          "sha256": "58fe0f172e73c3f870cb2e65b9dc171316643808e95e8c1a2b6ea59fc3291760"
+          "sha256": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/security-review/SKILL.md",
+          "sha256": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/security-review/SKILL.md",
-          "sha256": "58fe0f172e73c3f870cb2e65b9dc171316643808e95e8c1a2b6ea59fc3291760"
+          "sha256": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903"
         }
       ]
     },
@@ -9744,17 +10457,17 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "docs/ja-JP/skills/security-scan/SKILL.md",
-          "sha256": "a45331c7cbe04ad3350d4f1cbb6ea51bd2b06f0a959bd51c528690ce859c02d5"
+          "sha256": "fbe058df02387a0c22468a7845fd1e2340a4bfe3b13e5ea23f0e6b20587fe9e0"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/security-scan/SKILL.md",
-          "sha256": "297fe7c5af239b6f8a75b4a370ff457be2efd6c510ddf9f23df83c1d344990a6"
+          "sha256": "b784f1d3d0500dc2ef94ff4a4396ab93c9aedf1ad573f70dd410fc765f68aabe"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/security-scan/SKILL.md",
-          "sha256": "74bc3006fb15eef9cea6bf70a4e9cc45ec118ef00733d1c8226c9dc428f8d658"
+          "sha256": "3d165536604222021daec5f16edb994f8601488e46f1dc1f64d55d88cad5736e"
         }
       ]
     },
@@ -9844,18 +10557,23 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/skill-comply/SKILL.md",
-          "sha256": "362a3f09d3c47149d1297d00d5d56e23f17866d076224cf902cc344f3c1e673b"
+          "sha256": "7f79df92f9e7f74ce837b06ad36a22cfa93d09461ce706516f0bbd12988cb943"
         }
       ]
     },
     {
       "skill_name": "skill-host-compat",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/skill-host-compat/SKILL.md",
           "sha256": "c0ee3dc8ae4c65ea3134da9969f0e8e12e7c30cb682c618be467b128bc4e2d36"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/skill-host-compat/SKILL.md",
+          "sha256": "246242187c2da04369c23d782ba0970bcb9b9fb74acb421161649e4c572d4b54"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10083,12 +10801,12 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/springboot-verification/SKILL.md",
-          "sha256": "c9449f169a3b920fd01875e3b2b2712c743c5fe8f469d2eabfe78886c590d04a"
+          "sha256": "d1b427b5cef96634b1a7b72827e326e18fee059baf8939d0e9644afa7fbb520b"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/springboot-verification/SKILL.md",
-          "sha256": "c9449f169a3b920fd01875e3b2b2712c743c5fe8f469d2eabfe78886c590d04a"
+          "sha256": "d1b427b5cef96634b1a7b72827e326e18fee059baf8939d0e9644afa7fbb520b"
         }
       ]
     },
@@ -10110,12 +10828,12 @@
     },
     {
       "skill_name": "strategic-compact",
-      "count": 7,
+      "count": 8,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/strategic-compact/SKILL.md",
-          "sha256": "bf1429dbc4ece055ba2ff79b9dc3e926cfa1a39101a88ee8467de062d1a0e7f3"
+          "sha256": "3769550c851bf38a85f6e805e3b179e9098139b3869a036d7466fd02bff48d2c"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10144,6 +10862,11 @@
         },
         {
           "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/strategic-compact/SKILL.md",
+          "sha256": "1c3be090bffc100e31d185196cff0eb7075a877523cf41c19d781baca65b219f"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
           "path": "skills/strategic-compact/SKILL.md",
           "sha256": "1c3be090bffc100e31d185196cff0eb7075a877523cf41c19d781baca65b219f"
         }
@@ -10167,7 +10890,7 @@
     },
     {
       "skill_name": "swift-actor-persistence",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -10178,6 +10901,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/ja-JP/skills/swift-actor-persistence/SKILL.md",
           "sha256": "1ab38960a6e08792eb2b621b37b5bfcb8d50a504614d0c0676f6b6f7539823cd"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "docs/ko-KR/skills/swift-actor-persistence/SKILL.md",
+          "sha256": "972702446806d902c3aa695fc079782eab4acae10fbf246b19047bac2b848888"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10224,7 +10952,7 @@
     },
     {
       "skill_name": "swift-protocol-di-testing",
-      "count": 5,
+      "count": 6,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -10235,6 +10963,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/ja-JP/skills/swift-protocol-di-testing/SKILL.md",
           "sha256": "595ca39bb0f5de5064a1f0d273c694a7a407db33b9efc7949538883c59c0d273"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "docs/ko-KR/skills/swift-protocol-di-testing/SKILL.md",
+          "sha256": "65024c37dd4047d15574cc0257812ae5964ffc027b3b13b27bce3299ba605a5c"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10255,12 +10988,17 @@
     },
     {
       "skill_name": "swiftui-patterns",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": "docs/ja-JP/skills/swiftui-patterns/SKILL.md",
           "sha256": "878ccab53056a677a4d97685dfa0dc2baf77fb9ed4be91f273c53b4072411cc5"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "docs/ko-KR/skills/swiftui-patterns/SKILL.md",
+          "sha256": "913dce02f84ad74204492e6e531e75e856e0fc8a653eb115cec44796ab252dba"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10302,12 +11040,12 @@
     },
     {
       "skill_name": "tdd-workflow",
-      "count": 10,
+      "count": 11,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/tdd-workflow/SKILL.md",
-          "sha256": "95935e86a3dd0d399d962d106d15e23023a89f2d621ae51cfa7fa41fdfd403e8"
+          "sha256": "20bd0effa17a3fa2e9f7d07e0a63fd355f68d8c723cec5ad6679629a66de3b76"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10347,12 +11085,17 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/tdd-workflow/SKILL.md",
-          "sha256": "32cadd702f7430e87a626c1e9f4044b11b288ed41588c625f0c3e2a73fea15ce"
+          "sha256": "3fce3cbbb8d4568532a7cc9d62178674558b142ca0a6346e99deab334490f4da"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/tdd-workflow/SKILL.md",
+          "sha256": "3fce3cbbb8d4568532a7cc9d62178674558b142ca0a6346e99deab334490f4da"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/tdd-workflow/SKILL.md",
-          "sha256": "32cadd702f7430e87a626c1e9f4044b11b288ed41588c625f0c3e2a73fea15ce"
+          "sha256": "3fce3cbbb8d4568532a7cc9d62178674558b142ca0a6346e99deab334490f4da"
         }
       ]
     },
@@ -10363,7 +11106,7 @@
         {
           "source_repo": "mattpocock/skills",
           "path": "skills/productivity/teach/SKILL.md",
-          "sha256": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba"
+          "sha256": "daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add"
         },
         {
           "source_repo": "cursor/plugins",
@@ -10437,7 +11180,7 @@
     },
     {
       "skill_name": "test-collaboration",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -10447,6 +11190,11 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/test-collaboration/SKILL.md",
+          "sha256": "741138330940e2c9d3cc7bec9e671787f24a361ff89be44e09a56abc8e10dcfa"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/test-collaboration/SKILL.md",
           "sha256": "741138330940e2c9d3cc7bec9e671787f24a361ff89be44e09a56abc8e10dcfa"
         },
         {
@@ -10500,7 +11248,7 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/tinystruct-patterns/SKILL.md",
-          "sha256": "acd1f6712f8f81423a8e61d4f4e774dbc0963f8c2a91c7fce7db77a35d07152c"
+          "sha256": "c97f444c5a9d43a6db6e343904c17e66011441f18560c760dec1a3a4a4e0e7fd"
         }
       ]
     },
@@ -10548,23 +11296,28 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/typescript-patterns/SKILL.md",
-          "sha256": "826b574c2dfc0421143e65a2808e753f2341677be7c925e4bf0ee4d3a0c3c301"
+          "sha256": "e7c607d2d24bafe10411b559e841a0f88462238bbbebee0c621fdcf6d305ef22"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/typescript-patterns/SKILL.md",
-          "sha256": "826b574c2dfc0421143e65a2808e753f2341677be7c925e4bf0ee4d3a0c3c301"
+          "sha256": "e7c607d2d24bafe10411b559e841a0f88462238bbbebee0c621fdcf6d305ef22"
         }
       ]
     },
     {
       "skill_name": "ui-canvas",
-      "count": 2,
+      "count": 3,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/ui-canvas/SKILL.md",
           "sha256": "52d90a9826dd130c68b989b9aa6ee57b63ded4306e843116e05611ceb045cbee"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/ui-canvas/SKILL.md",
+          "sha256": "858c52297c206a40b4f94e8049df9e6057d67b5e57b6c8cc1f4d15c5ab5abc8b"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10644,7 +11397,7 @@
     },
     {
       "skill_name": "unified-memory",
-      "count": 3,
+      "count": 4,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -10655,6 +11408,11 @@
           "source_repo": "affaan-m/ECC",
           "path": ".cursor/skills/unified-memory/SKILL.md",
           "sha256": "3d48c1461048b1c2e834922a8eb4b28281410a2cd4eca6ecfb081fa479e28189"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/unified-memory/SKILL.md",
+          "sha256": "c42e96155783a44a50f13ab63e9d7f33c9d03b7a1f30777ef434401469c1630a"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10702,17 +11460,17 @@
     },
     {
       "skill_name": "verification-loop",
-      "count": 10,
+      "count": 11,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
           "path": ".agents/skills/verification-loop/SKILL.md",
-          "sha256": "f6e87522c6ca40473c005a87225344760be632ff363eb9343b675db11a584583"
+          "sha256": "7393b25acd6ffc2397714dac27d0529be05a3d156acc274988a20099ebbd34b8"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": ".kiro/skills/verification-loop/SKILL.md",
-          "sha256": "d16c27369b8b3f22e500690776cc20b54cf30f1d784b97e859be6e320e595f9a"
+          "sha256": "50bb8f704656c3d74c218e3f7a1fcc9b4b58b6e72ece6b75a04335c8c2e0a3b3"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10747,18 +11505,23 @@
         {
           "source_repo": "affaan-m/ECC",
           "path": "pi/core/skills/verification-loop/SKILL.md",
-          "sha256": "9ee288d426660b0c785f534a003a4960fb4d8083a21302d8a4fd9b035b2edbb1"
+          "sha256": "cf417253fe0768476c8a8b6c984ca833932cbe67ed120a0e96890e89bd98d1eb"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/verification-loop/SKILL.md",
+          "sha256": "cf417253fe0768476c8a8b6c984ca833932cbe67ed120a0e96890e89bd98d1eb"
         },
         {
           "source_repo": "affaan-m/ECC",
           "path": "skills/verification-loop/SKILL.md",
-          "sha256": "9ee288d426660b0c785f534a003a4960fb4d8083a21302d8a4fd9b035b2edbb1"
+          "sha256": "cf417253fe0768476c8a8b6c984ca833932cbe67ed120a0e96890e89bd98d1eb"
         }
       ]
     },
     {
       "skill_name": "video-editing",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -10774,6 +11537,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/video-editing/SKILL.md",
           "sha256": "8563f8cfba4592b0a5264f426e366430636c87d515a94df3746a03cc7ab7d1b6"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/video-editing/SKILL.md",
+          "sha256": "4ab8c9ef5a511e8a0de9ed375b9edbbfa74f23a0881519d2aceea67e7252b197"
         },
         {
           "source_repo": "affaan-m/ECC",
@@ -10916,7 +11684,7 @@
     },
     {
       "skill_name": "x-api",
-      "count": 4,
+      "count": 5,
       "locations": [
         {
           "source_repo": "affaan-m/ECC",
@@ -10932,6 +11700,11 @@
           "source_repo": "affaan-m/ECC",
           "path": "docs/zh-CN/skills/x-api/SKILL.md",
           "sha256": "e6090a1e3c54750f4e1ed4979a838e6b6cb0b52f62d02e9ad440d47b926451cc"
+        },
+        {
+          "source_repo": "affaan-m/ECC",
+          "path": "plugins/devin/skills/x-api/SKILL.md",
+          "sha256": "997937ac9dc11779c6bb6c16833630836a22f1b2f115482982f6350474fa8ff1"
         },
         {
           "source_repo": "affaan-m/ECC",

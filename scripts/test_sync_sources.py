@@ -212,6 +212,86 @@ class SkillBaseReferenceTests(unittest.TestCase):
             {"skills/demo/scripts/draw.mjs"},
         )
 
+    def test_linked_guide_names_package_tools_and_their_dependencies(self):
+        self.write(
+            "skills/demo/references/materials.md",
+            "Run `node tools/paint.mjs` and open `tools/lab.html`.",
+        )
+        self.write("skills/demo/tools/paint.mjs", "import './lib/colour.js';")
+        self.write("skills/demo/tools/lib/colour.js")
+        self.write("skills/demo/tools/lab.html", '<script src="lab.js"></script>')
+        self.write("skills/demo/tools/lab.js")
+        self.write("skills/demo/tools/unused.mjs")
+        self.write("tools/paint.mjs")
+        self.assertEqual(
+            self.related("[materials](references/materials.md)"),
+            {
+                "skills/demo/references/materials.md",
+                "skills/demo/tools/paint.mjs",
+                "skills/demo/tools/lib/colour.js",
+                "skills/demo/tools/lab.html",
+                "skills/demo/tools/lab.js",
+            },
+        )
+
+    def test_skill_names_reference_modules_by_basename(self):
+        self.write("skills/demo/references/10_start.md", "[guide](extra/guide.md)")
+        self.write("skills/demo/references/extra/guide.md")
+        self.write("skills/demo/references/20_finish.md")
+        self.write("skills/demo/references/unused.md")
+        self.assertEqual(
+            self.related("| `10_start.md` | First |\n| `20_finish.md` | Last |"),
+            {
+                "skills/demo/references/10_start.md",
+                "skills/demo/references/extra/guide.md",
+                "skills/demo/references/20_finish.md",
+            },
+        )
+
+    def test_reference_basename_respects_local_files_and_package_boundary(self):
+        self.write("skills/demo/local.md", "Write `notes.md`.")
+        self.write("skills/demo/references/local.md")
+        self.write("skills/demo/references/notes.md")
+        self.write("skills/demo/references/other.md")
+        self.write("skills/demo/references/unquoted.md")
+        outside = self.write("elsewhere/page.md")
+        (self.skill.parent / "references/link.md").symlink_to(outside)
+        self.assertEqual(
+            self.related("Read `local.md`, `docs/other.md`, `link.md`, unquoted.md."),
+            {"skills/demo/local.md"},
+        )
+
+    def test_module_url_loads_literal_example_directory_only(self):
+        self.write(
+            "skills/demo/check.mjs",
+            "const folder = new URL('./example/', import.meta.url);\n"
+            "const base = new URL('./', import.meta.url);\n"
+            "const other = new URL('other/', document.baseURI);\n"
+            "const escape = new URL('../../outside/', import.meta.url);\n"
+            "const dynamic = new URL('other/' + id, import.meta.url);\n",
+        )
+        self.write("skills/demo/example/nested/icon.svg")
+        self.write("skills/demo/other/ignore.svg")
+        self.write("outside/ignore.svg")
+        self.assertEqual(
+            self.related("Run `check.mjs`."),
+            {"skills/demo/check.mjs", "skills/demo/example/nested/icon.svg"},
+        )
+
+    def test_sentence_final_installer_keeps_its_presets(self):
+        self.write("skills/demo/assets/README.md", "Files beside install.lua. Skip old.lua.bak")
+        self.write("skills/demo/assets/install.lua", 'local files = {"effect.setting"}')
+        self.write("skills/demo/assets/effect.setting")
+        self.write("skills/demo/assets/old.lua")
+        self.assertEqual(
+            self.related("[installation](assets/README.md)"),
+            {
+                "skills/demo/assets/README.md",
+                "skills/demo/assets/install.lua",
+                "skills/demo/assets/effect.setting",
+            },
+        )
+
     def test_linked_guide_can_reference_skill_root_helpers(self):
         self.write("skills/demo/guides/run.md", "Run `scripts/check.mjs`.")
         self.write("skills/demo/scripts/check.mjs")

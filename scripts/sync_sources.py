@@ -46,6 +46,7 @@ TEXT_EXTENSIONS = {
     ".jpeg",
     ".jpg",
     ".json",
+    ".lua",
     ".md",
     ".mdx",
     ".mjs",
@@ -53,6 +54,7 @@ TEXT_EXTENSIONS = {
     ".pdf",
     ".png",
     ".py",
+    ".setting",
     ".sh",
     ".svg",
     ".tex",
@@ -72,7 +74,8 @@ PATH_TOKEN_RE = re.compile(
     r"(?P<path>(?:\.\.?/)?(?:[A-Za-z0-9._-]+/)+[A-Za-z0-9._-]+(?:\.(?:md|mdx|txt|json|ya?ml|toml|py|sh|ps1|js|mjs|cjs|ts|tsx|html|css|svg|png|jpg|jpeg|gif|webp|pdf|tex|dot|cmd))?)"
 )
 BARE_FILE_TOKEN_RE = re.compile(
-    r"(?<![A-Za-z0-9._/-])(?P<path>[A-Za-z0-9._-]+\.(?:md|mdx|txt|json|ya?ml|toml|py|sh|ps1|js|mjs|cjs|ts|tsx|html|css|svg|png|jpg|jpeg|gif|webp|pdf|tex|dot|cmd))(?![A-Za-z0-9._/-])"
+    r"(?<![A-Za-z0-9._/-])(?P<path>[A-Za-z0-9._-]+\.(?:md|mdx|txt|json|ya?ml|toml|py|sh|ps1|js|mjs|cjs|ts|tsx|html|css|svg|png|jpg|jpeg|gif|webp|pdf|tex|dot|cmd|lua|setting))"
+    r"(?:(?![A-Za-z0-9._/-])|(?=\.(?:\s|$)))"
 )
 DIRECTORY_GLOB_TOKEN_RE = re.compile(
     r"(?P<path>(?:\.\.?/)?(?:[A-Za-z0-9._-]+/)+\*+(?:/\*+)*)"
@@ -91,6 +94,10 @@ JS_MODULE_DIRECTORY_RE = re.compile(
     r"\b(?:const|let|var)\s+(?P<name>[A-Za-z_$][\w$]*)\s*=\s*"
     r"(?:(?:path\.)?dirname\(\s*fileURLToPath\(\s*import\.meta\.url\s*\)\s*\)"
     r"|import\.meta\.dir\b)"
+)
+JS_MODULE_SUBDIR_RE = re.compile(
+    r"""\bnew\s+URL\(\s*(['"])(?P<dir>(?:\./)?(?:[A-Za-z0-9_-][A-Za-z0-9._-]*/)+)\1"""
+    r"\s*,\s*import\.meta\.url\s*\)"
 )
 JS_MODULE_PATH_RE = re.compile(
     r"\b(?:path\.)?(?:join|resolve)\(\s*(?P<base>[A-Za-z_$][\w$]*)\s*"
@@ -410,6 +417,11 @@ def extract_module_relative_refs(
         match.group("name") for match in JS_MODULE_DIRECTORY_RE.finditer(content)
     )
     found: set[Path] = set()
+    for match in JS_MODULE_SUBDIR_RE.finditer(content):
+        candidate = match.group("dir")
+        directory = path.parent / candidate
+        if directory.resolve() == directory:
+            found.update(expand_local_directory_glob(path, repo_root, candidate))
     for match in JS_MODULE_PATH_RE.finditer(content):
         if match.group("base") not in module_bases:
             continue
@@ -544,6 +556,11 @@ def extract_local_file_refs(
             "library", "playbooks",
         }:
             bases.append(skill_root / "SKILL.md")
+        # Linked guides may invoke a tool relative to the skill directory.
+        if parts and parts[0] == "tools" and ".." not in parts:
+            tool = skill_root / candidate
+            if tool.resolve() == tool and tool.is_file():
+                bases.append(skill_root / "SKILL.md")
         # Fully named skill paths can instead be anchored at the source root.
         if len(parts) >= 3 and parts[0] != ".." and "skills" in parts[:-2]:
             bases.append(repo_root / "SKILL.md")
@@ -581,7 +598,21 @@ def extract_local_file_refs(
     ):
         for match in pattern.finditer(content):
             candidate = match.group(group)
-            for base in reference_bases(candidate):
+            bases = reference_bases(candidate)
+            # Module tables can name Markdown files in references/ by
+            # basename. Prefer a sibling and never search other packages.
+            if (
+                pattern is BARE_FILE_TOKEN_RE
+                and path.name.lower() == "skill.md"
+                and path.parent == skill_root
+                and candidate.endswith(".md")
+                and match.start() > 0
+                and content[match.start() - 1:match.end() + 1] == f"`{candidate}`"
+            ):
+                module = skill_root / "references" / candidate
+                if module.resolve() == module:
+                    bases.append(module)
+            for base in bases:
                 resolved = resolve_local_reference(base, repo_root, candidate)
                 if resolved is not None:
                     found.add(resolved)

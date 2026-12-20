@@ -28,7 +28,7 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
 ## Source Repositories and Gists
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
-  - Archived commit: `57d90c8b288b6d87787e6451f24af6e095ef4488`
+  - Archived commit: `6d9652ef3c1d10676d2bd61284e66c86cd3c6b41`
   - Snapshot: [`archives/addyosmani__agent-skills/snapshot`](archives/addyosmani__agent-skills/snapshot)
   - Skills discovered: 26
   - Files retained in reduced snapshot: 62
@@ -38,15 +38,15 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Skills discovered: 1
   - Files retained in reduced snapshot: 1
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
-  - Archived commit: `961215c6ae858de58c294f36929b7c97fc95ac96`
+  - Archived commit: `8a70cb5a6e0a65ed884cc17478533eb655dcdf02`
   - Snapshot: [`archives/Imbad0202__academic-research-skills/snapshot`](archives/Imbad0202__academic-research-skills/snapshot)
   - Skills discovered: 5
-  - Files retained in reduced snapshot: 1140
+  - Files retained in reduced snapshot: 1150
 - [mattpocock/skills](https://github.com/mattpocock/skills)
-  - Archived commit: `dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf`
+  - Archived commit: `6634aff3416b6cd9cc6ac825ab68349096ff35eb`
   - Snapshot: [`archives/mattpocock__skills/snapshot`](archives/mattpocock__skills/snapshot)
-  - Skills discovered: 40
-  - Files retained in reduced snapshot: 76
+  - Skills discovered: 39
+  - Files retained in reduced snapshot: 75
 - [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman)
   - Archived commit: `c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97`
   - Snapshot: [`archives/juliusbrussee__caveman/snapshot`](archives/juliusbrussee__caveman/snapshot)
@@ -58,22 +58,22 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Skills discovered: 15
   - Files retained in reduced snapshot: 81
 - [cursor/plugins](https://github.com/cursor/plugins)
-  - Archived commit: `67f6abcbeaa4b549c30f7fd7074424b3f747dcab`
+  - Archived commit: `6e5454d3122958dd6a90e7299668a37cf2440ec3`
   - Snapshot: [`archives/cursor__plugins/snapshot`](archives/cursor__plugins/snapshot)
   - Skills discovered: 186
   - Files retained in reduced snapshot: 472
 - [affaan-m/ECC](https://github.com/affaan-m/ECC)
-  - Archived commit: `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`
+  - Archived commit: `58749dcbb288910eafe63fe521fe4180beb05596`
   - Snapshot: [`archives/affaan-m__ECC/snapshot`](archives/affaan-m__ECC/snapshot)
-  - Skills discovered: 1089
-  - Files retained in reduced snapshot: 1440
+  - Skills discovered: 1143
+  - Files retained in reduced snapshot: 1580
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-  - Archived commit: `2f6d2437a734eb96b99efe5e6f6ae3c86ac461f7`
+  - Archived commit: `827d1080b3dfde26158dc8705176d3dfbef8061c`
   - Snapshot: [`archives/mvanhorn__last30days-skill/snapshot`](archives/mvanhorn__last30days-skill/snapshot)
   - Skills discovered: 1
-  - Files retained in reduced snapshot: 204
+  - Files retained in reduced snapshot: 209
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-  - Archived commit: `5cc61361772831d090f2f4c37129580d3be692ff`
+  - Archived commit: `c01848810e995f356b91dfcf5d1d24fa8c5dda67`
   - Snapshot: [`archives/DietrichGebert__ponytail/snapshot`](archives/DietrichGebert__ponytail/snapshot)
   - Skills discovered: 14
   - Files retained in reduced snapshot: 14
@@ -89,20 +89,20 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Skills discovered: 2
   - Files retained in reduced snapshot: 2
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-  - Archived commit: `952435f63acece7d2fcb4b4d3c1786c1c43603e0`
+  - Archived commit: `bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb`
   - Snapshot: [`archives/Leonxlnx__taste-skill/snapshot`](archives/Leonxlnx__taste-skill/snapshot)
-  - Skills discovered: 1
-  - Files retained in reduced snapshot: 1631
+  - Skills discovered: 17
+  - Files retained in reduced snapshot: 3529
 - [ChewingGlass/9a380da5d5a69a540b56d6449556ac5b](https://gist.github.com/ChewingGlass/9a380da5d5a69a540b56d6449556ac5b)
   - Archived commit: `daad13e3446186762f0e248e0696ed99c32e5939`
   - Snapshot: [`archives/ChewingGlass__9a380da5d5a69a540b56d6449556ac5b/snapshot`](archives/ChewingGlass__9a380da5d5a69a540b56d6449556ac5b/snapshot)
   - Skills discovered: 1
   - Files retained in reduced snapshot: 1
 - [emilkowalski/skills](https://github.com/emilkowalski/skills)
-  - Archived commit: `8660acef2380863cd8a6f40febd208e4f396d0d2`
+  - Archived commit: `82d613b20ae1ef6e8c1951232d8f8edabf784f95`
   - Snapshot: [`archives/emilkowalski__skills/snapshot`](archives/emilkowalski__skills/snapshot)
-  - Skills discovered: 22
-  - Files retained in reduced snapshot: 32
+  - Skills discovered: 23
+  - Files retained in reduced snapshot: 33
   - Upstream license: [`LICENSE`](archives/emilkowalski__skills/LICENSE)
 - [humanlayer/skills](https://github.com/humanlayer/skills)
   - Archived commit: `4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329`
@@ -117,28 +117,28 @@ This repository stores reduced snapshots that keep every discovered `SKILL.md` p
   - Files retained in reduced snapshot: 1
   - Upstream license: [`LICENSE.md`](archives/janestreet__agent_skills/LICENSE.md)
 - [googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance)
-  - Archived commit: `583b65a74d801452949eee62242c1e432b804b1e`
+  - Archived commit: `f86bda736bdb4cf7391e097b74adb0c2c8b700d0`
   - Snapshot: [`archives/googlechrome__modern-web-guidance/snapshot`](archives/googlechrome__modern-web-guidance/snapshot)
   - Skills discovered: 2
-  - Files retained in reduced snapshot: 240
+  - Files retained in reduced snapshot: 242
   - Upstream license: [`LICENSE`](archives/googlechrome__modern-web-guidance/LICENSE)
   - Registered companion directory: [`skills/modern-web-guidance/guides`](archives/googlechrome__modern-web-guidance/snapshot/skills/modern-web-guidance/guides)
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-  - Archived commit: `b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6`
+  - Archived commit: `ff8913ca900023b4b50b7d0db54fb9c321d7d29f`
   - Snapshot: [`archives/cloudflare__security-audit-skill/snapshot`](archives/cloudflare__security-audit-skill/snapshot)
   - Skills discovered: 2
-  - Files retained in reduced snapshot: 64
+  - Files retained in reduced snapshot: 67
   - Upstream license: [`LICENSE`](archives/cloudflare__security-audit-skill/LICENSE)
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-  - Archived commit: `dc798091282c826f85948d65968ac75492e62b9d`
+  - Archived commit: `2d52958f3e7ff0c32b8955f2693b9a8fee6f3222`
   - Snapshot: [`archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot`](archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot)
   - Skills discovered: 13
-  - Files retained in reduced snapshot: 401
+  - Files retained in reduced snapshot: 410
   - Upstream license: [`LICENSE`](archives/nextlevelbuilder__ui-ux-pro-max-skill/LICENSE)
   - Registered companion directory: [`.claude/skills`](archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot/.claude/skills)
   - Registered companion directory: [`cli/assets/skills`](archives/nextlevelbuilder__ui-ux-pro-max-skill/snapshot/cli/assets/skills)
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-  - Archived commit: `464e551a0dea57f821965c5b2085ab0aa99dfc53`
+  - Archived commit: `05849b4d4fca94a4cba8b70501346720246106ed`
   - Snapshot: [`archives/Graphify-Labs__graphify/snapshot`](archives/Graphify-Labs__graphify/snapshot)
   - Skills discovered: 17
   - Files retained in reduced snapshot: 137
@@ -227,8 +227,8 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `triage`: [`skills/engineering/triage/SKILL.md`](archives/mattpocock__skills/snapshot/skills/engineering/triage/SKILL.md)
 - `wayfinder`: [`skills/engineering/wayfinder/SKILL.md`](archives/mattpocock__skills/snapshot/skills/engineering/wayfinder/SKILL.md)
 - `wizard`: [`skills/engineering/wizard/SKILL.md`](archives/mattpocock__skills/snapshot/skills/engineering/wizard/SKILL.md)
-- `chief-of-staff`: [`skills/in-progress/chief-of-staff/SKILL.md`](archives/mattpocock__skills/snapshot/skills/in-progress/chief-of-staff/SKILL.md)
 - `claude-handoff`: [`skills/in-progress/claude-handoff/SKILL.md`](archives/mattpocock__skills/snapshot/skills/in-progress/claude-handoff/SKILL.md)
+- `ea`: [`skills/in-progress/ea/SKILL.md`](archives/mattpocock__skills/snapshot/skills/in-progress/ea/SKILL.md)
 - `loop-me`: [`skills/in-progress/loop-me/SKILL.md`](archives/mattpocock__skills/snapshot/skills/in-progress/loop-me/SKILL.md)
 - `perfect-docs`: [`skills/in-progress/perfect-docs/SKILL.md`](archives/mattpocock__skills/snapshot/skills/in-progress/perfect-docs/SKILL.md)
 - `setup-ts-deep-modules`: [`skills/in-progress/setup-ts-deep-modules/SKILL.md`](archives/mattpocock__skills/snapshot/skills/in-progress/setup-ts-deep-modules/SKILL.md)
@@ -239,7 +239,6 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `git-guardrails-claude-code`: [`skills/misc/git-guardrails-claude-code/SKILL.md`](archives/mattpocock__skills/snapshot/skills/misc/git-guardrails-claude-code/SKILL.md)
 - `migrate-to-shoehorn`: [`skills/misc/migrate-to-shoehorn/SKILL.md`](archives/mattpocock__skills/snapshot/skills/misc/migrate-to-shoehorn/SKILL.md)
 - `scaffold-exercises`: [`skills/misc/scaffold-exercises/SKILL.md`](archives/mattpocock__skills/snapshot/skills/misc/scaffold-exercises/SKILL.md)
-- `setup-pre-commit`: [`skills/misc/setup-pre-commit/SKILL.md`](archives/mattpocock__skills/snapshot/skills/misc/setup-pre-commit/SKILL.md)
 - `grill-me`: [`skills/productivity/grill-me/SKILL.md`](archives/mattpocock__skills/snapshot/skills/productivity/grill-me/SKILL.md)
 - `grilling`: [`skills/productivity/grilling/SKILL.md`](archives/mattpocock__skills/snapshot/skills/productivity/grilling/SKILL.md)
 - `handoff`: [`skills/productivity/handoff/SKILL.md`](archives/mattpocock__skills/snapshot/skills/productivity/handoff/SKILL.md)
@@ -868,6 +867,9 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `postgres-patterns`: [`docs/ko-KR/skills/postgres-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/postgres-patterns/SKILL.md)
 - `security-review`: [`docs/ko-KR/skills/security-review/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/security-review/SKILL.md)
 - `strategic-compact`: [`docs/ko-KR/skills/strategic-compact/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/strategic-compact/SKILL.md)
+- `swift-actor-persistence`: [`docs/ko-KR/skills/swift-actor-persistence/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/swift-actor-persistence/SKILL.md)
+- `swift-protocol-di-testing`: [`docs/ko-KR/skills/swift-protocol-di-testing/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/swift-protocol-di-testing/SKILL.md)
+- `swiftui-patterns`: [`docs/ko-KR/skills/swiftui-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/swiftui-patterns/SKILL.md)
 - `tdd-workflow`: [`docs/ko-KR/skills/tdd-workflow/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/tdd-workflow/SKILL.md)
 - `verification-loop`: [`docs/ko-KR/skills/verification-loop/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/ko-KR/skills/verification-loop/SKILL.md)
 - `api-design`: [`docs/tr/skills/api-design/SKILL.md`](archives/affaan-m__ECC/snapshot/docs/tr/skills/api-design/SKILL.md)
@@ -1191,6 +1193,7 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `living-docs-governance`: [`pi/core/skills/living-docs-governance/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/living-docs-governance/SKILL.md)
 - `make-interfaces-feel-better`: [`pi/core/skills/make-interfaces-feel-better/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/make-interfaces-feel-better/SKILL.md)
 - `mcp-server-patterns`: [`pi/core/skills/mcp-server-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/mcp-server-patterns/SKILL.md)
+- `metric-reconciliation`: [`pi/core/skills/metric-reconciliation/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/metric-reconciliation/SKILL.md)
 - `ml-adoption-playbook`: [`pi/core/skills/ml-adoption-playbook/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/ml-adoption-playbook/SKILL.md)
 - `mle-workflow`: [`pi/core/skills/mle-workflow/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/mle-workflow/SKILL.md)
 - `module-governance`: [`pi/core/skills/module-governance/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/module-governance/SKILL.md)
@@ -1245,6 +1248,55 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `vite-patterns`: [`pi/core/skills/vite-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/vite-patterns/SKILL.md)
 - `vue-patterns`: [`pi/core/skills/vue-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/vue-patterns/SKILL.md)
 - `yoruba-localization-testing`: [`pi/core/skills/yoruba-localization-testing/SKILL.md`](archives/affaan-m__ECC/snapshot/pi/core/skills/yoruba-localization-testing/SKILL.md)
+- `agent-introspection-debugging`: [`plugins/devin/skills/agent-introspection-debugging/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/agent-introspection-debugging/SKILL.md)
+- `agent-sort`: [`plugins/devin/skills/agent-sort/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/agent-sort/SKILL.md)
+- `api-design`: [`plugins/devin/skills/api-design/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/api-design/SKILL.md)
+- `article-writing`: [`plugins/devin/skills/article-writing/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/article-writing/SKILL.md)
+- `backend-patterns`: [`plugins/devin/skills/backend-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/backend-patterns/SKILL.md)
+- `benchmark-methodology`: [`plugins/devin/skills/benchmark-methodology/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/benchmark-methodology/SKILL.md)
+- `brand-discovery`: [`plugins/devin/skills/brand-discovery/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/brand-discovery/SKILL.md)
+- `brand-voice`: [`plugins/devin/skills/brand-voice/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/brand-voice/SKILL.md)
+- `bun-runtime`: [`plugins/devin/skills/bun-runtime/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/bun-runtime/SKILL.md)
+- `change-impact`: [`plugins/devin/skills/change-impact/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/change-impact/SKILL.md)
+- `coding-standards`: [`plugins/devin/skills/coding-standards/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/coding-standards/SKILL.md)
+- `competitive-platform-analysis`: [`plugins/devin/skills/competitive-platform-analysis/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/competitive-platform-analysis/SKILL.md)
+- `competitive-report-structure`: [`plugins/devin/skills/competitive-report-structure/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/competitive-report-structure/SKILL.md)
+- `content-engine`: [`plugins/devin/skills/content-engine/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/content-engine/SKILL.md)
+- `context-and-decisions`: [`plugins/devin/skills/context-and-decisions/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/context-and-decisions/SKILL.md)
+- `crosspost`: [`plugins/devin/skills/crosspost/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/crosspost/SKILL.md)
+- `deep-research`: [`plugins/devin/skills/deep-research/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/deep-research/SKILL.md)
+- `dmux-workflows`: [`plugins/devin/skills/dmux-workflows/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/dmux-workflows/SKILL.md)
+- `docs-governance`: [`plugins/devin/skills/docs-governance/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/docs-governance/SKILL.md)
+- `documentation-lookup`: [`plugins/devin/skills/documentation-lookup/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/documentation-lookup/SKILL.md)
+- `e2e-testing`: [`plugins/devin/skills/e2e-testing/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/e2e-testing/SKILL.md)
+- `ecc-contribution-review`: [`plugins/devin/skills/ecc-contribution-review/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/ecc-contribution-review/SKILL.md)
+- `ecc-conventions`: [`plugins/devin/skills/ecc-conventions/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/ecc-conventions/SKILL.md)
+- `eval-harness`: [`plugins/devin/skills/eval-harness/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/eval-harness/SKILL.md)
+- `exa-search`: [`plugins/devin/skills/exa-search/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/exa-search/SKILL.md)
+- `fal-ai-media`: [`plugins/devin/skills/fal-ai-media/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/fal-ai-media/SKILL.md)
+- `frontend-patterns`: [`plugins/devin/skills/frontend-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/frontend-patterns/SKILL.md)
+- `frontend-slides`: [`plugins/devin/skills/frontend-slides/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/frontend-slides/SKILL.md)
+- `investor-materials`: [`plugins/devin/skills/investor-materials/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/investor-materials/SKILL.md)
+- `investor-outreach`: [`plugins/devin/skills/investor-outreach/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/investor-outreach/SKILL.md)
+- `market-research`: [`plugins/devin/skills/market-research/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/market-research/SKILL.md)
+- `mcp-dependency-review`: [`plugins/devin/skills/mcp-dependency-review/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/mcp-dependency-review/SKILL.md)
+- `mcp-server-patterns`: [`plugins/devin/skills/mcp-server-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/mcp-server-patterns/SKILL.md)
+- `mle-workflow`: [`plugins/devin/skills/mle-workflow/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/mle-workflow/SKILL.md)
+- `module-governance`: [`plugins/devin/skills/module-governance/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/module-governance/SKILL.md)
+- `module-regression`: [`plugins/devin/skills/module-regression/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/module-regression/SKILL.md)
+- `nextjs-turbopack`: [`plugins/devin/skills/nextjs-turbopack/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/nextjs-turbopack/SKILL.md)
+- `plan-canvas`: [`plugins/devin/skills/plan-canvas/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/plan-canvas/SKILL.md)
+- `product-capability`: [`plugins/devin/skills/product-capability/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/product-capability/SKILL.md)
+- `security-review`: [`plugins/devin/skills/security-review/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/security-review/SKILL.md)
+- `skill-host-compat`: [`plugins/devin/skills/skill-host-compat/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/skill-host-compat/SKILL.md)
+- `strategic-compact`: [`plugins/devin/skills/strategic-compact/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/strategic-compact/SKILL.md)
+- `tdd-workflow`: [`plugins/devin/skills/tdd-workflow/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/tdd-workflow/SKILL.md)
+- `test-collaboration`: [`plugins/devin/skills/test-collaboration/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/test-collaboration/SKILL.md)
+- `ui-canvas`: [`plugins/devin/skills/ui-canvas/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/ui-canvas/SKILL.md)
+- `unified-memory`: [`plugins/devin/skills/unified-memory/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/unified-memory/SKILL.md)
+- `verification-loop`: [`plugins/devin/skills/verification-loop/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/verification-loop/SKILL.md)
+- `video-editing`: [`plugins/devin/skills/video-editing/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/video-editing/SKILL.md)
+- `x-api`: [`plugins/devin/skills/x-api/SKILL.md`](archives/affaan-m__ECC/snapshot/plugins/devin/skills/x-api/SKILL.md)
 - `accessibility`: [`skills/accessibility/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/accessibility/SKILL.md)
 - `agent-architecture-audit`: [`skills/agent-architecture-audit/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/agent-architecture-audit/SKILL.md)
 - `agent-eval`: [`skills/agent-eval/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/agent-eval/SKILL.md)
@@ -1435,6 +1487,7 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `mcp-dependency-review`: [`skills/mcp-dependency-review/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/mcp-dependency-review/SKILL.md)
 - `mcp-server-patterns`: [`skills/mcp-server-patterns/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/mcp-server-patterns/SKILL.md)
 - `messages-ops`: [`skills/messages-ops/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/messages-ops/SKILL.md)
+- `metric-reconciliation`: [`skills/metric-reconciliation/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/metric-reconciliation/SKILL.md)
 - `ml-adoption-playbook`: [`skills/ml-adoption-playbook/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/ml-adoption-playbook/SKILL.md)
 - `mle-workflow`: [`skills/mle-workflow/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/mle-workflow/SKILL.md)
 - `module-governance`: [`skills/module-governance/SKILL.md`](archives/affaan-m__ECC/snapshot/skills/module-governance/SKILL.md)
@@ -1601,7 +1654,23 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `i-have-adhd`: [`skills/i-have-adhd/SKILL.md`](archives/ayghri__i-have-adhd/snapshot/skills/i-have-adhd/SKILL.md)
 
 ### Leonxlnx/taste-skill
+- `taste-copywriting`: [`skills/taste-copywriting/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-copywriting/SKILL.md)
 - `design-taste-frontend`: [`skills/taste-skill/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/SKILL.md)
+- `taste-brand-mark`: [`skills/taste-skill/subskills/brand-mark/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/brand-mark/SKILL.md)
+- `taste-style-character`: [`skills/taste-skill/subskills/character/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/character/SKILL.md)
+- `taste-data-picture`: [`skills/taste-skill/subskills/data-picture/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/data-picture/SKILL.md)
+- `taste-illustrate`: [`skills/taste-skill/subskills/illustrate/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/illustrate/SKILL.md)
+- `taste-image-direction`: [`skills/taste-skill/subskills/image-direction/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/image-direction/SKILL.md)
+- `taste-style-index`: [`skills/taste-skill/subskills/index/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/index/SKILL.md)
+- `taste-mascot`: [`skills/taste-skill/subskills/mascot/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/mascot/SKILL.md)
+- `taste-style-objects`: [`skills/taste-skill/subskills/objects/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/objects/SKILL.md)
+- `taste-style-operations`: [`skills/taste-skill/subskills/operations/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/operations/SKILL.md)
+- `taste-style-photographic`: [`skills/taste-skill/subskills/photographic/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/photographic/SKILL.md)
+- `taste-style-print`: [`skills/taste-skill/subskills/print/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/print/SKILL.md)
+- `taste-style-signal`: [`skills/taste-skill/subskills/signal/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/signal/SKILL.md)
+- `taste-style-space`: [`skills/taste-skill/subskills/space/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/space/SKILL.md)
+- `taste-style-type`: [`skills/taste-skill/subskills/type/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/type/SKILL.md)
+- `taste-style-workspace`: [`skills/taste-skill/subskills/workspace/SKILL.md`](archives/Leonxlnx__taste-skill/snapshot/skills/taste-skill/subskills/workspace/SKILL.md)
 
 ### ChewingGlass/9a380da5d5a69a540b56d6449556ac5b
 - `review-with-me`: [`SKILL.md`](archives/ChewingGlass__9a380da5d5a69a540b56d6449556ac5b/snapshot/SKILL.md)
@@ -1628,6 +1697,7 @@ These skills are maintained in this repository rather than inside an upstream sn
 - `prototype`: [`skills/prototype/SKILL.md`](archives/emilkowalski__skills/snapshot/skills/prototype/SKILL.md)
 - `remove-animations`: [`skills/remove-animations/SKILL.md`](archives/emilkowalski__skills/snapshot/skills/remove-animations/SKILL.md)
 - `review-animations`: [`skills/review-animations/SKILL.md`](archives/emilkowalski__skills/snapshot/skills/review-animations/SKILL.md)
+- `ui-research`: [`skills/ui-research/SKILL.md`](archives/emilkowalski__skills/snapshot/skills/ui-research/SKILL.md)
 - `write-swift`: [`skills/write-swift/SKILL.md`](archives/emilkowalski__skills/snapshot/skills/write-swift/SKILL.md)
 
 ### humanlayer/skills
@@ -1689,8 +1759,8 @@ These skills are maintained in this repository rather than inside an upstream sn
 
 ## Duplicate Tracking
 
-- Exact duplicate groups: 190
-- Repeated skill names: 358
+- Exact duplicate groups: 219
+- Repeated skill names: 360
 - Full report: [`catalog/duplicates.json`](catalog/duplicates.json)
 
 ## Add A Source
